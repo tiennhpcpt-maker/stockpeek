@@ -42,7 +42,7 @@ Giới hạn khác: đăng ký tối đa 5 tài khoản / giờ / IP (`_check_re
 
 ## Header bảo mật
 
-`Handler.end_headers` thêm cho mọi phản hồi: `X-Frame-Options: DENY` + `Content-Security-Policy: frame-ancestors 'none'` (chống nhúng trang vào iframe — clickjacking), `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`. CSP chỉ đặt `frame-ancestors` để không chặn script/style hiện có. Vì có `nosniff`, file tĩnh mới phải trả đúng Content-Type.
+`Handler.end_headers` thêm cho mọi phản hồi: `X-Frame-Options: DENY` (chống nhúng trang vào iframe — clickjacking), `Content-Security-Policy` = `CSP_HEADER` (CSP đầy đủ, xem mục "CSP và header bảo mật" bên dưới — từ 28/11/2026 đã **thay hẳn** bản cũ chỉ có `frame-ancestors 'none'`; `frame-ancestors 'none'` vẫn nằm trong `CSP_HEADER`), `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`. Vì có `nosniff`, file tĩnh mới phải trả đúng Content-Type.
 
 ## Thu hồi phiên (từ 26/11/2026)
 Cookie phiên ký HMAC mang `sv` = `session_version` của tài khoản trong users.json. `_current_user` so `sv` với `session_version`; lệch là phiên bị thu hồi.
@@ -55,3 +55,7 @@ Lỗi nội bộ (GitHub API, VPS, mạng) đi qua `Handler._send_server_error`:
 
 ## CSP và header bảo mật (từ 28/11/2026)
 `CSP_HEADER` trong server.py chỉ cho script/style/ảnh/kết nối từ chính web (`'self'`), không script nội dòng, không `eval`. **Thêm CDN, font Google, ảnh ngoài hay gọi API site khác từ trình duyệt thì phải mở thêm nguồn đó trong `CSP_HEADER`**, không thì trình duyệt chặn im lặng (xem Console). HSTS chỉ bật khi chạy trên Render. Kết nối treo bị cắt sau 30 giây (`Handler.timeout`). Body JSON phải là object.
+
+## Khoá tạm theo tài khoản và độ dài mật khẩu (từ 30/11/2026)
+- Ngoài giới hạn theo IP, mỗi **email** chỉ được sai `LOGIN_EMAIL_FAIL_LIMIT` (8) lần / 15 phút (`_login_email_locked`, `_record_login_failure`). Chỉ đếm lần sai, kể cả email không tồn tại (để không lộ email nào có tài khoản). Quá giới hạn trả 429 "tạm khoá". Bộ đếm nằm trong RAM: Render restart là về 0.
+- Mật khẩu đăng ký: `MIN_PASSWORD_LEN` (8) đến `MAX_PASSWORD_LEN` (256) ký tự. Tài khoản cũ mật khẩu 6–7 ký tự vẫn đăng nhập được (chỉ kiểm khi tạo mới).

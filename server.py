@@ -288,6 +288,29 @@ def _check_login_rate_limit(ip):
     return _check_rate_limit("login", ip, LOGIN_RATE_LIMIT, LOGIN_RATE_WINDOW)
 
 
+# Thêm 1 lớp theo TỪNG EMAIL: kẻ dò mật khẩu đổi IP liên tục (botnet/proxy) vẫn chỉ
+# được LOGIN_EMAIL_FAIL_LIMIT lần SAI cho 1 tài khoản mỗi cửa sổ. Chỉ đếm lần sai, nên
+# chủ tài khoản đăng nhập đúng không bị ảnh hưởng; khoá tạm, tự hết sau cửa sổ.
+LOGIN_EMAIL_FAIL_LIMIT = 8
+LOGIN_EMAIL_FAIL_WINDOW = 15 * 60
+
+
+def _login_email_locked(email):
+    """True nếu email này đã sai quá giới hạn trong cửa sổ (không ghi thêm lần thử)."""
+    now = time.time()
+    with _login_attempts_lock:
+        fails = [t for t in _login_attempts.get(("login_fail", email), []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
+        return len(fails) >= LOGIN_EMAIL_FAIL_LIMIT
+
+
+def _record_login_failure(email):
+    _check_rate_limit("login_fail", email, LOGIN_EMAIL_FAIL_LIMIT, LOGIN_EMAIL_FAIL_WINDOW)
+
+
+MIN_PASSWORD_LEN = 8
+MAX_PASSWORD_LEN = 256
+
+
 # Mỗi tài khoản mới = 1 commit vào repo private users.json, nên chặn tạo hàng loạt.
 REGISTER_RATE_LIMIT = 5
 REGISTER_RATE_WINDOW = 60 * 60
@@ -421,7 +444,7 @@ def find_user_by_id(user_id):
 def create_local_user(email, password, name):
     if find_user_by_email(email):
         raise ValueError("EMAIL_EXISTS")
-    if len(password) < 6:
+    if not isinstance(password, str) or not (MIN_PASSWORD_LEN <= len(password) <= MAX_PASSWORD_LEN):
         raise ValueError("WEAK_PASSWORD")
 
     salt_hex, pwd_hash = hash_password(password)
@@ -2177,7 +2200,7 @@ class Handler(BaseHTTPRequestHandler):
                 if str(e) == "EMAIL_EXISTS":
                     self._send_json({"ok": False, "error": "Email này đã được đăng ký"}, 400)
                 elif str(e) == "WEAK_PASSWORD":
-                    self._send_json({"ok": False, "error": "Mật khẩu cần ít nhất 6 ký tự"}, 400)
+                    self._send_json({"ok": False, "error": f"Mật khẩu cần từ {MIN_PASSWORD_LEN} đến {MAX_PASSWORD_LEN} ký tự"}, 400)
                 else:
                     self._send_server_error(e, 400)
             except Exception as e:
@@ -2195,14 +2218,24 @@ class Handler(BaseHTTPRequestHandler):
                     {"ok": False, "error": "Quá nhiều lần thử đăng nhập, vui lòng thử lại sau vài phút"}, 429
                 )
                 return
-            email = (body.get("email") or "").strip().lower()
+            email = (body.get("email") or "").strip().lower()[:254]
             password = body.get("password") or ""
+            if not isinstance(password, str) or len(password) > MAX_PASSWORD_LEN:
+                self._send_json({"ok": False, "error": "Email hoặc mật khẩu không đúng"}, 401)
+                return
+            if _login_email_locked(email):
+                self._send_json(
+                    {"ok": False, "error": "Tài khoản này bị tạm khoá do nhập sai nhiều lần, thử lại sau 15 phút"}, 429
+                )
+                return
             try:
                 user = find_user_by_email(email)
                 if not user or user.get("provider") != "local" or not user.get("salt"):
+                    _record_login_failure(email)
                     self._send_json({"ok": False, "error": "Email hoặc mật khẩu không đúng"}, 401)
                     return
                 if not verify_password(password, user["salt"], user["password_hash"]):
+                    _record_login_failure(email)
                     self._send_json({"ok": False, "error": "Email hoặc mật khẩu không đúng"}, 401)
                     return
                 token = create_session_token(user)
