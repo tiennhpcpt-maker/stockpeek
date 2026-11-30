@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "date": "2026-11-30",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-11-30T08:18:29+07:00",
+      "title": "Bản tin sáng 30/11: VN-Index hồi phục 1.653,90 điểm, kịch bản cơ sở",
+      "summary": "VN-Index phiên 27/11 đóng cửa 1.653,90 điểm (+24,22; +1,49%). Khối ngoại mua ròng, tự doanh bán ròng nhẹ, thanh khoản khớp lệnh còn yếu (khoảng 9.117-9.263 tỷ). Kịch bản phiên 30/11 là Cơ sở với hỗ trợ 1.630-1.648 và kháng cự 1.660-1.672. Mail chưa có bức tranh dòng tiền chi tiết theo mã.",
+      "key_findings": [
+        "VN-Index 27/11: 1.653,90 điểm (+24,22; +1,49%).",
+        "Khối ngoại mua ròng, tự doanh bán ròng nhẹ; khớp lệnh yếu quanh 9.117-9.263 tỷ.",
+        "Ba mã theo dõi nổi bật: BSR 4,5; SAB 4,0; PVT 4,0. Dự bị: MSN 3,5; MBB 3,5.",
+        "Đính chính bản chiều 27/11: 11.269 tỷ nhiều khả năng là tổng GTGD (suy luận), không phải khớp lệnh.",
+        "Chuỗi ngoại mua CTD là 20 phiên (+273,4 tỷ)."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 30/11",
+          "items": [
+            "Kịch bản Cơ sở.",
+            "Hỗ trợ: 1.630-1.648.",
+            "Kháng cự: 1.660-1.672."
+          ]
+        },
+        {
+          "title": "Đính chính",
+          "items": [
+            "Bản chiều 27/11: con số 11.269 tỷ nhiều khả năng là tổng GTGD (suy luận), không phải giá trị khớp lệnh.",
+            "Chuỗi ngoại mua CTD là 20 phiên, tổng +273,4 tỷ."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Dầu khí",
+          "view": "BSR (4,5) và PVT (4,0) đều nằm trong nhóm mã theo dõi nổi bật của bản tin."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "SAB (4,0) thuộc nhóm nổi bật, có chuỗi ngoại mua 4 phiên (+58,5 tỷ); MSN (3,5) là mã dự bị, VNM đạt 3,5."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (3,5) là mã dự bị; HDB bị ngoại bán ròng 9 phiên liên tiếp (-416 tỷ), VCB bán ròng 3 phiên (-54,7 tỷ)."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "BSR",
+          "note": "Điểm 4,5 (cơ bản 1,5; kết quả 2,0; định giá 1,0), mã nổi bật số 1."
+        },
+        {
+          "ticker": "SAB",
+          "note": "Điểm 4,0 (cơ bản 1,5; kết quả 0,5; định giá 2,0); ngoại mua ròng 4 phiên."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 4,0 (cơ bản 1,0; kết quả 2,0; định giá 1,0)."
+        },
+        {
+          "ticker": "MSN",
+          "note": "Điểm 3,5, mã dự bị."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,5, mã dự bị."
+        },
+        {
+          "ticker": "CTD",
+          "note": "Điểm 3,0; ngoại mua ròng 20 phiên, +273,4 tỷ."
+        }
+      ],
+      "action_items": [
+        "Theo dõi BSR, SAB, PVT; dự bị MSN, MBB.",
+        "Quan sát vùng hỗ trợ 1.630-1.648 và kháng cự 1.660-1.672 của VN-Index."
+      ],
+      "sources": [
+        "Vietstock",
+        "VnEconomy",
+        "VTV",
+        "CafeF",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-11-27",
       "session": "afternoon",
       "kind": "bulletin",
