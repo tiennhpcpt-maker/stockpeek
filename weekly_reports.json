@@ -2,6 +2,274 @@
   "items": [
     {
       "schema_version": 1,
+      "week_id": "2026-W48",
+      "partial": true,
+      "period": {
+        "from": "2026-11-23",
+        "to": "2026-11-27",
+        "label": "23-27/11/2026"
+      },
+      "generated_at": "2026-11-30T19:00:00+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức, không phải khuyến nghị đầu tư.",
+      "summary": {
+        "headline": "Tuần 4 phiên (24/11 nghỉ lễ): VN-Index giảm 34,89 điểm (-2,07%) về 1.653,90, tuần giảm thứ 2; HNX-Index -2,76% về 228,11.",
+        "vnindex_close": 1653.9,
+        "vnindex_week_pct": -2.07,
+        "vnindex_week_change": -34.89,
+        "prev_week_close": 1688.79,
+        "foreign_net_week_bn": {
+          "hose": null,
+          "all_markets": -5645
+        },
+        "support": "1.645-1.648 (Index.vn); 5 CTCK (trước phiên 27/11) chủ yếu đặt hỗ trợ ~1.600, Vietcap 1.570-1.580",
+        "resistance": "1.660 (Index.vn)"
+      },
+      "days": [],
+      "sector_flows": [
+        {
+          "sector": "Dầu khí - Năng lượng",
+          "status": "Hút tiền (phiên 27/11)",
+          "signal": 1,
+          "tickers": [
+            "BSR",
+            "PVS",
+            "GAS",
+            "PVT",
+            "PLX"
+          ],
+          "evidence": "Chỉ số nhóm +6,4-6,8% phiên 27/11 (Vietstock, VnExpress). Số liệu PVD/PVP phiên 27/11 giữa các nguồn mâu thuẫn.",
+          "outlook": "Cần xác nhận thêm phiên; đã tăng mạnh trong khi giá dầu thế giới giảm."
+        },
+        {
+          "sector": "Ngân hàng",
+          "status": "Phân hóa",
+          "signal": 0,
+          "tickers": [
+            "MBB",
+            "LPB",
+            "VPB",
+            "KLB",
+            "BID"
+          ],
+          "evidence": "KLB +20% tuần; khối ngoại bán HDB, TCB, BID ngày 23/11; nhiều mã kéo chỉ số phiên 26/11.",
+          "outlook": "Kafi/chuyên gia chưa xác nhận đảo chiều riêng nhóm; theo dõi dòng tiền."
+        },
+        {
+          "sector": "Bất động sản",
+          "status": "Xả mạnh, hồi cuối tuần",
+          "signal": -1,
+          "tickers": [
+            "VIC",
+            "VHM",
+            "NVL",
+            "TCH",
+            "DXG",
+            "VRE"
+          ],
+          "evidence": "Nhóm -5,2% phiên 26/11; NVL -5,8% (25/11), +6,1% (27/11).",
+          "outlook": "Biến động lớn, phụ thuộc VIC."
+        },
+        {
+          "sector": "Chứng khoán",
+          "status": "Yếu",
+          "signal": -1,
+          "tickers": [
+            "VIX",
+            "SSI",
+            "VND",
+            "VCI",
+            "CTS",
+            "SHS"
+          ],
+          "evidence": "25/11: CTS -4,8%, SHS -3,7%, VND -3,1%; khối ngoại bán SSI, VIX ngày 23/11.",
+          "outlook": "Chưa có tín hiệu hút tiền bền vững."
+        },
+        {
+          "sector": "Công nghệ",
+          "status": "Cải thiện riêng lẻ (FPT)",
+          "signal": 0,
+          "tickers": [
+            "FPT"
+          ],
+          "evidence": "CNTT giảm >3% phiên 26/11; ICT có tên trong đề xuất thuế.",
+          "outlook": "Dữ liệu chưa đủ để dự báo cả nhóm."
+        },
+        {
+          "sector": "Tiêu dùng - Bán lẻ",
+          "status": "Phân hóa",
+          "signal": 0,
+          "tickers": [
+            "VNM",
+            "SAB",
+            "MSN",
+            "MWG",
+            "FRT",
+            "PNJ"
+          ],
+          "evidence": "Khối ngoại mua VNM, SAB ngày 25/11; PNJ giảm sàn 23/11; tiêu dùng không thiết yếu -3,57% phiên 26/11. PNJ là mã rủi ro.",
+          "outlook": "Yuanta chú ý FRT, MSN; chưa đồng thuận."
+        },
+        {
+          "sector": "Điện - Tiện ích",
+          "status": "Có tín hiệu ở mã riêng",
+          "signal": 0,
+          "tickers": [
+            "POW",
+            "QTP",
+            "TV3"
+          ],
+          "evidence": "POW được khối ngoại mua ròng ~176 tỷ và +3% phiên 23/11.",
+          "outlook": "Yuanta chú ý POW, NT2, HDG."
+        },
+        {
+          "sector": "Dệt may - Thủy sản - Gỗ",
+          "status": "Rủi ro chính sách",
+          "signal": -1,
+          "tickers": [],
+          "evidence": "USTR đề xuất thuế bổ sung tới 35%; Thủ tướng nói mức thuế sẽ thấp hơn nhiều. Chưa đủ dữ liệu theo mã.",
+          "outlook": "Chờ diễn biến đàm phán thuế."
+        },
+        {
+          "sector": "Khối ngoại toàn thị trường",
+          "status": "Bán ròng ~5.600 tỷ; mua lại 27/11",
+          "signal": -1,
+          "tickers": [
+            "FPT",
+            "MBB",
+            "BSR",
+            "HPG",
+            "GMD",
+            "NLG",
+            "GEX"
+          ],
+          "evidence": "Mua phiên 27/11: FPT, MBB, BSR, HPG; bán: GMD, NLG, GEX. Ngoài VIC ngày 25/11, bán ròng cả tuần còn khoảng 944 tỷ (tính từ số liệu nguồn).",
+          "outlook": "1 phiên mua chưa đủ xác nhận đảo chiều."
+        }
+      ],
+      "watchlist": [
+        {
+          "ticker": "VNM",
+          "sector": "Tiêu dùng",
+          "signal": "MUA",
+          "reason": "VCBS khuyến nghị MUA, giá mục tiêu 60.500 đ (Người Quan Sát 27/11): 9T2026 LNST +31%; dự báo 2027 chỉ tăng ~0,8%. Quan điểm khác: TCBS chờ thêm tín hiệu (Index.vn).",
+          "week_pct": null
+        },
+        {
+          "ticker": "KDH",
+          "sector": "Bất động sản",
+          "signal": "MUA",
+          "reason": "DSC khuyến nghị MUA, giá mục tiêu 23.000 đ cho năm 2027 (Index.vn 27/11).",
+          "week_pct": null
+        },
+        {
+          "ticker": "MCH",
+          "sector": "Tiêu dùng",
+          "signal": "THEO DÕI",
+          "reason": "Vietcap đánh giá KHẢ QUAN, giá mục tiêu 163.000 đ (Người Quan Sát 27/11): mở rộng thị phần, cao cấp hóa.",
+          "week_pct": null
+        },
+        {
+          "ticker": "KBC",
+          "sector": "Bất động sản - KCN",
+          "signal": "THEO DÕI",
+          "reason": "Vietcap hạ từ MUA xuống KHẢ QUAN, giá mục tiêu 31.400 đ (giảm 9%) (Người Quan Sát 27/11); rủi ro thuế quan.",
+          "week_pct": null
+        },
+        {
+          "ticker": "DBC",
+          "sector": "Khác (Nông nghiệp)",
+          "signal": "THEO DÕI",
+          "reason": "BSC: THEO DÕI, giá mục tiêu 17.000 đ (VOV/Việt Báo 27/11): P/E mục tiêu 8x; dự báo giá heo 2027 giảm.",
+          "week_pct": null
+        },
+        {
+          "ticker": "ACV",
+          "sector": "Vận tải",
+          "signal": "THEO DÕI",
+          "reason": "KBSV đánh giá TRUNG LẬP, giá mục tiêu 39.500 đ (VOV/Việt Báo 27/11): Q3 LNST công ty mẹ -14%; áp lực Long Thành.",
+          "week_pct": null
+        },
+        {
+          "ticker": "BSR",
+          "sector": "Dầu khí",
+          "signal": "THEO DÕI",
+          "reason": "Tín hiệu tích cực: trần phiên 27/11; khối ngoại mua ~56 tỷ (TNCK; TBTCVN).",
+          "week_pct": null
+        },
+        {
+          "ticker": "PVS",
+          "sector": "Dầu khí",
+          "signal": "THEO DÕI",
+          "reason": "Tín hiệu tích cực: trần phiên 27/11; khối ngoại mua ~38 tỷ (TNCK; TBTCVN).",
+          "week_pct": null
+        },
+        {
+          "ticker": "GAS",
+          "sector": "Dầu khí",
+          "signal": "THEO DÕI",
+          "reason": "Tín hiệu tích cực: +6,6% phiên 27/11; khối ngoại mua ~37 tỷ (TNCK; TBTCVN).",
+          "week_pct": null
+        },
+        {
+          "ticker": "FPT",
+          "sector": "Công nghệ",
+          "signal": "THEO DÕI",
+          "reason": "Tín hiệu tích cực: +4,1% phiên 23/11; khối ngoại mua ~182 tỷ ngày 27/11 (CafeF; Người Quan Sát; TBTCVN). Lưu ý: giảm 1,7% phiên 25/11; bị bán ròng lớn từ đầu năm.",
+          "week_pct": null
+        },
+        {
+          "ticker": "MBB",
+          "sector": "Ngân hàng",
+          "signal": "THEO DÕI",
+          "reason": "Tín hiệu tích cực: khối ngoại mua ~80 tỷ, tự doanh mua 18 tỷ phiên 27/11 (TBTCVN; Vietstock).",
+          "week_pct": null
+        },
+        {
+          "ticker": "HPG",
+          "sector": "Thép",
+          "signal": "THEO DÕI",
+          "reason": "Tín hiệu tích cực: khối ngoại mua ~52 tỷ ngày 27/11 (TBTCVN); giảm phiên 25/11.",
+          "week_pct": null
+        },
+        {
+          "ticker": "GMD",
+          "sector": "Vận tải",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ~149 tỷ, tự doanh bán 46 tỷ phiên 27/11; giảm sàn 26/11 (TNCK; Vietstock; FiLi).",
+          "week_pct": null
+        },
+        {
+          "ticker": "VIC",
+          "sector": "Bất động sản",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ~4.701 tỷ ngày 25/11 (chủ yếu thỏa thuận); -6,28% phiên 26/11; hồi +2,2% phiên 27/11 (Znews; CafeF; FiLi).",
+          "week_pct": null
+        }
+      ],
+      "outlook": {
+        "risks": [
+          "USTR đề xuất thuế bổ sung tới 35% (chưa hiệu lực; lấy ý kiến đến 05/01/2027, điều trần từ 25/01/2027); phiên hồi 27/11 giá trị khớp lệnh giảm ~30%; lãi suất cao và khối ngoại bán ròng kéo dài."
+        ]
+      },
+      "data_quality": [
+        "Nhập lại từ file theo dõi trên Drive (BaoCao_ChungKhoan_TheoDoi), không có số liệu từng ngày; khối ngoại -5.645 tỷ là tổng 4 phiên 3 sàn (riêng HOSE -5.710 tỷ), thanh khoản 14.742 tỷ là GTGD trung bình/phiên HOSE (TNCK); TBTCVN nêu bán ròng HOSE tuần này tăng 73,6% (suy ra tuần trước ~3.290 tỷ), lệch số ~8.500 tỷ đã ghi cho tuần 16-20/11 (chưa đối chiếu)."
+      ],
+      "sources": [
+        "Vietstock/FiLi",
+        "Tinnhanhchungkhoan",
+        "Thời báo Tài chính VN",
+        "CafeF",
+        "Znews",
+        "Bnews",
+        "Nhân Dân",
+        "Index.vn",
+        "Người Quan Sát",
+        "VOV/Việt Báo",
+        "VnExpress"
+      ]
+    },
+    {
+      "schema_version": 1,
       "week_id": "2026-W47",
       "partial": true,
       "period": {
