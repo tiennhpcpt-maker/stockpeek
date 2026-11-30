@@ -2,6 +2,320 @@
   "items": [
     {
       "date": "2026-11-30",
+      "session": "afternoon",
+      "generated_at": "2026-11-30T16:00:14+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Chứng khoán 30/11: VN-Index rung lắc mạnh, bất động sản gây sức ép, ngân hàng và công nghệ ngược dòng",
+          "link": "https://stockbiz.vn/tin-tuc/chung-khoan-3011-vn-index-rung-lac-manh-bat-dong-san-gay-suc-ep-ngan-hang-va-cong-nghe-nguoc-dong/42971583",
+          "pubDate": "Mon, 30 Nov 2026 08:30:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Bộ Tài chính yêu cầu công khai, minh bạch trong xác định GRDP",
+          "link": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-yeu-cau-cong-khai-minh-bach-trong-xac-dinh-grdp-20261130135439573.htm",
+          "pubDate": "Mon, 30 Nov 2026 14:14:56 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Tổng Giám đốc SHS: Việt Nam có tiềm năng trở thành trung tâm quản lý gia sản năng động hàng đầu châu Á",
+          "link": "http://vietstock.vn/2026/11/tong-giam-doc-shs-viet-nam-co-tiem-nang-tro-thanh-trung-tam-quan-ly-gia-san-nang-dong-hang-dau-chau-a-145-1519086.htm",
+          "pubDate": "Mon, 30 Nov 2026 13:08:22 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "9 ngân hàng giảm lãi suất huy động trong tháng 11",
+          "link": "https://dantri.com.vn/kinh-doanh/9-ngan-hang-giam-lai-suat-huy-dong-trong-thang-11-20261130112411962.htm",
+          "pubDate": "Mon, 30 Nov 2026 12:43:52 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Sunshine Group bổ nhiệm Tiến sĩ công nghệ Đinh Chí Hiếu làm Tổng giám đốc",
+          "link": "https://markettimes.vn/sunshine-group-bo-nhiem-tien-si-cong-nghe-dinh-chi-hieu-lam-tong-giam-doc-134988.html",
+          "pubDate": "Mon, 30 Nov 2026 12:15:17 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "24 dự án thủy điện có thể tăng thêm 4.250MW công suất",
+          "link": "https://dantri.com.vn/kinh-doanh/24-du-an-thuy-dien-co-the-tang-them-4250mw-cong-suat-20261130105033873.htm",
+          "pubDate": "Mon, 30 Nov 2026 11:08:27 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "VN-Index trước ngưỡng cản 1.700 điểm",
+          "link": "https://stockbiz.vn/tin-tuc/vn-index-truoc-nguong-can-1700-diem/42961460",
+          "pubDate": "Mon, 30 Nov 2026 02:12:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Thanh Niên Chứng khoán"
+          ]
+        },
+        {
+          "title": "Quỹ tái cơ cấu không “cứu” được thanh khoản",
+          "link": "https://vneconomy.vn/quy-tai-co-cau-khong-cuu-duoc-thanh-khoan.htm",
+          "pubDate": "Mon, 30 Nov 2026 08:34:57 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "VnEconomy"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 30/11",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1652.64,
+            "change": -1.26,
+            "changePct": -0.08,
+            "tradingValue": 10771.92,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1761.47,
+            "change": 7.94,
+            "changePct": 0.45,
+            "tradingValue": 6629.82,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 226.3,
+            "change": -1.81,
+            "changePct": -0.79,
+            "tradingValue": 498.86,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 118.83,
+            "change": 0.61,
+            "changePct": 0.52,
+            "tradingValue": 263.78,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 1.62,
+            "up": 4,
+            "down": 0,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 2.07
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 1.37,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "SAB",
+              "changePct": 2.98
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 1.32,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "SZC",
+              "changePct": 3.71
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 1.08,
+            "up": 7,
+            "down": 1,
+            "total": 8,
+            "leader": {
+              "ticker": "BID",
+              "changePct": 2.9
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 0.71,
+            "up": 3,
+            "down": 1,
+            "total": 6,
+            "leader": {
+              "ticker": "VCI",
+              "changePct": 2.2
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 0.38,
+            "up": 1,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "PVD",
+              "changePct": 3.93
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": 0.3,
+            "up": 2,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "NVL",
+              "changePct": 5.32
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -0.3,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 0.75
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "NVL",
+              "last": 9890,
+              "changePct": 5.32,
+              "volume": 1048300
+            },
+            {
+              "ticker": "PVD",
+              "last": 17200,
+              "changePct": 3.93,
+              "volume": 646070
+            },
+            {
+              "ticker": "SZC",
+              "last": 18150,
+              "changePct": 3.71,
+              "volume": 50370
+            },
+            {
+              "ticker": "SAB",
+              "last": 44900,
+              "changePct": 2.98,
+              "volume": 124560
+            },
+            {
+              "ticker": "BID",
+              "last": 30200,
+              "changePct": 2.9,
+              "volume": 463860
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "NKG",
+              "last": 11350,
+              "changePct": -2.16,
+              "volume": 324580
+            },
+            {
+              "ticker": "VIC",
+              "last": 230000,
+              "changePct": -2.13,
+              "volume": 248290
+            },
+            {
+              "ticker": "MSN",
+              "last": 67700,
+              "changePct": -1.74,
+              "volume": 310740
+            },
+            {
+              "ticker": "VHM",
+              "last": 58200,
+              "changePct": -1.52,
+              "volume": 456100
+            },
+            {
+              "ticker": "GAS",
+              "last": 71600,
+              "changePct": -1.24,
+              "volume": 86870
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 12000,
+              "changePct": 0.0,
+              "volume": 1981930
+            },
+            {
+              "ticker": "SSI",
+              "last": 19100,
+              "changePct": 1.06,
+              "volume": 1331420
+            },
+            {
+              "ticker": "VPB",
+              "last": 20450,
+              "changePct": 2.0,
+              "volume": 1092610
+            },
+            {
+              "ticker": "NVL",
+              "last": 9890,
+              "changePct": 5.32,
+              "volume": 1048300
+            },
+            {
+              "ticker": "HPG",
+              "last": 20050,
+              "changePct": 0.75,
+              "volume": 1033240
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 1,26 điểm (-0,08%) phiên 30/11, đạt 1.652,64 điểm, giá trị giao dịch 10.771,92 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 1,62%, 4/4 mã tăng); yếu nhất: Thép (-0,30%). Tăng mạnh: NVL (+5,32%), PVD (+3,93%), SZC (+3,71%). Giảm mạnh: NKG (-2,16%), VIC (-2,13%), MSN (-1,74%)."
+      },
+      "summary": "VN-Index giảm 1,26 điểm (-0,08%) phiên 30/11, đạt 1.652,64 điểm, giá trị giao dịch 10.771,92 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 1,62%, 4/4 mã tăng); yếu nhất: Thép (-0,30%). Tăng mạnh: NVL (+5,32%), PVD (+3,93%), SZC (+3,71%). Giảm mạnh: NKG (-2,16%), VIC (-2,13%), MSN (-1,74%). Tin được nhiều nguồn đưa nhất: \"Chứng khoán 30/11: VN-Index rung lắc mạnh, bất động sản gây sức ép, ngân hàng và công nghệ ngược dòng\" (2 nguồn)."
+    },
+    {
+      "date": "2026-11-30",
       "session": "morning",
       "generated_at": "2026-11-30T08:30:28+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
