@@ -2,6 +2,78 @@
   "items": [
     {
       "date": "2026-11-30",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-11-30T16:19:14+07:00",
+      "title": "Bản tin chiều 30/11: VN-Index đi ngang quanh 1.652, ngoại bán ròng, chưa nên mua đuổi",
+      "summary": "VN-Index đóng cửa 1.652,64 điểm (-1,26; -0,08%), giá trị giao dịch HOSE khoảng 10.772 tỷ đồng. Khối ngoại bán ròng khoảng 630 tỷ trên HOSE, tự doanh chưa có số. Kịch bản phiên 01/12 nghiêng về Cơ sở với vùng 1.640-1.665. Chiến lược: không mua đuổi, chờ tín hiệu xác nhận.",
+      "key_findings": [
+        "VN-Index 1.652,64 (-0,08%), thanh khoản HOSE khoảng 10.772 tỷ, thấp hơn bình quân 30 phiên (khoảng 14.803 tỷ)",
+        "Khối ngoại bán ròng khoảng 630 tỷ trên HOSE",
+        "Hỗ trợ 1.635-1.640 và 1.630; kháng cự 1.660-1.665 và 1.680",
+        "Ba mã nổi bật: VNM 4,5; SAB 4,5; FPT 4,0; dự bị VPB 4,0",
+        "Chỉ tăng tỷ trọng khi đóng cửa trên 1.665-1.672 kèm thanh khoản tăng"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 01/12",
+          "items": [
+            "Cơ sở (nghiêng về): VN-Index dao động 1.640-1.665",
+            "Xác nhận tích cực: đóng cửa trên 1.665-1.672 kèm thanh khoản tăng",
+            "Rủi ro: thủng 1.630 thì ưu tiên giảm rủi ro"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 630 tỷ trên HOSE",
+            "Tự doanh: chưa có số"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM và SAB cùng được chấm 4,5 điểm, là hai mã nổi bật nhất phiên."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "VPB 4,0 điểm (mã dự bị), MBB 3,5 điểm."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5, nằm trong nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "SAB",
+          "note": "Điểm 4,5, nằm trong nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0, nằm trong nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 4,0, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi",
+        "Chờ đóng cửa trên 1.665-1.672 kèm thanh khoản tăng mới xem xét tăng tỷ trọng",
+        "Mất 1.630 thì ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "Index.vn",
+        "CafeF",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-11-30",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
