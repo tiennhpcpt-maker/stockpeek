@@ -2,6 +2,90 @@
   "items": [
     {
       "date": "2026-12-01",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-01T16:18:29+07:00",
+      "title": "Bản tin chiều 01/12: VN-Index tăng 1,42% lên 1.676,07, khối ngoại bán ròng",
+      "summary": "VN-Index đóng cửa 1.676,07 điểm (+23,43; +1,42%). Tổng GTGD HOSE 12.753 tỷ, khớp lệnh 9.264 tỷ (CafeF) hoặc 9.476 tỷ (ANTĐ). Khối ngoại bán ròng khoảng 247 tỷ, tự doanh chưa có số. Kịch bản phiên 02/12 nghiêng về Cơ sở, vùng 1.660-1.690.",
+      "key_findings": [
+        "VN-Index 1.676,07 điểm, tăng 23,43 điểm (+1,42%)",
+        "GTGD HOSE 12.753 tỷ; khớp lệnh 9.264 tỷ (CafeF) hoặc 9.476 tỷ (ANTĐ)",
+        "Khối ngoại bán ròng khoảng 247 tỷ; tự doanh chưa có số",
+        "Mã theo dõi nổi bật: MBB 5,0; FRT 5,0; TCB 4,5",
+        "FPT: cổ tức tiền 10%, dự kiến thực hiện 10/12 (theo email TCBS)"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 02/12",
+          "items": [
+            "Nghiêng về kịch bản Cơ sở, vùng 1.660-1.690",
+            "Mất mốc 1.650 thì thận trọng hơn"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 247 tỷ",
+            "Tự doanh: chưa có số"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (5,0) và TCB (4,5) nằm trong nhóm theo dõi nổi bật; VPB (4,0) là mã dự bị."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT đạt 5,0 điểm, thuộc nhóm ba mã theo dõi nổi bật của phiên."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN (4,0) là mã dự bị trong danh sách theo dõi."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "MBB",
+          "note": "Điểm 5,0, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 5,0, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "MSN",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Cổ tức tiền 10%, dự kiến thực hiện 10/12 theo email TCBS."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi",
+        "Chờ khớp lệnh tăng và đà tăng lan rộng",
+        "Mất 1.650 thì thận trọng hơn"
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF",
+        "Vietstock",
+        "ANTĐ"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-01",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
