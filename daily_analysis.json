@@ -1,6 +1,85 @@
 {
   "items": [
     {
+      "date": "2026-12-01",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-01T08:18:42+07:00",
+      "title": "Bản tin sáng 01/12: VN-Index đi ngang quanh 1.652, nghiêng về kịch bản Cơ sở",
+      "summary": "Phiên tham chiếu 30/11, VN-Index đóng cửa 1.652,64 điểm (-1,26; -0,08%). Tổng GTGD HOSE 10.771,9 tỷ đồng, trong đó khớp lệnh 8.113,4 tỷ và thỏa thuận 2.658,6 tỷ. Khối ngoại bán ròng 629,9 tỷ đồng. Kịch bản phiên 01/12 nghiêng về Cơ sở với vùng 1.640-1.665. Đây là bản tóm tắt ngắn, chưa có đầy đủ bảng và phụ lục.",
+      "key_findings": [
+        "VN-Index 1.652,64 (-0,08%), GTGD HOSE 10.771,9 tỷ đồng",
+        "Khối ngoại bán ròng 629,9 tỷ đồng",
+        "Tự doanh: +293 tỷ (theo FiLi) hoặc -138 tỷ (theo Người Quan Sát)",
+        "Mã theo dõi nổi bật: VNM 4,5; SAB 4,0; FRT 4,0; dự bị MBB 4,0, FPT 3,5",
+        "Kịch bản phiên 01/12 nghiêng về Cơ sở, vùng 1.640-1.665"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 01/12",
+          "items": [
+            "Cơ sở (nghiêng về): VN-Index dao động 1.640-1.665"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 629,9 tỷ đồng",
+            "Tự doanh: +293 tỷ (FiLi) hoặc -138 tỷ (Người Quan Sát)",
+            "Thỏa thuận: 2.658,6 tỷ đồng trên HOSE"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM được chấm 4,5 điểm và SAB 4,0 điểm, nằm trong nhóm mã theo dõi nổi bật của bản tin."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được chấm 4,0 điểm, thuộc nhóm mã theo dõi nổi bật."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "MBB được chấm 4,0 điểm, nằm trong nhóm mã dự bị."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5, mã theo dõi nổi bật nhất bản tin."
+        },
+        {
+          "ticker": "SAB",
+          "note": "Điểm 4,0, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,0, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi",
+        "Chờ VN-Index đóng cửa trên 1.664-1.672 kèm thanh khoản tăng",
+        "Nếu mất 1.630 thì ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "CafeF",
+        "Vietstock",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-11-30",
       "session": "afternoon",
       "kind": "bulletin",
