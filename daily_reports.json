@@ -2,6 +2,324 @@
   "items": [
     {
       "date": "2026-12-01",
+      "session": "afternoon",
+      "generated_at": "2026-12-01T16:01:00+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "VN-Index tăng hơn 23 điểm, loạt cổ phiếu ngân hàng bứt phá, SSB tăng kịch trần",
+          "link": "https://markettimes.vn/vn-index-tang-hon-23-diem-loat-co-phieu-ngan-hang-but-pha-ssb-tang-kich-tran-135051.html",
+          "pubDate": "Tue, 01 Dec 2026 08:43:00 GMT",
+          "sourceCount": 3,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Từ tháng 12, PNJ thu đổi kim cương mua mới theo giá thị trường",
+          "link": "https://dantri.com.vn/kinh-doanh/tu-thang-12-pnj-thu-doi-kim-cuong-mua-moi-theo-gia-thi-truong-20261201122913642.htm",
+          "pubDate": "Tue, 01 Dec 2026 13:39:03 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Hà Nội và TPHCM giải ngân đầu tư công hơn 243.000 tỷ đồng",
+          "link": "https://dantri.com.vn/kinh-doanh/ha-noi-va-tphcm-giai-ngan-dau-tu-cong-hon-243000-ty-dong-20261201121203587.htm",
+          "pubDate": "Tue, 01 Dec 2026 13:14:13 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Sự kiện chứng khoán ngày 1/12",
+          "link": "https://stockbiz.vn/tin-tuc/su-kien-chung-khoan-ngay-112/42975676",
+          "pubDate": "Tue, 01 Dec 2026 01:55:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Định giá VN-Index xuống mức thấp trong nhiều năm, nhà đầu tư cần lưu ý điều gì?",
+          "link": "https://stockbiz.vn/tin-tuc/dinh-gia-vn-index-xuong-muc-thap-trong-nhieu-nam-nha-dau-tu-can-luu-y-dieu-gi/42975137",
+          "pubDate": "Tue, 01 Dec 2026 00:21:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        },
+        {
+          "title": "VN-Index giảm nhẹ, thị trường tiếp tục giằng co quanh 1650 điểm",
+          "link": "https://vneconomy.vn/vn-index-giam-nhe-thi-truong-tiep-tuc-giang-co-quanh-1650-diem.htm",
+          "pubDate": "Mon, 30 Nov 2026 13:47:04 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Cổ phiếu “vua” dậy sóng, VN-Index tăng hơn 23 điểm",
+          "link": "https://dantri.com.vn/kinh-doanh/co-phieu-vua-day-song-vn-index-tang-hon-23-diem-20261201152514814.htm",
+          "pubDate": "Tue, 01 Dec 2026 15:34:44 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "Giai đoạn 2027-2031: Đề xuất giảm 8.659 biên chế Trung ương, gần 66.000 biên chế địa phương",
+          "link": "https://markettimes.vn/giai-doan-2027-2031-de-xuat-giam-8-659-bien-che-trung-uong-gan-66-000-bien-che-dia-phuong-135053.html",
+          "pubDate": "Tue, 1 Dec 2026 15:34:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [
+        {
+          "ticker": "PNJ",
+          "count": 1
+        }
+      ],
+      "title": "Báo cáo cuối phiên 01/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1676.07,
+            "change": 23.43,
+            "changePct": 1.42,
+            "tradingValue": 12753.39,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1785.42,
+            "change": 23.95,
+            "changePct": 1.36,
+            "tradingValue": 7605.8,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 227.31,
+            "change": 1.01,
+            "changePct": 0.45,
+            "tradingValue": 417.11,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.53,
+            "change": 0.7,
+            "changePct": 0.59,
+            "tradingValue": 423.78,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 2.15,
+            "up": 7,
+            "down": 0,
+            "total": 8,
+            "leader": {
+              "ticker": "TCB",
+              "changePct": 6.14
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 1.05,
+            "up": 5,
+            "down": 0,
+            "total": 6,
+            "leader": {
+              "ticker": "HCM",
+              "changePct": 2.25
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": 0.8,
+            "up": 4,
+            "down": 1,
+            "total": 6,
+            "leader": {
+              "ticker": "VIC",
+              "changePct": 3.04
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 0.59,
+            "up": 1,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "MSN",
+              "changePct": 2.66
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 0.45,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "FRT",
+              "changePct": 1.96
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": 0.29,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 1.25
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -0.09,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "KBC",
+              "changePct": 0.38
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -0.51,
+            "up": 1,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "GAS",
+              "changePct": 0.56
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "TCB",
+              "last": 21600,
+              "changePct": 6.14,
+              "volume": 3830320
+            },
+            {
+              "ticker": "STB",
+              "last": 71400,
+              "changePct": 4.23,
+              "volume": 544510
+            },
+            {
+              "ticker": "VIC",
+              "last": 237000,
+              "changePct": 3.04,
+              "volume": 129770
+            },
+            {
+              "ticker": "MSN",
+              "last": 69500,
+              "changePct": 2.66,
+              "volume": 331630
+            },
+            {
+              "ticker": "HCM",
+              "last": 22750,
+              "changePct": 2.25,
+              "volume": 288090
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "PVD",
+              "last": 16950,
+              "changePct": -1.45,
+              "volume": 489780
+            },
+            {
+              "ticker": "PLX",
+              "last": 30400,
+              "changePct": -1.14,
+              "volume": 77520
+            },
+            {
+              "ticker": "BCM",
+              "last": 34050,
+              "changePct": -1.02,
+              "volume": 24990
+            },
+            {
+              "ticker": "DXG",
+              "last": 10300,
+              "changePct": -0.96,
+              "volume": 281510
+            },
+            {
+              "ticker": "SAB",
+              "last": 44500,
+              "changePct": -0.89,
+              "volume": 67920
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "TCB",
+              "last": 21600,
+              "changePct": 6.14,
+              "volume": 3830320
+            },
+            {
+              "ticker": "VIX",
+              "last": 12100,
+              "changePct": 0.83,
+              "volume": 2200730
+            },
+            {
+              "ticker": "VPB",
+              "last": 20700,
+              "changePct": 1.22,
+              "volume": 1635630
+            },
+            {
+              "ticker": "MBB",
+              "last": 18700,
+              "changePct": 2.19,
+              "volume": 1607190
+            },
+            {
+              "ticker": "HPG",
+              "last": 20300,
+              "changePct": 1.25,
+              "volume": 1416020
+            }
+          ]
+        },
+        "summary": "VN-Index tăng 23,43 điểm (1,42%) phiên 01/12, đạt 1.676,07 điểm, giá trị giao dịch 12.753,39 tỷ đồng. Nhóm ngành mạnh nhất: Ngân hàng (bình quân 2,15%, 7/8 mã tăng); yếu nhất: Dầu khí (-0,51%). Tăng mạnh: TCB (+6,14%), STB (+4,23%), VIC (+3,04%). Giảm mạnh: PVD (-1,45%), PLX (-1,14%), BCM (-1,02%)."
+      },
+      "summary": "VN-Index tăng 23,43 điểm (1,42%) phiên 01/12, đạt 1.676,07 điểm, giá trị giao dịch 12.753,39 tỷ đồng. Nhóm ngành mạnh nhất: Ngân hàng (bình quân 2,15%, 7/8 mã tăng); yếu nhất: Dầu khí (-0,51%). Tăng mạnh: TCB (+6,14%), STB (+4,23%), VIC (+3,04%). Giảm mạnh: PVD (-1,45%), PLX (-1,14%), BCM (-1,02%). Tin được nhiều nguồn đưa nhất: \"VN-Index tăng hơn 23 điểm, loạt cổ phiếu ngân hàng bứt phá, SSB tăng kịch trần\" (3 nguồn)."
+    },
+    {
+      "date": "2026-12-01",
       "session": "morning",
       "generated_at": "2026-12-01T08:30:10+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
