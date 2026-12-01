@@ -1,6 +1,317 @@
 {
   "items": [
     {
+      "date": "2026-12-01",
+      "session": "morning",
+      "generated_at": "2026-12-01T08:30:10+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "120.000 tỷ từ các quỹ chỉ đổ vào 50 mã cổ phiếu, thị trường đang quá thiếu hàng?",
+          "link": "https://stockbiz.vn/tin-tuc/120000-ty-tu-cac-quy-chi-do-vao-50-ma-co-phieu-thi-truong-dang-qua-thieu-hang/42974106",
+          "pubDate": "Mon, 30 Nov 2026 15:09:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "VN-Index giảm nhẹ, thị trường tiếp tục giằng co quanh 1650 điểm",
+          "link": "https://vneconomy.vn/vn-index-giam-nhe-thi-truong-tiep-tuc-giang-co-quanh-1650-diem.htm",
+          "pubDate": "Mon, 30 Nov 2026 13:47:04 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Chứng khoán phái sinh ngày 01/12/2026: Tâm lý thận trọng hiện hữu",
+          "link": "http://vietstock.vn/2026/11/chung-khoan-phai-sinh-ngay-01122026-tam-ly-than-trong-hien-huu-1636-1519190.htm",
+          "pubDate": "Mon, 30 Nov 2026 19:30:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "Mỹ đề xuất áp thuế mới, nhà đầu tư chứng khoán bình tĩnh trước biến động ngắn hạn",
+          "link": "https://stockbiz.vn/tin-tuc/my-de-xuat-ap-thue-moi-nha-dau-tu-chung-khoan-binh-tinh-truoc-bien-dong-ngan-han/42972792",
+          "pubDate": "Mon, 30 Nov 2026 11:56:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Chứng khoán tháng 12: Vùng 1.600 điểm có giữ được thị trường?",
+          "link": "https://stockbiz.vn/tin-tuc/chung-khoan-thang-12-vung-1600-diem-co-giu-duoc-thi-truong/42975411",
+          "pubDate": "Tue, 01 Dec 2026 01:17:07 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+          "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+          "pubDate": "Tue, 01 Dec 2026 01:12:25 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "CNBC Markets"
+          ]
+        },
+        {
+          "title": "Thị trường hàng hóa ngày 1/12: Giá gạo nhích lên, cao su khởi sắc",
+          "link": "https://markettimes.vn/thi-truong-hang-hoa-ngay-1-12-gia-gao-nhich-len-cao-su-khoi-sac-135021.html",
+          "pubDate": "Tue, 1 Dec 2026 08:04:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "Pinetree tung “Đua Top Giao Dịch” cùng loạt gói margin dịp cuối năm",
+          "link": "http://vietstock.vn/2026/12/pinetree-tung-dua-top-giao-dich-cung-loat-goi-margin-dip-cuoi-nam-830-1518840.htm",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Vietstock"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Bản tin sáng 01/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1652.64,
+            "change": -1.26,
+            "changePct": -0.08,
+            "tradingValue": 10771.92,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1761.47,
+            "change": 7.94,
+            "changePct": 0.45,
+            "tradingValue": 6629.82,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 226.3,
+            "change": -1.81,
+            "changePct": -0.79,
+            "tradingValue": 498.86,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 118.83,
+            "change": 0.61,
+            "changePct": 0.52,
+            "tradingValue": 263.78,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 1.62,
+            "up": 4,
+            "down": 0,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 2.07
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 1.37,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "SAB",
+              "changePct": 2.98
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 1.32,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "SZC",
+              "changePct": 3.71
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 1.08,
+            "up": 7,
+            "down": 1,
+            "total": 8,
+            "leader": {
+              "ticker": "BID",
+              "changePct": 2.9
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 0.71,
+            "up": 3,
+            "down": 1,
+            "total": 6,
+            "leader": {
+              "ticker": "VCI",
+              "changePct": 2.2
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 0.38,
+            "up": 1,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "PVD",
+              "changePct": 3.93
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": 0.3,
+            "up": 2,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "NVL",
+              "changePct": 5.32
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -0.3,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 0.75
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "NVL",
+              "last": 9890,
+              "changePct": 5.32,
+              "volume": 1048300
+            },
+            {
+              "ticker": "PVD",
+              "last": 17200,
+              "changePct": 3.93,
+              "volume": 646070
+            },
+            {
+              "ticker": "SZC",
+              "last": 18150,
+              "changePct": 3.71,
+              "volume": 50370
+            },
+            {
+              "ticker": "SAB",
+              "last": 44900,
+              "changePct": 2.98,
+              "volume": 124560
+            },
+            {
+              "ticker": "BID",
+              "last": 30200,
+              "changePct": 2.9,
+              "volume": 463860
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "NKG",
+              "last": 11350,
+              "changePct": -2.16,
+              "volume": 324580
+            },
+            {
+              "ticker": "VIC",
+              "last": 230000,
+              "changePct": -2.13,
+              "volume": 248290
+            },
+            {
+              "ticker": "MSN",
+              "last": 67700,
+              "changePct": -1.74,
+              "volume": 310740
+            },
+            {
+              "ticker": "VHM",
+              "last": 58200,
+              "changePct": -1.52,
+              "volume": 456100
+            },
+            {
+              "ticker": "GAS",
+              "last": 71600,
+              "changePct": -1.24,
+              "volume": 86870
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 12000,
+              "changePct": 0.0,
+              "volume": 1981930
+            },
+            {
+              "ticker": "SSI",
+              "last": 19100,
+              "changePct": 1.06,
+              "volume": 1331420
+            },
+            {
+              "ticker": "VPB",
+              "last": 20450,
+              "changePct": 2.0,
+              "volume": 1092610
+            },
+            {
+              "ticker": "NVL",
+              "last": 9890,
+              "changePct": 5.32,
+              "volume": 1048300
+            },
+            {
+              "ticker": "HPG",
+              "last": 20050,
+              "changePct": 0.75,
+              "volume": 1033240
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 1,26 điểm (-0,08%) phiên 30/11, đạt 1.652,64 điểm, giá trị giao dịch 10.771,92 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 1,62%, 4/4 mã tăng); yếu nhất: Thép (-0,30%). Tăng mạnh: NVL (+5,32%), PVD (+3,93%), SZC (+3,71%). Giảm mạnh: NKG (-2,16%), VIC (-2,13%), MSN (-1,74%)."
+      },
+      "market_from": "2026-11-30",
+      "summary": "Phiên trước: VN-Index giảm 1,26 điểm (-0,08%) phiên 30/11, đạt 1.652,64 điểm, giá trị giao dịch 10.771,92 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 1,62%, 4/4 mã tăng); yếu nhất: Thép (-0,30%). Tăng mạnh: NVL (+5,32%), PVD (+3,93%), SZC (+3,71%). Giảm mạnh: NKG (-2,16%), VIC (-2,13%), MSN (-1,74%). Tin được nhiều nguồn đưa nhất: \"120.000 tỷ từ các quỹ chỉ đổ vào 50 mã cổ phiếu, thị trường đang quá thiếu hàng?\" (2 nguồn)."
+    },
+    {
       "date": "2026-11-30",
       "session": "afternoon",
       "generated_at": "2026-11-30T16:00:14+07:00",
