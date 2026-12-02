@@ -2,6 +2,92 @@
   "items": [
     {
       "date": "2026-12-02",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-02T13:16:08+07:00",
+      "title": "Bản tin trưa 02/12: VN-Index giảm nhẹ về 1.672,84, ngoại bán ròng, thanh khoản thấp hơn",
+      "summary": "VN-Index chốt phiên sáng 1.672,84 điểm (-3,23; -0,19%), thấp hơn tham chiếu 1.676,07 sau khi lên tới 1.684,83 lúc 10h30. HOSE có 89 mã tăng, 193 mã giảm. GTGD phiên sáng 5.008,9 tỷ đồng, thấp hơn 14% so với phiên sáng 01/12. Khối ngoại bán ròng khoảng 360 tỷ đồng. Đây là bản nhanh, chưa có số tự doanh phiên sáng.",
+      "key_findings": [
+        "VN-Index 1.672,84 (-0,19%), đỉnh phiên sáng 1.684,83 lúc 10h30, tham chiếu 1.676,07.",
+        "Độ rộng yếu: 89 mã tăng, 193 mã giảm trên HOSE.",
+        "GTGD phiên sáng 5.008,9 tỷ đồng, giảm 14% so với phiên sáng 01/12.",
+        "Khối ngoại bán ròng khoảng 360 tỷ lúc 11h30 (10h30: 138 tỷ); trừ FUEVFVND bị bán 56 tỷ, bán ròng cổ phiếu riêng lẻ khoảng 304 tỷ (tự tính).",
+        "Ngoại mua VIC, VHM; bán BSR, STB, MSB, MSN. Tự doanh phiên sáng: chưa có số."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 02/12",
+          "items": [
+            "Nghiêng về kịch bản Cơ sở, vùng 1.660-1.685.",
+            "Rủi ro nghiêng về phía yếu hơn so với bản sáng."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 360 tỷ lúc 11h30; mua VIC, VHM; bán BSR, STB, MSB, MSN.",
+            "Chứng chỉ quỹ FUEVFVND bị bán 56 tỷ, phần bán ròng cổ phiếu riêng lẻ khoảng 304 tỷ (tự tính)."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (4,5 điểm, giảm 0,5) và TCB (4,0 điểm, giảm 0,5) nằm trong nhóm theo dõi nhưng bị hạ điểm; khối ngoại bán STB, MSB."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Khối ngoại mua ròng VIC, VHM; VHM nằm trong danh sách dự bị (3,5 điểm)."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Khối ngoại bán BSR trong phiên sáng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Ngoại bán MSN; VNM nằm trong danh sách dự bị (3,5 điểm)."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT dẫn đầu nhóm theo dõi với 5,0 điểm."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "5,0 điểm, mã theo dõi nổi bật nhất."
+        },
+        {
+          "ticker": "MBB",
+          "note": "4,5 điểm (giảm 0,5), theo dõi."
+        },
+        {
+          "ticker": "TCB",
+          "note": "4,0 điểm (giảm 0,5), theo dõi."
+        },
+        {
+          "ticker": "VHM",
+          "note": "3,5 điểm, dự bị; ngoại mua ròng."
+        },
+        {
+          "ticker": "VNM",
+          "note": "3,5 điểm, dự bị."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi.",
+        "Chờ khớp lệnh chiều cải thiện và ngoại giảm bán.",
+        "Mất 1.660 thì thận trọng hơn."
+      ],
+      "sources": [
+        "Email bản tin chứng khoán trưa 02/12/2026",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-02",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
