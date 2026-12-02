@@ -2,6 +2,331 @@
   "items": [
     {
       "date": "2026-12-02",
+      "session": "afternoon",
+      "generated_at": "2026-12-02T16:00:13+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Những câu nói nổi tiếng của Warren Buffett",
+          "link": "https://vnexpress.net/nhung-cau-noi-noi-tieng-cua-warren-buffett-5151288.html",
+          "pubDate": "Wed, 02 Dec 2026 13:48:27 +0700",
+          "sourceCount": 4,
+          "sources": [
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Thủ tướng: Khả năng đạt mục tiêu tăng trưởng hai chữ số là hiện hữu",
+          "link": "https://vnexpress.net/thu-tuong-kha-nang-dat-muc-tieu-tang-truong-hai-chu-so-la-hien-huu-5151299.html",
+          "pubDate": "Wed, 02 Dec 2026 13:36:50 +0700",
+          "sourceCount": 3,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Đón tin vui từ HoSE, cổ phiếu Hóa chất Đức Giang tăng kịch trần giữa phiên thị trường rực lửa",
+          "link": "https://stockbiz.vn/tin-tuc/don-tin-vui-tu-hose-co-phieu-hoa-chat-duc-giang-tang-kich-tran-giua-phien-thi-truong-ruc-lua/43002904",
+          "pubDate": "Wed, 02 Dec 2026 08:37:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Tiền đổ vào cổ phiếu ngân hàng, chứng khoán khởi sắc đầu tháng 12",
+          "link": "https://stockbiz.vn/tin-tuc/tien-do-vao-co-phieu-ngan-hang-chung-khoan-khoi-sac-dau-thang-12/42988073",
+          "pubDate": "Wed, 02 Dec 2026 05:01:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Cổ phiếu đáng chú ý ngày 2/12: TCB, MSN, STB",
+          "link": "https://stockbiz.vn/tin-tuc/co-phieu-dang-chu-y-ngay-212-tcb-msn-stb/42993767",
+          "pubDate": "Wed, 02 Dec 2026 02:53:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "VN-Index có thể tiếp tục rung lắc, nhà đầu tư cần thận trọng",
+          "link": "https://stockbiz.vn/tin-tuc/vn-index-co-the-tiep-tuc-rung-lac-nha-dau-tu-can-than-trong/42990503",
+          "pubDate": "Tue, 01 Dec 2026 23:34:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        },
+        {
+          "title": "VN-Index hồi phục nhẹ nhưng cần thời gian xác nhận tính bền vững",
+          "link": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nhung-can-thoi-gian-xac-nhan-tinh-ben-vung.htm",
+          "pubDate": "Tue, 01 Dec 2026 16:03:44 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Công an phát thông báo nóng tới người dân đang sử dụng phần mềm máy tính Microsoft 365",
+          "link": "https://markettimes.vn/cong-an-phat-thong-bao-nong-toi-nguoi-dan-dang-su-dung-phan-mem-may-tinh-microsoft-365-135111.html",
+          "pubDate": "Wed, 2 Dec 2026 15:54:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [
+        {
+          "ticker": "MSN",
+          "count": 1
+        },
+        {
+          "ticker": "STB",
+          "count": 1
+        },
+        {
+          "ticker": "TCB",
+          "count": 1
+        }
+      ],
+      "title": "Báo cáo cuối phiên 02/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1669.74,
+            "change": -6.33,
+            "changePct": -0.38,
+            "tradingValue": 13726.87,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1772.48,
+            "change": -12.94,
+            "changePct": -0.72,
+            "tradingValue": 8332.86,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 225.36,
+            "change": -1.95,
+            "changePct": -0.86,
+            "tradingValue": 443.42,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.75,
+            "change": 0.22,
+            "changePct": 0.18,
+            "tradingValue": 636.1,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 0.17,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "PLX",
+              "changePct": 0.82
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.03,
+            "up": 3,
+            "down": 2,
+            "total": 6,
+            "leader": {
+              "ticker": "NVL",
+              "changePct": 1.0
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -0.15,
+            "up": 1,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "NKG",
+              "changePct": 1.78
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": -0.36,
+            "up": 2,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 0.4
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -0.43,
+            "up": 0,
+            "down": 4,
+            "total": 4,
+            "leader": {
+              "ticker": "KBC",
+              "changePct": -0.19
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.63,
+            "up": 3,
+            "down": 5,
+            "total": 8,
+            "leader": {
+              "ticker": "ACB",
+              "changePct": 2.78
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.77,
+            "up": 1,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "VNM",
+              "changePct": 0.56
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -1.2,
+            "up": 0,
+            "down": 6,
+            "total": 6,
+            "leader": {
+              "ticker": "HCM",
+              "changePct": -0.44
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "ACB",
+              "last": 20350,
+              "changePct": 2.78,
+              "volume": 1983250
+            },
+            {
+              "ticker": "NKG",
+              "last": 11450,
+              "changePct": 1.78,
+              "volume": 472980
+            },
+            {
+              "ticker": "NVL",
+              "last": 10100,
+              "changePct": 1.0,
+              "volume": 770140
+            },
+            {
+              "ticker": "PLX",
+              "last": 30650,
+              "changePct": 0.82,
+              "volume": 84500
+            },
+            {
+              "ticker": "VNM",
+              "last": 54300,
+              "changePct": 0.56,
+              "volume": 408760
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "VPB",
+              "last": 20100,
+              "changePct": -2.9,
+              "volume": 864570
+            },
+            {
+              "ticker": "MSN",
+              "last": 68200,
+              "changePct": -1.87,
+              "volume": 249500
+            },
+            {
+              "ticker": "VCI",
+              "last": 18450,
+              "changePct": -1.86,
+              "volume": 535420
+            },
+            {
+              "ticker": "TCB",
+              "last": 21200,
+              "changePct": -1.85,
+              "volume": 1379420
+            },
+            {
+              "ticker": "VCB",
+              "last": 49500,
+              "changePct": -1.59,
+              "volume": 383350
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "MBB",
+              "last": 18550,
+              "changePct": -0.8,
+              "volume": 2651990
+            },
+            {
+              "ticker": "ACB",
+              "last": 20350,
+              "changePct": 2.78,
+              "volume": 1983250
+            },
+            {
+              "ticker": "VIX",
+              "last": 11950,
+              "changePct": -1.24,
+              "volume": 1960190
+            },
+            {
+              "ticker": "TCB",
+              "last": 21200,
+              "changePct": -1.85,
+              "volume": 1379420
+            },
+            {
+              "ticker": "SSI",
+              "last": 18950,
+              "changePct": -1.56,
+              "volume": 946890
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 6,33 điểm (-0,38%) phiên 02/12, đạt 1.669,74 điểm, giá trị giao dịch 13.726,87 tỷ đồng. Nhóm ngành mạnh nhất: Dầu khí (bình quân 0,17%, 2/4 mã tăng); yếu nhất: Chứng khoán (-1,20%). Tăng mạnh: ACB (+2,78%), NKG (+1,78%), NVL (+1,00%). Giảm mạnh: VPB (-2,90%), MSN (-1,87%), VCI (-1,86%)."
+      },
+      "summary": "VN-Index giảm 6,33 điểm (-0,38%) phiên 02/12, đạt 1.669,74 điểm, giá trị giao dịch 13.726,87 tỷ đồng. Nhóm ngành mạnh nhất: Dầu khí (bình quân 0,17%, 2/4 mã tăng); yếu nhất: Chứng khoán (-1,20%). Tăng mạnh: ACB (+2,78%), NKG (+1,78%), NVL (+1,00%). Giảm mạnh: VPB (-2,90%), MSN (-1,87%), VCI (-1,86%). Tin được nhiều nguồn đưa nhất: \"Những câu nói nổi tiếng của Warren Buffett\" (4 nguồn)."
+    },
+    {
+      "date": "2026-12-02",
       "session": "morning",
       "generated_at": "2026-12-02T08:30:11+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
