@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "date": "2026-12-02",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-02T08:14:38+07:00",
+      "title": "Bản tin sáng 02/12: VN-Index tăng 1,42% lên 1.676, khối ngoại bán ròng",
+      "summary": "Phiên tham chiếu 01/12, VN-Index đạt 1.676,07 điểm (+23,43; +1,42%). Tổng GTGD HOSE 12.753 tỷ, khớp lệnh khoảng 9.264 tỷ, thỏa thuận 3.490 tỷ. Khối ngoại bán ròng khoảng 247 tỷ, tự doanh bán ròng khoảng 161 tỷ. Kịch bản phiên 02/12 nghiêng về Cơ sở, vùng 1.660-1.690.",
+      "key_findings": [
+        "VN-Index 1.676,07 (+23,43; +1,42%).",
+        "GTGD HOSE 12.753 tỷ; khớp lệnh 9.264 tỷ (TCBS/CafeF) hoặc 9.476 tỷ (ANTĐ); thỏa thuận 3.490 tỷ.",
+        "Khối ngoại bán ròng khoảng 247 tỷ, trong đó chứng chỉ quỹ FUEVFVND bị bán khoảng 282 tỷ (đối ứng tự doanh mua ròng 281 tỷ).",
+        "Tự doanh bán ròng khoảng 161 tỷ.",
+        "Ba mã nổi bật: MBB 5,0; FRT 5,0; TCB 4,5. Dự bị: MSN 4,0; VPB 4,0."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 02/12",
+          "items": [
+            "Nghiêng về kịch bản Cơ sở, vùng 1.660-1.690.",
+            "Mất mốc 1.650 thì thận trọng hơn."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 247 tỷ; FUEVFVND bị bán khoảng 282 tỷ.",
+            "Tự doanh: bán ròng khoảng 161 tỷ (đối ứng mua ròng 281 tỷ ở chứng chỉ quỹ).",
+            "Thỏa thuận: 3.490 tỷ."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 01/12: S&P 500 +0,8%, Nasdaq +1,3%, Dow +0,2%."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (5,0) và TCB (4,5) nằm trong nhóm nổi bật, VPB (4,0) là mã dự bị theo dõi."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT đạt 5,0 điểm, thuộc nhóm mã theo dõi nổi bật của phiên."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN 4,0 điểm, nằm trong danh sách dự bị."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "MBB",
+          "note": "Điểm 5,0, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 5,0, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "MSN",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 4,0, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi.",
+        "Chờ khớp lệnh vượt 9.264 tỷ và đà tăng lan rộng.",
+        "Mất 1.650 thì thận trọng hơn."
+      ],
+      "sources": [
+        "TCBS",
+        "CafeF",
+        "ANTĐ"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-01",
       "session": "afternoon",
       "kind": "bulletin",
