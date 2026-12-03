@@ -1,6 +1,318 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "session": "morning",
+      "generated_at": "2026-12-03T08:30:10+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "VN-Index giảm nhẹ, áp lực bán gia tăng trước ngưỡng 1700 điểm",
+          "link": "https://vneconomy.vn/vn-index-giam-nhe-ap-luc-ban-gia-tang-truoc-nguong-1700-diem.htm",
+          "pubDate": "Thu, 03 Dec 2026 00:25:42 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Tỷ phú Phạm Nhật Vượng đã rót bao nhiêu tiền vào VinFast?",
+          "link": "https://dantri.com.vn/kinh-doanh/ty-phu-pham-nhat-vuong-da-rot-bao-nhieu-tien-vao-vinfast-20261203003634158.htm",
+          "pubDate": "Thu, 03 Dec 2026 06:21:23 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Chứng khoán ngày 18.11: 272 cổ phiếu giảm giá, khối ngoại bán ròng hơn 1.100 tỉ đồng",
+          "link": "https://thanhnien.vn/chung-khoan-ngay-1811-272-co-phieu-giam-gia-khoi-ngoai-ban-rong-hon-1100-ti-dong-185261118162858855.htm",
+          "pubDate": "Wed, 02 Dec 2026 18:53:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Thanh Niên Chứng khoán"
+          ]
+        },
+        {
+          "title": "Ngân hàng Nhà nước bổ sung gần 50.000 tỉ đồng hỗ trợ thanh khoản cuối năm",
+          "link": "https://tuoitre.vn/ngan-hang-nha-nuoc-bo-sung-gan-50000-ti-dong-ho-tro-thanh-khoan-cuoi-nam-100261202171547295.htm",
+          "pubDate": "Wed, 02 Dec 2026 21:28:48 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Tuổi Trẻ Chứng khoán",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Chứng khoán phái sinh ngày 03/12/2026: Tốt xấu đan xen",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-ngay-03122026-tot-xau-dan-xen-1636-1520027.htm",
+          "pubDate": "Wed, 02 Dec 2026 20:00:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "Top cổ phiếu đáng chú ý đầu phiên 03/12",
+          "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0312-830-1520126.htm",
+          "pubDate": "Thu, 03 Dec 2026 08:00:00 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 03 Dec 2026 00:10:18 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "'It used to be against my morals': The young defence entrepreneurs",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 03 Dec 2026 00:08:05 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Bản tin sáng 03/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1669.74,
+            "change": -6.33,
+            "changePct": -0.38,
+            "tradingValue": 13726.87,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1772.48,
+            "change": -12.94,
+            "changePct": -0.72,
+            "tradingValue": 8332.86,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 225.36,
+            "change": -1.95,
+            "changePct": -0.86,
+            "tradingValue": 443.42,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.75,
+            "change": 0.22,
+            "changePct": 0.18,
+            "tradingValue": 636.1,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 0.17,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "PLX",
+              "changePct": 0.82
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.03,
+            "up": 3,
+            "down": 2,
+            "total": 6,
+            "leader": {
+              "ticker": "NVL",
+              "changePct": 1.0
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -0.15,
+            "up": 1,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "NKG",
+              "changePct": 1.78
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": -0.36,
+            "up": 2,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 0.4
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -0.43,
+            "up": 0,
+            "down": 4,
+            "total": 4,
+            "leader": {
+              "ticker": "KBC",
+              "changePct": -0.19
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.63,
+            "up": 3,
+            "down": 5,
+            "total": 8,
+            "leader": {
+              "ticker": "ACB",
+              "changePct": 2.78
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.77,
+            "up": 1,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "VNM",
+              "changePct": 0.56
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -1.2,
+            "up": 0,
+            "down": 6,
+            "total": 6,
+            "leader": {
+              "ticker": "HCM",
+              "changePct": -0.44
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "ACB",
+              "last": 20350,
+              "changePct": 2.78,
+              "volume": 1983250
+            },
+            {
+              "ticker": "NKG",
+              "last": 11450,
+              "changePct": 1.78,
+              "volume": 472980
+            },
+            {
+              "ticker": "NVL",
+              "last": 10100,
+              "changePct": 1.0,
+              "volume": 770140
+            },
+            {
+              "ticker": "PLX",
+              "last": 30650,
+              "changePct": 0.82,
+              "volume": 84500
+            },
+            {
+              "ticker": "VNM",
+              "last": 54300,
+              "changePct": 0.56,
+              "volume": 408760
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "VPB",
+              "last": 20100,
+              "changePct": -2.9,
+              "volume": 864570
+            },
+            {
+              "ticker": "MSN",
+              "last": 68200,
+              "changePct": -1.87,
+              "volume": 249500
+            },
+            {
+              "ticker": "VCI",
+              "last": 18450,
+              "changePct": -1.86,
+              "volume": 535420
+            },
+            {
+              "ticker": "TCB",
+              "last": 21200,
+              "changePct": -1.85,
+              "volume": 1379420
+            },
+            {
+              "ticker": "VCB",
+              "last": 49500,
+              "changePct": -1.59,
+              "volume": 383350
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "MBB",
+              "last": 18550,
+              "changePct": -0.8,
+              "volume": 2651990
+            },
+            {
+              "ticker": "ACB",
+              "last": 20350,
+              "changePct": 2.78,
+              "volume": 1983250
+            },
+            {
+              "ticker": "VIX",
+              "last": 11950,
+              "changePct": -1.24,
+              "volume": 1960190
+            },
+            {
+              "ticker": "TCB",
+              "last": 21200,
+              "changePct": -1.85,
+              "volume": 1379420
+            },
+            {
+              "ticker": "SSI",
+              "last": 18950,
+              "changePct": -1.56,
+              "volume": 946890
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 6,33 điểm (-0,38%) phiên 02/12, đạt 1.669,74 điểm, giá trị giao dịch 13.726,87 tỷ đồng. Nhóm ngành mạnh nhất: Dầu khí (bình quân 0,17%, 2/4 mã tăng); yếu nhất: Chứng khoán (-1,20%). Tăng mạnh: ACB (+2,78%), NKG (+1,78%), NVL (+1,00%). Giảm mạnh: VPB (-2,90%), MSN (-1,87%), VCI (-1,86%)."
+      },
+      "market_from": "2026-12-02",
+      "summary": "Phiên trước: VN-Index giảm 6,33 điểm (-0,38%) phiên 02/12, đạt 1.669,74 điểm, giá trị giao dịch 13.726,87 tỷ đồng. Nhóm ngành mạnh nhất: Dầu khí (bình quân 0,17%, 2/4 mã tăng); yếu nhất: Chứng khoán (-1,20%). Tăng mạnh: ACB (+2,78%), NKG (+1,78%), NVL (+1,00%). Giảm mạnh: VPB (-2,90%), MSN (-1,87%), VCI (-1,86%). Tin được nhiều nguồn đưa nhất: \"VN-Index giảm nhẹ, áp lực bán gia tăng trước ngưỡng 1700 điểm\" (2 nguồn)."
+    },
+    {
       "date": "2026-12-02",
       "session": "afternoon",
       "generated_at": "2026-12-02T16:00:13+07:00",
