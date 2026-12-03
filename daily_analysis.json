@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-03T08:18:22+07:00",
+      "title": "Bản tin sáng 03/12: Nghiêng về kịch bản Cơ sở 1.650-1.680, rủi ro lệch xuống",
+      "summary": "VN-Index phiên tham chiếu 02/12 đóng cửa 1.669,74 điểm (-6,33; -0,38%). Tổng GTGD HOSE 13.726,9 tỷ đồng, trong đó khớp lệnh 9.214,9 tỷ và thỏa thuận 4.512 tỷ. Khối ngoại bán ròng 1.510 tỷ, tự doanh mua ròng 568,6 tỷ. Phiên 03/12 nghiêng về vùng 1.650-1.680, rủi ro lệch xuống; bản tin dạng rút gọn, bảng và phụ lục xem bản HTML.",
+      "key_findings": [
+        "VN-Index đóng cửa 1.669,74 (-0,38%), thanh khoản HOSE 13.726,9 tỷ đồng",
+        "Khối ngoại bán ròng 1.510 tỷ; tự doanh mua ròng 568,6 tỷ (nguồn khác ghi 681 tỷ)",
+        "Giao dịch thỏa thuận lớn: 4.512 tỷ đồng",
+        "Mã theo dõi nổi bật: FRT 5,5; ACB 5,0; VNM 4,5; dự bị MBB 4,5, VHM 4,0",
+        "Không mua đuổi; chỉ tích cực hơn khi đóng cửa trên 1.689 kèm thanh khoản cải thiện"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 03/12",
+          "items": [
+            "Cơ sở: VN-Index dao động vùng 1.650-1.680, nghiêng về kịch bản này",
+            "Tiêu cực: rủi ro lệch xuống dưới vùng 1.650",
+            "Tích cực: cần đóng cửa trên 1.689 kèm khớp lệnh cải thiện"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 1.510 tỷ đồng",
+            "Tự doanh: mua ròng 568,6 tỷ đồng (nguồn khác ghi 681 tỷ)",
+            "Thỏa thuận: 4.512 tỷ đồng trong tổng GTGD 13.726,9 tỷ"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bán lẻ",
+          "view": "FRT là mã được điểm cao nhất trong danh sách theo dõi (5,5)."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "ACB (5,0) nằm trong nhóm theo dõi nổi bật; MBB (4,5) ở danh sách dự bị."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM được 4,5 điểm, nằm trong nhóm theo dõi nổi bật."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM (4,0) ở danh sách dự bị."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 5,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "ACB",
+          "note": "Điểm 5,0, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,5, danh sách dự bị."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Điểm 4,0, danh sách dự bị."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi",
+        "Tích cực hơn khi VN-Index đóng cửa trên 1.689 kèm khớp lệnh cải thiện",
+        "Dưới 1.650 thì rà soát margin"
+      ],
+      "sources": [
+        "TCBS",
+        "CafeF",
+        "Vietstock"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-02",
       "session": "afternoon",
       "kind": "bulletin",
