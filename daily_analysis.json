@@ -2,6 +2,90 @@
   "items": [
     {
       "date": "2026-12-03",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-03T13:16:31+07:00",
+      "title": "Bản tin trưa 03/12: VN-Index thủng hỗ trợ 1.650, khối ngoại bán ròng mạnh",
+      "summary": "VN-Index chốt phiên sáng 1.644,88 điểm (-24,86; -1,49%), thủng hỗ trợ 1.650. HOSE có 59 mã tăng, 226 mã giảm. Thanh khoản phiên sáng đạt 5.606 tỷ đồng (thỏa thuận 742,8 tỷ), cao hơn 11,9% so với phiên sáng 02/12. Khối ngoại bán ròng 447,4 tỷ lúc 10h30, VIC và VHM chiếm khoảng 79%. Đây là bản nhanh, chưa quét dòng tiền theo mã.",
+      "key_findings": [
+        "VN-Index phiên sáng 1.644,88 (-1,49%), thủng hỗ trợ 1.650",
+        "Độ rộng tiêu cực: 59 mã tăng, 226 mã giảm",
+        "GTGD phiên sáng 5.606 tỷ, tăng 11,9% so với phiên sáng hôm qua",
+        "Khối ngoại bán ròng 447,4 tỷ lúc 10h30, VIC và VHM chiếm khoảng 79%",
+        "Phiên chiều nghiêng về kịch bản Cơ sở 1.630-1.650, rủi ro lệch xuống"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 03/12",
+          "items": [
+            "Cơ sở: VN-Index dao động 1.630-1.650",
+            "Tiêu cực: rủi ro lệch xuống dưới vùng 1.630 nếu lực bán tiếp tục",
+            "Chờ tín hiệu: đóng cửa lấy lại được 1.650"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 447,4 tỷ lúc 10h30, VIC và VHM chiếm khoảng 79%",
+            "Thỏa thuận: 742,8 tỷ trong phiên sáng"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "VIC và VHM chiếm khoảng 79% lượng bán ròng của khối ngoại phiên sáng (tổng 447,4 tỷ), tạo áp lực lên nhóm."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "ACB được giữ ở điểm 5,0; MBB (4,5) và TCB (3,5) nằm trong danh sách dự bị."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT điểm 5,5, tạm giữ."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM điểm 5,0, nằm trong nhóm mã theo dõi nổi bật."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 5,5, tạm giữ."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 5,0, theo dõi."
+        },
+        {
+          "ticker": "ACB",
+          "note": "Điểm 5,0, tạm giữ."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Dự bị, điểm 4,5."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Dự bị, điểm 3,5."
+        }
+      ],
+      "action_items": [
+        "Không bắt đáy sớm",
+        "Rà soát margin",
+        "Chờ đóng cửa lấy lại 1.650"
+      ],
+      "sources": [
+        "CafeF",
+        "Vietstock",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-03",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
