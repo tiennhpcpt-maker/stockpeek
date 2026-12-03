@@ -2,6 +2,93 @@
   "items": [
     {
       "date": "2026-12-03",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-03T16:19:51+07:00",
+      "title": "Bản tin chiều 03/12: VN-Index giảm 1,20% về 1.649,74, khối ngoại bán ròng mạnh",
+      "summary": "VN-Index đóng cửa 1.649,74 điểm (-20,00; -1,20%). Tổng GTGD HOSE 12.874,9 tỷ đồng, giảm 6,2% so với 02/12 và thấp hơn trung bình 30 phiên khoảng 11% (tự tính). Khối ngoại bán ròng khoảng 974 tỷ trên HOSE, VIC và VHM chiếm khoảng 81%. Kịch bản 04/12 nghiêng về vùng cơ sở 1.630-1.660, rủi ro lệch xuống.",
+      "key_findings": [
+        "VN-Index giảm 20 điểm (-1,20%) về 1.649,74",
+        "GTGD HOSE 12.874,9 tỷ, thấp hơn TB30 phiên khoảng 11%",
+        "Khối ngoại bán ròng khoảng 974 tỷ, VIC và VHM chiếm khoảng 81%",
+        "Tự doanh 03/12: chưa có số",
+        "Mã nổi bật: VNM 5,5; HPG 4,5; FRT 4,5; dự bị TCB 4,0, MBB 3,5"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 04/12",
+          "items": [
+            "Cơ sở: vùng 1.630-1.660, nghiêng về kịch bản này",
+            "Rủi ro: lệch xuống dưới vùng cơ sở"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 974 tỷ trên HOSE, VIC và VHM chiếm khoảng 81%",
+            "Tự doanh: chưa có số"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "VIC và VHM chiếm khoảng 81% giá trị bán ròng của khối ngoại (khoảng 974 tỷ) trong phiên 03/12."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM được chấm 5,5 điểm, cao nhất trong nhóm mã theo dõi nổi bật."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG được chấm 4,5 điểm, nằm trong nhóm mã theo dõi nổi bật."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được chấm 4,5 điểm, nằm trong nhóm mã theo dõi nổi bật."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "TCB (4,0) và MBB (3,5) nằm trong nhóm mã dự bị."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 5,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 4,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,5, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa bắt đáy sớm",
+        "Đánh giá lại khi VN-Index đóng cửa trên 1.660",
+        "Dưới 1.634 ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "CafeF",
+        "Vietstock",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-03",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
