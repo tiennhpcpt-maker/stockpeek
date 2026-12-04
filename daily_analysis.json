@@ -2,6 +2,85 @@
   "items": [
     {
       "date": "2026-12-04",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-04T13:16:52+07:00",
+      "title": "Bản tin trưa 04/12: VN-Index giảm nhẹ phiên sáng, nghiêng về kịch bản đi ngang 1.635-1.655",
+      "summary": "VN-Index chốt phiên sáng 04/12 ở 1.647,02 điểm (-2,72; -0,16%), HOSE có 71 mã tăng, 216 mã giảm. Thanh khoản phiên sáng đạt 6.090,8 tỷ đồng (thỏa thuận 1.281,6 tỷ), cao hơn 8,6% so với phiên sáng 03/12. Khối ngoại bán ròng hơn 190 tỷ trên HOSE; số liệu tự doanh chưa có. Đây là bản nhanh nên chưa quét dòng tiền chi tiết theo mã.",
+      "key_findings": [
+        "VN-Index 1.647,02 điểm (-0,16%), độ rộng tiêu cực: 71 mã tăng so với 216 mã giảm.",
+        "Thanh khoản phiên sáng 6.090,8 tỷ đồng, tăng 8,6% so với phiên sáng hôm trước.",
+        "Khối ngoại bán ròng hơn 190 tỷ trên HOSE; tự doanh phiên sáng chưa có số.",
+        "Mã theo dõi nổi bật (tạm tính): FRT 5,5; VNM 5,0; FPT 4,0; dự bị TCB 4,0 và MBB 3,5.",
+        "Phiên chiều nghiêng về kịch bản Cơ sở 1.635-1.655, rủi ro lệch xuống."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 04/12",
+          "items": [
+            "Cơ sở: VN-Index dao động quanh vùng 1.635-1.655.",
+            "Rủi ro: lệch xuống; đóng cửa dưới 1.630 thì ưu tiên giảm tỷ trọng."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng hơn 190 tỷ trên HOSE trong phiên sáng.",
+            "Tự doanh: chưa có số.",
+            "Thỏa thuận: 1.281,6 tỷ trong tổng GTGD 6.090,8 tỷ."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bán lẻ",
+          "view": "FRT là mã được chấm điểm cao nhất trong danh sách theo dõi phiên này (5,5)."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong nhóm theo dõi nổi bật với điểm 5,0."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "TCB (4,0) và MBB (3,5) nằm ở nhóm dự bị theo dõi."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm theo dõi 5,5 (tạm tính), cao nhất trong ba mã nổi bật."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm theo dõi 5,0 (tạm tính)."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm theo dõi 4,0 (tạm tính)."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Mã dự bị, điểm 4,0."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Mã dự bị, điểm 3,5."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi nhịp hồi.",
+        "Rà soát lại margin.",
+        "Nếu VN-Index đóng cửa dưới 1.630 thì ưu tiên giảm tỷ trọng."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-04",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
