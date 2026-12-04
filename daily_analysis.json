@@ -2,6 +2,85 @@
   "items": [
     {
       "date": "2026-12-04",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-04T16:17:11+07:00",
+      "title": "Bản tin chiều 04/12: VN-Index đóng cửa 1.659,55, hồi nhẹ nhưng chưa mua đuổi",
+      "summary": "VN-Index đóng cửa 1.659,55 điểm (+9,81; +0,59%), cả tuần tăng 5,65 điểm. Tổng GTGD HOSE 13.587,8 tỷ đồng, gồm khớp lệnh khoảng 9.089 tỷ và thỏa thuận 4.499 tỷ. Khối ngoại mua ròng khoảng 165 tỷ trên HOSE; số liệu tự doanh chưa có. Đây là bản nhanh, chưa quét dòng tiền chi tiết theo từng mã.",
+      "key_findings": [
+        "VN-Index 1.659,55 (+0,59%), cả tuần +5,65 điểm.",
+        "GTGD HOSE 13.587,8 tỷ, trong đó thỏa thuận chiếm 4.499 tỷ.",
+        "Khối ngoại mua ròng khoảng 165 tỷ trên HOSE; tự doanh chưa có số.",
+        "Mã theo dõi nổi bật: FRT 6,0; TCB 4,5; FPT 4,0. Dự bị: MBB 4,0; VNM 3,5.",
+        "Phiên 07/12 nghiêng về kịch bản Cơ sở 1.645-1.670, rủi ro lệch xuống do yếu tố quốc tế."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 07/12",
+          "items": [
+            "Cơ sở: VN-Index dao động 1.645-1.670.",
+            "Tiêu cực: rủi ro lệch xuống do diễn biến quốc tế."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 165 tỷ trên HOSE.",
+            "Thỏa thuận: khoảng 4.499 tỷ trong tổng GTGD 13.587,8 tỷ."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "TCB được chấm 4,5 và MBB 4,0 (dự bị), nằm trong nhóm theo dõi của phiên."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT dẫn đầu danh sách theo dõi với điểm 6,0."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong nhóm dự bị với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 6,0, cao nhất trong nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 3,5, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi.",
+        "Chờ VN-Index đóng cửa trên 1.662 kèm khớp lệnh tăng.",
+        "Nếu xuống dưới 1.640 thì ưu tiên giảm rủi ro."
+      ],
+      "sources": [
+        "CafeF",
+        "Vietstock",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-04",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
