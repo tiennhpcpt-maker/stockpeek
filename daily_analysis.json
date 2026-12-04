@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "date": "2026-12-04",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-04T08:16:33+07:00",
+      "title": "Bản tin sáng 04/12: VN-Index giảm 1,20%, thanh khoản thấp, nghiêng về vùng 1.630-1.660",
+      "summary": "VN-Index đóng cửa phiên tham chiếu 03/12 tại 1.649,74 điểm (-20,00; -1,20%). Tổng GTGD HOSE 12.874,9 tỷ đồng, thấp hơn trung bình 30 phiên khoảng 11%. Khối ngoại bán ròng 975,8 tỷ, tự doanh bán ròng 59,1 tỷ, khối trong nước mua đối ứng khoảng 1.035 tỷ (suy luận). Bản tin ngắn, chưa kèm đầy đủ bảng và phụ lục chi tiết.",
+      "key_findings": [
+        "VN-Index 1.649,74 (-1,20%), thanh khoản thấp hơn TB30 khoảng 11%",
+        "Khối ngoại bán ròng 975,8 tỷ; tự doanh bán ròng 59,1 tỷ",
+        "Trong nước (không gồm tự doanh, suy luận) mua đối ứng khoảng 1.035 tỷ",
+        "Mã theo dõi nổi bật: VNM 5,5; FRT 5,0; TCB 4,0; dự bị FPT 3,5, HPG 3,5",
+        "Kịch bản 04/12 nghiêng về Cơ sở 1.630-1.660, rủi ro lệch xuống"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 04/12",
+          "items": [
+            "Cơ sở: vùng 1.630-1.660 là kịch bản nghiêng về, rủi ro lệch xuống."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 975,8 tỷ",
+            "Tự doanh: bán ròng 59,1 tỷ",
+            "Trong nước (suy luận): mua đối ứng khoảng 1.035 tỷ"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "TCB nằm trong nhóm theo dõi nổi bật với điểm 4,0."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT nằm trong nhóm theo dõi nổi bật với điểm 5,0."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM dẫn đầu nhóm theo dõi với điểm 5,5."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG nằm trong danh sách dự bị với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 5,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 5,0, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,0, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, danh sách dự bị."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,5, danh sách dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa bắt đáy sớm",
+        "Đánh giá lại khi VN-Index đóng cửa trên 1.660",
+        "Nếu giảm dưới 1.630 thì ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "Email TCBS 03/12",
+        "Bản tin chiều 03/12"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-03",
       "session": "afternoon",
       "kind": "bulletin",
