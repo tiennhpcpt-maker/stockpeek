@@ -2,6 +2,317 @@
   "items": [
     {
       "date": "2026-12-04",
+      "session": "afternoon",
+      "generated_at": "2026-12-04T16:00:59+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Khối ngoại mua ròng, blue-chips phục hồi giúp VN-Index đảo chiều thành công",
+          "link": "https://vneconomy.vn/khoi-ngoai-mua-rong-blue-chips-phuc-hoi-giup-vn-index-dao-chieu-thanh-cong.htm",
+          "pubDate": "Fri, 04 Dec 2026 08:28:27 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Loạt cổ phiếu ngân hàng nhỏ bất ngờ tăng mạnh",
+          "link": "https://stockbiz.vn/tin-tuc/loat-co-phieu-ngan-hang-nho-bat-ngo-tang-manh/43031925",
+          "pubDate": "Fri, 04 Dec 2026 14:41:22 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Triển vọng thị trường chứng khoán Việt Nam 2027: Cơ hội đan xen sức ép",
+          "link": "https://stockbiz.vn/tin-tuc/trien-vong-thi-truong-chung-khoan-viet-nam-2027-co-hoi-dan-xen-suc-ep/43029455",
+          "pubDate": "Fri, 04 Dec 2026 03:53:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Thanh Niên Chứng khoán"
+          ]
+        },
+        {
+          "title": "Nỗ lực thu hút dòng vốn quốc tế",
+          "link": "https://stockbiz.vn/tin-tuc/no-luc-thu-hut-dong-von-quoc-te/43024640",
+          "pubDate": "Fri, 04 Dec 2026 01:49:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        },
+        {
+          "title": "Giao dịch chứng chỉ quỹ ETF trên HoSE tăng hơn 200% về giá trị trong tháng 11",
+          "link": "https://stockbiz.vn/tin-tuc/giao-dich-chung-chi-quy-etf-tren-hose-tang-hon-200-ve-gia-tri-trong-thang-11/43038657",
+          "pubDate": "Fri, 04 Dec 2026 08:58:00 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Nâng chất lượng hoạt động công ty chứng khoán trong giai đoạn mới",
+          "link": "https://stockbiz.vn/tin-tuc/nang-chat-luong-hoat-dong-cong-ty-chung-khoan-trong-giai-doan-moi/43038655",
+          "pubDate": "Fri, 04 Dec 2026 08:58:00 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Fri, 04 Dec 2026 08:48:49 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Thuê đất khu công nghiệp hay nhà xưởng xây sẵn: Doanh nghiệp FDI đang ưu tiên tiêu chí nào trong năm 2026?",
+          "link": "https://markettimes.vn/thue-dat-khu-cong-nghiep-hay-nha-xuong-xay-san-doanh-nghiep-fdi-dang-uu-tien-tieu-chi-nao-trong-nam-2026-135201.html",
+          "pubDate": "Fri, 4 Dec 2026 15:14:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 04/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1659.55,
+            "change": 9.81,
+            "changePct": 0.59,
+            "tradingValue": 13587.75,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1766.97,
+            "change": 13.73,
+            "changePct": 0.78,
+            "tradingValue": 6521.6,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 225.67,
+            "change": 0.83,
+            "changePct": 0.37,
+            "tradingValue": 496.23,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 120.43,
+            "change": 0.09,
+            "changePct": 0.07,
+            "tradingValue": 617.33,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 2.28,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "FRT",
+              "changePct": 6.98
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 1.43,
+            "up": 4,
+            "down": 0,
+            "total": 4,
+            "leader": {
+              "ticker": "PVS",
+              "changePct": 2.23
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 1.12,
+            "up": 8,
+            "down": 0,
+            "total": 8,
+            "leader": {
+              "ticker": "TCB",
+              "changePct": 1.9
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 0.65,
+            "up": 4,
+            "down": 0,
+            "total": 6,
+            "leader": {
+              "ticker": "VIX",
+              "changePct": 1.72
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 0.59,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "SZC",
+              "changePct": 2.23
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.01,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "MSN",
+              "changePct": 0.9
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.28,
+            "up": 1,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "DXG",
+              "changePct": 1.48
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -0.59,
+            "up": 0,
+            "down": 3,
+            "total": 3,
+            "leader": {
+              "ticker": "HSG",
+              "changePct": -0.4
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "FRT",
+              "last": 160900,
+              "changePct": 6.98,
+              "volume": 119530
+            },
+            {
+              "ticker": "DGW",
+              "last": 38700,
+              "changePct": 3.06,
+              "volume": 110810
+            },
+            {
+              "ticker": "MWG",
+              "last": 69100,
+              "changePct": 2.37,
+              "volume": 521780
+            },
+            {
+              "ticker": "PVS",
+              "last": 27500,
+              "changePct": 2.23,
+              "volume": 258620
+            },
+            {
+              "ticker": "SZC",
+              "last": 18300,
+              "changePct": 2.23,
+              "volume": 49870
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "PNJ",
+              "last": 11750,
+              "changePct": -3.29,
+              "volume": 567560
+            },
+            {
+              "ticker": "NVL",
+              "last": 10150,
+              "changePct": -1.46,
+              "volume": 1070780
+            },
+            {
+              "ticker": "VNM",
+              "last": 54500,
+              "changePct": -1.27,
+              "volume": 197060
+            },
+            {
+              "ticker": "VRE",
+              "last": 23500,
+              "changePct": -1.26,
+              "volume": 365430
+            },
+            {
+              "ticker": "NKG",
+              "last": 11300,
+              "changePct": -0.88,
+              "volume": 252620
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 11850,
+              "changePct": 1.72,
+              "volume": 2038460
+            },
+            {
+              "ticker": "HPG",
+              "last": 20000,
+              "changePct": -0.5,
+              "volume": 1800020
+            },
+            {
+              "ticker": "TCB",
+              "last": 21400,
+              "changePct": 1.9,
+              "volume": 1440110
+            },
+            {
+              "ticker": "VPB",
+              "last": 20350,
+              "changePct": 0.74,
+              "volume": 1285700
+            },
+            {
+              "ticker": "SSI",
+              "last": 18800,
+              "changePct": 0.27,
+              "volume": 1160960
+            }
+          ]
+        },
+        "summary": "VN-Index tăng 9,81 điểm (0,59%) phiên 04/12, đạt 1.659,55 điểm, giá trị giao dịch 13.587,75 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 2,28%, 3/4 mã tăng); yếu nhất: Thép (-0,59%). Tăng mạnh: FRT (+6,98%), DGW (+3,06%), MWG (+2,37%). Giảm mạnh: PNJ (-3,29%), NVL (-1,46%), VNM (-1,27%)."
+      },
+      "summary": "VN-Index tăng 9,81 điểm (0,59%) phiên 04/12, đạt 1.659,55 điểm, giá trị giao dịch 13.587,75 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 2,28%, 3/4 mã tăng); yếu nhất: Thép (-0,59%). Tăng mạnh: FRT (+6,98%), DGW (+3,06%), MWG (+2,37%). Giảm mạnh: PNJ (-3,29%), NVL (-1,46%), VNM (-1,27%). Tin được nhiều nguồn đưa nhất: \"Khối ngoại mua ròng, blue-chips phục hồi giúp VN-Index đảo chiều thành công\" (2 nguồn)."
+    },
+    {
+      "date": "2026-12-04",
       "session": "morning",
       "generated_at": "2026-12-04T08:30:07+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
