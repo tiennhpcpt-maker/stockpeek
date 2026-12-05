@@ -291,11 +291,22 @@ def _is_cloudflare_ip(v):
     return any(ip in n for n in _CLOUDFLARE_NETS)
 
 
-def _log_ip_source_once(source, xff_len):
-    """Ghi 1 lần mỗi nguồn IP (chỉ tên header, không ghi IP) để kiểm tra trên log Render."""
-    if source not in _ip_source_logged:
-        _ip_source_logged.add(source)
-        print(f"[auth] IP cho giới hạn đăng nhập lấy từ {source} (X-Forwarded-For có {xff_len} phần tử)", flush=True)
+def _log_ip_source_once(source, xff_kinds):
+    """Ghi 1 lần mỗi kiểu nguồn IP (chỉ tên header + LOẠI từng phần tử XFF, không ghi IP)."""
+    key = (source, xff_kinds)
+    if key not in _ip_source_logged:
+        _ip_source_logged.add(key)
+        print(f"[auth] IP cho giới hạn đăng nhập lấy từ {source} (loại phần tử X-Forwarded-For: [{xff_kinds}])", flush=True)
+
+
+def _ip_kind(v):
+    try:
+        ip = ipaddress.ip_address(v)
+    except ValueError:
+        return "invalid"
+    if ip.is_private or ip.is_loopback or ip.is_link_local:
+        return "private"
+    return "cloudflare" if any(ip in n for n in _CLOUDFLARE_NETS) else "public"
 
 
 def _check_rate_limit(bucket, ip, limit, window):
@@ -1886,15 +1897,25 @@ class Handler(BaseHTTPRequestHandler):
         # CF-Connecting-IP chỉ đáng tin khi request thật sự đi qua Cloudflare, tức hop do
         # Render nối vào cuối X-Forwarded-For là IP thuộc dải Cloudflare. Nếu không, header
         # này là do client tự gửi (lách giới hạn theo IP) -> bỏ qua. True-Client-IP không dùng.
+        # Đọc X-Forwarded-For từ PHẢI sang trái (phần proxy tin cậy nối vào), bỏ qua IP nội
+        # bộ của Render; IP công khai đầu tiên gặp được là hop ngay trước hạ tầng Render.
         xff = [p.strip() for p in (self.headers.get("X-Forwarded-For") or "").split(",") if p.strip()]
+        kinds = ",".join(_ip_kind(x) for x in xff)
         cf_ip = (self.headers.get("CF-Connecting-IP") or "").strip()
-        if cf_ip and xff and _is_cloudflare_ip(xff[-1]) and _valid_ip(cf_ip):
-            _log_ip_source_once("CF-Connecting-IP", len(xff))
-            return cf_ip
+        for hop in reversed(xff):
+            if _ip_kind(hop) == "private":
+                continue
+            if _is_cloudflare_ip(hop) and _valid_ip(cf_ip):
+                _log_ip_source_once("CF-Connecting-IP", kinds)
+                return cf_ip
+            if _valid_ip(hop):
+                _log_ip_source_once("X-Forwarded-For (hop công khai gần nhất)", kinds)
+                return hop
+            break
         if xff:
-            _log_ip_source_once("X-Forwarded-For[-1]", len(xff))
+            _log_ip_source_once("X-Forwarded-For[-1]", kinds)
             return xff[-1]
-        _log_ip_source_once("socket", 0)
+        _log_ip_source_once("socket", "")
         return self.client_address[0]
 
     def _current_user(self):
