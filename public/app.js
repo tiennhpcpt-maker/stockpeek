@@ -115,7 +115,9 @@ function fmtVol(n) {
 function timeAgo(dateStr) {
   if (!dateStr) return "";
   const d = new Date(dateStr);
-  if (isNaN(d.getTime())) return dateStr;
+  // pubDate lấy nguyên văn từ RSS bên thứ ba: không parse được thì bỏ trống, KHÔNG trả lại chuỗi gốc
+  // (từng được chèn thẳng vào innerHTML).
+  if (isNaN(d.getTime())) return "";
   const diffMs = Date.now() - d.getTime();
   const mins = Math.floor(diffMs / 60000);
   if (mins < 1) return "vừa xong";
@@ -310,7 +312,7 @@ function renderHotNews(items, category = "stock") {
         )
         .join("");
       return `<div class="news-card">
-        <div class="source-row">${chips}${multiBadge}<span>· ${timeAgo(it.pubDate)}</span></div>
+        <div class="source-row">${chips}${multiBadge}<span>· ${escapeHtml(timeAgo(it.pubDate))}</span></div>
         <div class="title">${escapeHtml(it.title)}</div>
         ${it.summary ? `<div class="summary">${escapeHtml(it.summary)}</div>` : ""}
         <button class="link-out" data-detail-id="${detailId}">Xem nguồn đưa tin →</button>
@@ -382,7 +384,7 @@ function renderLiveNews(items, category = "stock") {
       );
       return `<div class="live-news-item">
         <a class="live-news-title" href="${escapeHtml(safeUrl(primary.link))}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a>
-        <div class="live-news-meta">${sourceLabel} · ${timeAgo(it.pubDate)}</div>
+        <div class="live-news-meta">${sourceLabel} · ${escapeHtml(timeAgo(it.pubDate))}</div>
       </div>`;
     })
     .join("");
@@ -832,7 +834,7 @@ function renderReportNews(news) {
       const href = safeUrl(n.link);
       const title = escapeHtml(n.title);
       return `<li>${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener">${title}</a>` : title}
-        <span class="rn-meta">${n.sourceCount} nguồn · ${escapeHtml((n.sources || []).join(", "))} · ${timeAgo(n.pubDate)}</span></li>`;
+        <span class="rn-meta">${n.sourceCount} nguồn · ${escapeHtml((n.sources || []).join(", "))} · ${escapeHtml(timeAgo(n.pubDate))}</span></li>`;
     })
     .join("");
   return `<div class="overview-block"><div class="overview-block-title">Tin nổi bật (nhiều nguồn cùng đưa)</div><ul class="report-news">${items}</ul></div>`;
@@ -929,7 +931,7 @@ function renderAuthArea() {
         ? `<button id="adminOpenBtn" class="auth-btn">Quản trị</button>`
         : "";
     area.innerHTML = `
-      <span class="auth-name">Xin chào, ${currentUser.name || currentUser.email}</span>
+      <span class="auth-name">Xin chào, ${escapeHtml(currentUser.name || currentUser.email)}</span>
       ${adminBtn}
       <button id="logoutBtn" class="auth-btn">Đăng xuất</button>
     `;
@@ -1571,11 +1573,27 @@ async function afterLoginSuccess() {
   refreshAllHotNews();
 }
 
+// Xoá bản lưu offline của các API cá nhân (nguồn tin, watchlist, tin tức) khi đăng xuất,
+// để máy dùng chung không hiện dữ liệu tài khoản trước khi mất mạng.
+async function clearPersonalApiCache() {
+  if (!("caches" in window)) return;
+  try {
+    for (const name of await caches.keys()) {
+      const c = await caches.open(name);
+      for (const req of await c.keys()) {
+        const path = new URL(req.url).pathname;
+        if (path === "/api/sources" || path === "/api/watchlist" || path === "/api/news") await c.delete(req);
+      }
+    }
+  } catch (e) {}
+}
+
 async function logout() {
   try {
     await fetch("/api/auth/logout", { method: "POST" });
   } catch (e) {}
   currentUser = null;
+  await clearPersonalApiCache();
   watchlist = loadWatchlist();
   renderAuthArea();
   refreshQuotes();

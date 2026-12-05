@@ -1,7 +1,7 @@
 // Service worker cho bản cài trên điện thoại (PWA).
 // Chiến lược: luôn lấy mạng trước (giá/tin phải mới), mất mạng mới dùng
 // bản đã lưu lần cuối để app vẫn mở được và hiện dữ liệu gần nhất.
-const CACHE = "stockpeek-v7";
+const CACHE = "stockpeek-v8"; // v8: bỏ các bản lưu API cá nhân của v7
 const SHELL = ["/", "/style.css", "/app.js", "/manifest.webmanifest", "/icon-192.png"];
 
 self.addEventListener("install", (event) => {
@@ -31,7 +31,9 @@ self.addEventListener("fetch", (event) => {
     // request navigate); trang HTML đã có header Cache-Control: no-cache từ server.
     (req.mode === "navigate" ? fetch(req) : fetch(req, { cache: "no-cache" }))
       .then((res) => {
-        if (res.ok) {
+        // Không lưu phản hồi gắn với tài khoản (server đánh dấu X-Personal: 1): cache chỉ
+        // khoá theo URL, lưu vào thì người dùng sau trên cùng máy có thể thấy khi mất mạng.
+        if (res.ok && res.headers.get("X-Personal") !== "1") {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(req, copy));
         }

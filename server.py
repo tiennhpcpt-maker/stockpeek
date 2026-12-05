@@ -8,12 +8,14 @@ import difflib
 import hashlib
 import hmac
 import html
+import http.client
 import ipaddress
 import json
 import os
 import re
 import secrets
 import socket
+import ssl
 import threading
 import time
 import urllib.error
@@ -262,6 +264,32 @@ _login_attempts_lock = threading.Lock()
 
 _ip_source_logged = set()
 
+# Dải IP công bố của Cloudflare (https://www.cloudflare.com/ips/).
+_CLOUDFLARE_NETS = [ipaddress.ip_network(n) for n in (
+    "173.245.48.0/20", "103.21.244.0/22", "103.22.200.0/22", "103.31.4.0/22",
+    "141.101.64.0/18", "108.162.192.0/18", "190.93.240.0/20", "188.114.96.0/20",
+    "197.234.240.0/22", "198.41.128.0/17", "162.158.0.0/15", "104.16.0.0/13",
+    "104.24.0.0/14", "172.64.0.0/13", "131.0.72.0/22",
+    "2400:cb00::/32", "2606:4700::/32", "2803:f800::/32", "2405:b500::/32",
+    "2405:8100::/32", "2a06:98c0::/29", "2c0f:f248::/32",
+)]
+
+
+def _valid_ip(v):
+    try:
+        ipaddress.ip_address(v)
+        return True
+    except ValueError:
+        return False
+
+
+def _is_cloudflare_ip(v):
+    try:
+        ip = ipaddress.ip_address(v)
+    except ValueError:
+        return False
+    return any(ip in n for n in _CLOUDFLARE_NETS)
+
 
 def _log_ip_source_once(source, xff_len):
     """Ghi 1 lần mỗi nguồn IP (chỉ tên header, không ghi IP) để kiểm tra trên log Render."""
@@ -278,9 +306,14 @@ def _check_rate_limit(bucket, ip, limit, window):
         attempts = [t for t in _login_attempts.get(key, []) if now - t < window]
         attempts.append(now)
         _login_attempts[key] = attempts
-        if len(_login_attempts) > 1000:
-            oldest = min(_login_attempts, key=lambda k: _login_attempts[k][-1])
-            del _login_attempts[oldest]
+        if len(_login_attempts) > 5000:
+            # Dọn mục đã hết hạn trước; chỉ khi vẫn quá tải mới bỏ mục cũ nhất. Khoá theo
+            # email (login_fail) nằm ở dict riêng nên không bị đẩy ra bởi khoá kẻ tấn công tự tạo.
+            for k in [k for k, v in _login_attempts.items() if now - v[-1] > 3600]:
+                del _login_attempts[k]
+            if len(_login_attempts) > 5000:
+                oldest = min(_login_attempts, key=lambda k: _login_attempts[k][-1])
+                del _login_attempts[oldest]
         return len(attempts) <= limit
 
 
@@ -295,16 +328,29 @@ LOGIN_EMAIL_FAIL_LIMIT = 8
 LOGIN_EMAIL_FAIL_WINDOW = 15 * 60
 
 
+_login_failures = {}  # email -> [timestamps]; dict RIÊNG, không chung với giới hạn theo IP
+_login_failures_lock = threading.Lock()
+LOGIN_FAILURES_MAX_KEYS = 20000
+
+
 def _login_email_locked(email):
     """True nếu email này đã sai quá giới hạn trong cửa sổ (không ghi thêm lần thử)."""
     now = time.time()
-    with _login_attempts_lock:
-        fails = [t for t in _login_attempts.get(("login_fail", email), []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
+    with _login_failures_lock:
+        fails = [t for t in _login_failures.get(email, []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
         return len(fails) >= LOGIN_EMAIL_FAIL_LIMIT
 
 
 def _record_login_failure(email):
-    _check_rate_limit("login_fail", email, LOGIN_EMAIL_FAIL_LIMIT, LOGIN_EMAIL_FAIL_WINDOW)
+    now = time.time()
+    with _login_failures_lock:
+        fails = [t for t in _login_failures.get(email, []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
+        fails.append(now)
+        _login_failures[email] = fails
+        if len(_login_failures) > LOGIN_FAILURES_MAX_KEYS:
+            # Chỉ dọn email đã hết cửa sổ; email còn đang bị khoá không bao giờ bị đẩy ra.
+            for k in [k for k, v in _login_failures.items() if now - v[-1] >= LOGIN_EMAIL_FAIL_WINDOW]:
+                del _login_failures[k]
 
 
 MIN_PASSWORD_LEN = 8
@@ -662,6 +708,23 @@ def fetch_url(url, timeout=8):
         return resp.read()
 
 
+def _is_public_ip(raw_ip):
+    try:
+        ip = ipaddress.ip_address(str(raw_ip).split("%")[0])
+    except ValueError:
+        return False
+    if getattr(ip, "ipv4_mapped", None):
+        ip = ip.ipv4_mapped
+    return not (
+        ip.is_private
+        or ip.is_loopback
+        or ip.is_link_local
+        or ip.is_reserved
+        or ip.is_multicast
+        or ip.is_unspecified
+    )
+
+
 def _is_public_hostname(hostname):
     """Chặn SSRF: nguồn RSS do người dùng (kể cả ẩn danh) nhập vào không được
     trỏ tới địa chỉ nội bộ/loopback/link-local (vd: 127.0.0.1, 169.254.169.254
@@ -672,22 +735,7 @@ def _is_public_hostname(hostname):
         return False
     if not infos:
         return False
-    for info in infos:
-        raw_ip = info[4][0].split("%")[0]
-        try:
-            ip = ipaddress.ip_address(raw_ip)
-        except ValueError:
-            return False
-        if (
-            ip.is_private
-            or ip.is_loopback
-            or ip.is_link_local
-            or ip.is_reserved
-            or ip.is_multicast
-            or ip.is_unspecified
-        ):
-            return False
-    return True
+    return all(_is_public_ip(info[4][0]) for info in infos)
 
 
 def fetch_feed_url(url, timeout=8):
@@ -702,11 +750,65 @@ def fetch_feed_url(url, timeout=8):
     # Không dùng fetch_url(): urlopen mặc định tự đi theo chuyển hướng 3xx tới BẤT KỲ địa
     # chỉ nào, nên URL công khai chỉ cần trả 302 → 127.0.0.1/169.254.169.254 là lách
     # được kiểm tra ở trên. _SafeRedirectHandler kiểm tra lại từng bước chuyển hướng.
-    with _SAFE_FEED_OPENER.open(req, timeout=timeout) as resp:
-        return resp.read(MAX_FEED_BYTES + 1)[:MAX_FEED_BYTES]
+    # Giới hạn số lượt tải feed đồng thời toàn server + hạn chót TỔNG cho mỗi lượt
+    # (timeout của urllib chỉ tính cho từng thao tác socket, server nhỏ giọt vẫn giữ
+    # luồng rất lâu). Hết suất thì từ chối ngay thay vì xếp hàng làm cạn RAM/luồng.
+    if not _FEED_FETCH_SLOTS.acquire(timeout=10):
+        raise ValueError("Máy chủ đang bận tải nguồn tin, thử lại sau")
+    try:
+        deadline = time.monotonic() + FEED_TOTAL_DEADLINE
+        with _SAFE_FEED_OPENER.open(req, timeout=timeout) as resp:
+            chunks, total = [], 0
+            while total < MAX_FEED_BYTES:
+                if time.monotonic() > deadline:
+                    raise ValueError("Nguồn RSS phản hồi quá chậm")
+                chunk = resp.read(min(64 * 1024, MAX_FEED_BYTES - total))
+                if not chunk:
+                    break
+                chunks.append(chunk)
+                total += len(chunk)
+            return b"".join(chunks)
+    finally:
+        _FEED_FETCH_SLOTS.release()
 
 
 MAX_FEED_BYTES = 5 * 1024 * 1024  # RSS thật chỉ vài trăm KB; chặn URL trả file khổng lồ
+FEED_TOTAL_DEADLINE = 20  # giây cho cả 1 lượt tải feed
+_FEED_FETCH_SLOTS = threading.BoundedSemaphore(8)
+
+
+def _check_peer_public(sock):
+    """Chống DNS rebinding: _is_public_hostname() phân giải tên miền 1 lần, nhưng urllib
+    phân giải LẠI khi kết nối - tên miền TTL 0 có thể trả IP công khai lúc kiểm rồi
+    127.0.0.1/169.254.169.254 lúc kết nối. Kiểm tra IP thật của socket đã kết nối."""
+    peer = sock.getpeername()[0]
+    if not _is_public_ip(peer):
+        sock.close()
+        raise ValueError("URL trỏ tới địa chỉ nội bộ")
+
+
+class _SafeHTTPConnection(http.client.HTTPConnection):
+    def connect(self):
+        super().connect()
+        _check_peer_public(self.sock)
+
+
+class _SafeHTTPSConnection(http.client.HTTPSConnection):
+    def connect(self):
+        # Mở TCP rồi kiểm IP TRƯỚC khi bắt tay TLS, sau đó mới bọc TLS với SNI = tên miền.
+        http.client.HTTPConnection.connect(self)
+        _check_peer_public(self.sock)
+        self.sock = self._context.wrap_socket(self.sock, server_hostname=self.host)
+
+
+class _SafeHTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(_SafeHTTPConnection, req)
+
+
+class _SafeHTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(_SafeHTTPSConnection, req, context=ssl.create_default_context())
 
 
 class _SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
@@ -719,7 +821,7 @@ class _SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-_SAFE_FEED_OPENER = urllib.request.build_opener(_SafeRedirectHandler)
+_SAFE_FEED_OPENER = urllib.request.build_opener(_SafeRedirectHandler, _SafeHTTPHandler, _SafeHTTPSHandler)
 
 
 QUOTES_FRESH_TTL = 10   # giây: dưới ngưỡng này trả cache, không gọi VPS
@@ -1747,13 +1849,17 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Referrer-Policy", "strict-origin-when-cross-origin")
         super().end_headers()
 
-    def _send_json(self, obj, status=200, set_cookie=None):
+    def _send_json(self, obj, status=200, set_cookie=None, personal=False):
         body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Cache-Control", "no-store")
+        if personal:
+            # Báo service worker không lưu offline phản hồi gắn với tài khoản (public/sw.js).
+            self.send_header("X-Personal", "1")
+            self.send_header("Vary", "Cookie")
         if set_cookie:
             self.send_header("Set-Cookie", set_cookie)
         self.end_headers()
@@ -1777,12 +1883,14 @@ class Handler(BaseHTTPRequestHandler):
         # lần là lách giới hạn đăng nhập sai (đã thử trên Render 11/2026). Ưu tiên
         # header do proxy (Cloudflare trước Render) tự ghi đè; không có thì lấy phần tử
         # proxy gần nhất nối vào cuối X-Forwarded-For.
+        # CF-Connecting-IP chỉ đáng tin khi request thật sự đi qua Cloudflare, tức hop do
+        # Render nối vào cuối X-Forwarded-For là IP thuộc dải Cloudflare. Nếu không, header
+        # này là do client tự gửi (lách giới hạn theo IP) -> bỏ qua. True-Client-IP không dùng.
         xff = [p.strip() for p in (self.headers.get("X-Forwarded-For") or "").split(",") if p.strip()]
-        for h in ("CF-Connecting-IP", "True-Client-IP"):
-            v = (self.headers.get(h) or "").strip()
-            if v:
-                _log_ip_source_once(h, len(xff))
-                return v
+        cf_ip = (self.headers.get("CF-Connecting-IP") or "").strip()
+        if cf_ip and xff and _is_cloudflare_ip(xff[-1]) and _valid_ip(cf_ip):
+            _log_ip_source_once("CF-Connecting-IP", len(xff))
+            return cf_ip
         if xff:
             _log_ip_source_once("X-Forwarded-For[-1]", len(xff))
             return xff[-1]
@@ -1865,7 +1973,7 @@ class Handler(BaseHTTPRequestHandler):
                 user = self._current_user()
                 sources = user["sources"] if user else None
                 data = get_news(sources, category)
-                self._send_json({"ok": True, "data": data["items"], "errors": data["errors"]})
+                self._send_json({"ok": True, "data": data["items"], "errors": data["errors"]}, personal=bool(user))
             except Exception as e:
                 self._send_server_error(e)
             return
@@ -1874,7 +1982,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 user = self._current_user()
                 if user:
-                    self._send_json({"ok": True, "data": user.get("sources") or [], "personal": True})
+                    self._send_json({"ok": True, "data": user.get("sources") or [], "personal": True}, personal=True)
                 else:
                     data, _ = load_sources()
                     self._send_json({"ok": True, "data": data, "personal": False})
@@ -1886,7 +1994,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 user = self._current_user()
                 if user:
-                    self._send_json({"ok": True, "data": user.get("watchlist") or [], "personal": True})
+                    self._send_json({"ok": True, "data": user.get("watchlist") or [], "personal": True}, personal=True)
                 else:
                     self._send_json({"ok": True, "data": None, "personal": False})
             except Exception as e:
@@ -2013,6 +2121,17 @@ class Handler(BaseHTTPRequestHandler):
             user = self._current_user()
             if not user:
                 self._send_json({"ok": False, "error": "Cần đăng nhập để thêm nguồn tin riêng"}, 401)
+                return
+            # Kiểm tra giới hạn TRƯỚC khi tải feed (tải + parse tới 5 MB là việc nặng).
+            if not _check_rate_limit("add_source", user["id"], 20, 3600):
+                self._send_json({"ok": False, "error": "Thêm nguồn quá nhiều lần, thử lại sau"}, 429)
+                return
+            existing = user.get("sources") or []
+            if any(s.get("name", "").lower() == name.lower() for s in existing):
+                self._send_json({"ok": False, "error": "Tên nguồn này đã tồn tại"}, 400)
+                return
+            if len([s for s in existing if _source_category(s) == category]) >= MAX_SOURCES:
+                self._send_json({"ok": False, "error": f"Chỉ cho phép tối đa {MAX_SOURCES} nguồn"}, 400)
                 return
             try:
                 validate_feed(url)
