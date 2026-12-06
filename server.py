@@ -21,6 +21,7 @@ import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -44,11 +45,17 @@ DEFAULT_SOURCES = [
 ]
 
 MAX_SOURCES = 15
+REQUEST_HEADER_DEADLINE = 15   # giây: hạn tổng đọc dòng lệnh + header
+REQUEST_BODY_DEADLINE = 15     # giây: hạn tổng đọc body JSON (≤ 64 KB)
+MAX_CONCURRENT_CONNECTIONS = 100  # kết nối xử lý đồng thời tối đa
+QUOTES_RATE_LIMIT = 60  # lần /api/quotes mỗi phút mỗi IP
 MAX_QUOTE_TICKERS = 60  # 1 lần /api/quotes: đủ cho danh mục (50) + chỉ số
 MAX_WATCHLIST = 50          # mã trong danh mục theo dõi của 1 tài khoản
 MAX_JSON_BODY = 64 * 1024   # byte; body JSON lớn hơn bị từ chối
 NEWS_CACHE_TTL = 60  # 1 phút - để Tin nóng/Tin trực tiếp cập nhật gần thời gian thực
-_news_cache = {}  # key: tuple(sorted urls) -> {"data":[...], "ts": float, "lock": Lock}
+_news_cache = {}  # key: (category, tuple(sorted urls)) -> {"data", "ts", "expires"}
+_news_fetch_locks = {}  # key -> Lock (single-flight theo key, tách khỏi cache)
+NEWS_ERROR_CACHE_TTL = 15  # giây: kết quả toàn lỗi chỉ cache ngắn
 _news_cache_meta_lock = threading.Lock()
 
 # Danh sách nguồn tin được lưu chung trong file sources.json của chính repo GitHub
@@ -540,12 +547,22 @@ def find_or_create_google_user(google_id, email, name):
         return existing
     existing_by_email = find_user_by_email(email)
     if existing_by_email:
+        if existing_by_email.get("google_id") and existing_by_email.get("google_id") != google_id:
+            # Bản ghi đã gắn với 1 tài khoản Google KHÁC (Google đổi email / email tái sử
+            # dụng): không được ghi đè google_id, nếu không chủ cũ mất tài khoản.
+            raise ValueError("Email này đã gắn với một tài khoản Google khác")
         # Tài khoản email này đã tồn tại (đăng ký thường) -> liên kết Google và BỎ mật
         # khẩu cũ: đăng ký thường không xác minh email, nên người tạo trước tài khoản
         # mang email của người khác sẽ giữ mật khẩu và vào được tài khoản sau khi chủ
         # thật đăng nhập Google (chiếm tài khoản đặt trước). Từ đó chỉ đăng nhập Google.
+        # Tên, danh mục theo dõi và nguồn tin riêng cũng do người tạo tài khoản đặt
+        # (chưa từng chứng minh sở hữu email) -> đưa về mặc định như tài khoản Google
+        # mới, để kẻ đăng ký trước không cài sẵn nguồn RSS/tên giả vào tài khoản nạn nhân.
         return update_user_data(existing_by_email["id"], lambda u: {
             **u, "google_id": google_id, "provider": "google", "salt": None, "password_hash": None,
+            "name": name or (email.split("@")[0] if email else "Người dùng Google"),
+            "watchlist": list(DEFAULT_TICKERS),
+            "sources": [dict(s) for s in DEFAULT_SOURCES],
             # Thu hồi luôn các phiên đang mở bằng mật khẩu cũ.
             "session_version": int(u.get("session_version") or 0) + 1,
         })
@@ -559,6 +576,10 @@ def find_or_create_google_user(google_id, email, name):
         if any(u.get("google_id") == google_id for u in users):
             result["user"] = next(u for u in users if u.get("google_id") == google_id)
             return data
+        if email and any((u.get("email") or "").lower() == email.lower() for u in users):
+            # Ai đó vừa đăng ký thường đúng email này (bản đọc trước đó còn cũ): không tạo
+            # bản ghi trùng email, để lần đăng nhập Google kế tiếp đi nhánh liên kết ở trên.
+            raise ValueError("Email vừa được đăng ký, vui lòng đăng nhập Google lại")
         new_user = {
             "id": secrets.token_hex(12),
             "email": email,
@@ -706,8 +727,8 @@ def remove_user_ticker(user_id, ticker):
     return updated["watchlist"]
 
 
-def validate_feed(url):
-    raw = fetch_feed_url(url, timeout=8)
+def validate_feed(url, user_source=False):
+    raw = fetch_feed_url(url, timeout=8, user_source=user_source)
     root = ET.fromstring(raw)
     if len(root.findall(".//item")) == 0:
         raise ValueError("Không tìm thấy bài viết nào — có thể URL không phải định dạng RSS")
@@ -749,7 +770,7 @@ def _is_public_hostname(hostname):
     return all(_is_public_ip(info[4][0]) for info in infos)
 
 
-def fetch_feed_url(url, timeout=8):
+def fetch_feed_url(url, timeout=8, user_source=False):
     """Fetch URL do người dùng nhập (thêm nguồn RSS) - áp thêm kiểm tra
     ngăn SSRF so với fetch_url() dùng cho các URL cố định (VPS, 24hMoney...)."""
     parsed = urlparse(url)
@@ -764,28 +785,62 @@ def fetch_feed_url(url, timeout=8):
     # Giới hạn số lượt tải feed đồng thời toàn server + hạn chót TỔNG cho mỗi lượt
     # (timeout của urllib chỉ tính cho từng thao tác socket, server nhỏ giọt vẫn giữ
     # luồng rất lâu). Hết suất thì từ chối ngay thay vì xếp hàng làm cạn RAM/luồng.
-    if not _FEED_FETCH_SLOTS.acquire(timeout=10):
+    # Nguồn do user tự thêm dùng nhóm suất RIÊNG: nguồn nhỏ giọt của 1 tài khoản không
+    # thể chiếm hết suất làm trống tin của khách ẩn danh (nguồn mặc định/admin).
+    slots = _USER_FEED_SLOTS if user_source else _FEED_FETCH_SLOTS
+    if not slots.acquire(timeout=10):
         raise ValueError("Máy chủ đang bận tải nguồn tin, thử lại sau")
+    socks = []
+    timed_out = threading.Event()
+
+    def _kill():
+        # Hạn chót TỔNG: timeout của socket chỉ tính cho từng lần recv, server gửi nhỏ
+        # giọt từng byte (lúc kết nối/chuyển hướng/đọc header hay trong 1 lần read 64KB)
+        # vẫn giữ luồng vô hạn. Hết hạn thì đóng hẳn mọi socket của lượt tải này.
+        timed_out.set()
+        for s in list(socks):
+            try:
+                s.shutdown(socket.SHUT_RDWR)
+            except OSError:
+                pass
+
+    watchdog = threading.Timer(FEED_TOTAL_DEADLINE, _kill)
+    watchdog.daemon = True
+    _feed_tls.socks = socks
+    watchdog.start()
     try:
-        deadline = time.monotonic() + FEED_TOTAL_DEADLINE
         with _SAFE_FEED_OPENER.open(req, timeout=timeout) as resp:
             chunks, total = [], 0
             while total < MAX_FEED_BYTES:
-                if time.monotonic() > deadline:
-                    raise ValueError("Nguồn RSS phản hồi quá chậm")
                 chunk = resp.read(min(64 * 1024, MAX_FEED_BYTES - total))
                 if not chunk:
                     break
                 chunks.append(chunk)
                 total += len(chunk)
+            if timed_out.is_set():
+                raise ValueError("Nguồn RSS phản hồi quá chậm")
             return b"".join(chunks)
+    except Exception:
+        if timed_out.is_set():
+            raise ValueError("Nguồn RSS phản hồi quá chậm")
+        raise
     finally:
-        _FEED_FETCH_SLOTS.release()
+        watchdog.cancel()
+        _feed_tls.socks = None
+        slots.release()
 
 
 MAX_FEED_BYTES = 5 * 1024 * 1024  # RSS thật chỉ vài trăm KB; chặn URL trả file khổng lồ
 FEED_TOTAL_DEADLINE = 20  # giây cho cả 1 lượt tải feed
-_FEED_FETCH_SLOTS = threading.BoundedSemaphore(8)
+_FEED_FETCH_SLOTS = threading.BoundedSemaphore(8)   # nguồn mặc định/admin (tin cho mọi người)
+_USER_FEED_SLOTS = threading.BoundedSemaphore(8)    # nguồn do user tự thêm + kiểm tra nguồn mới
+_feed_tls = threading.local()  # socket của lượt tải feed hiện tại (để watchdog đóng)
+
+
+def _register_feed_sock(sock):
+    socks = getattr(_feed_tls, "socks", None)
+    if socks is not None:
+        socks.append(sock)
 
 
 def _check_peer_public(sock):
@@ -802,6 +857,7 @@ class _SafeHTTPConnection(http.client.HTTPConnection):
     def connect(self):
         super().connect()
         _check_peer_public(self.sock)
+        _register_feed_sock(self.sock)
 
 
 class _SafeHTTPSConnection(http.client.HTTPSConnection):
@@ -809,7 +865,12 @@ class _SafeHTTPSConnection(http.client.HTTPSConnection):
         # Mở TCP rồi kiểm IP TRƯỚC khi bắt tay TLS, sau đó mới bọc TLS với SNI = tên miền.
         http.client.HTTPConnection.connect(self)
         _check_peer_public(self.sock)
-        self.sock = self._context.wrap_socket(self.sock, server_hostname=self.host)
+        # Bọc TLS nhưng chưa bắt tay, đăng ký socket TLS cho watchdog rồi mới bắt tay, để
+        # watchdog cắt được cả pha bắt tay chậm.
+        self.sock = self._context.wrap_socket(self.sock, server_hostname=self.host,
+                                              do_handshake_on_connect=False)
+        _register_feed_sock(self.sock)
+        self.sock.do_handshake()
 
 
 class _SafeHTTPHandler(urllib.request.HTTPHandler):
@@ -837,7 +898,12 @@ _SAFE_FEED_OPENER = urllib.request.build_opener(_SafeRedirectHandler, _SafeHTTPH
 
 QUOTES_FRESH_TTL = 10   # giây: dưới ngưỡng này trả cache, không gọi VPS
 QUOTES_STALE_TTL = 120  # giây: tới ngưỡng này vẫn trả cache ngay + làm mới ngầm
-_quotes_cache = {}      # ticker -> (dict giá, thời điểm lấy)
+_quotes_cache = {}      # ticker -> (dict giá, thời điểm lấy) — chỉ mã VPS có trả giá
+# Mã VPS không trả (sai mã/huỷ niêm yết) để ở cache RIÊNG có giới hạn: trước đây mỗi mã lạ
+# nằm vĩnh viễn trong _quotes_cache, khách ẩn danh gửi mã ngẫu nhiên làm RAM tăng mãi.
+_quotes_unknown = OrderedDict()  # ticker -> thời điểm ghi nhận là mã không có
+QUOTES_UNKNOWN_MAX = 2000
+QUOTES_UNKNOWN_TTL = 3600  # giây
 _quotes_lock = threading.Lock()
 _quotes_refreshing = set()  # các mã đang được luồng nền làm mới
 
@@ -852,6 +918,9 @@ def get_quotes(tickers):
     missing, stale = [], []
     with _quotes_lock:
         for t in tickers:
+            unknown_ts = _quotes_unknown.get(t)
+            if unknown_ts is not None and now - unknown_ts < QUOTES_UNKNOWN_TTL:
+                continue  # đã biết là mã không có, không gọi lại VPS
             entry = _quotes_cache.get(t)
             age = now - entry[1] if entry else None
             if entry is None or age >= QUOTES_STALE_TTL:
@@ -893,12 +962,16 @@ def _fetch_and_cache_quotes(tickers):
         for q in data:
             if q.get("ticker"):
                 _quotes_cache[q["ticker"]] = (q, ts)
-        # Mã VPS không trả về (sai mã/huỷ niêm yết) cũng cache là None để không
-        # gọi lại VPS (~9s trên Render) ở mọi lượt làm mới của người dùng đó.
+                _quotes_unknown.pop(q["ticker"], None)
+        # Mã VPS không trả về (sai mã/huỷ niêm yết) ghi vào cache riêng có giới hạn để
+        # không gọi lại VPS (~9s trên Render) ở mọi lượt làm mới của người dùng đó.
         returned = {q.get("ticker") for q in data}
         for t in tickers:
             if t not in returned:
-                _quotes_cache[t] = (None, ts)
+                _quotes_unknown.pop(t, None)
+                _quotes_unknown[t] = ts
+                while len(_quotes_unknown) > QUOTES_UNKNOWN_MAX:
+                    _quotes_unknown.popitem(last=False)
     return data
 
 
@@ -1709,7 +1782,7 @@ def cluster_news_items(items):
     return merged
 
 
-def _fetch_source_items(src):
+def _fetch_source_items(src, user_source=False):
     """Lấy tin từ 1 nguồn RSS. Chạy trong thread pool của get_news() nên các
     nguồn được tải song song thay vì tuần tự - quan trọng vì với 10+ nguồn,
     tải tuần tự (mỗi nguồn timeout tối đa 8s) có thể cộng dồn tới cả phút,
@@ -1722,7 +1795,7 @@ def _fetch_source_items(src):
     limit = 6 if is_foreign else 12
     items = []
     try:
-        raw = fetch_feed_url(url, timeout=8)
+        raw = fetch_feed_url(url, timeout=8, user_source=user_source)
         root = ET.fromstring(raw)
         parsed = []
         for item in root.findall(".//item")[:limit]:
@@ -1753,48 +1826,55 @@ def _fetch_source_items(src):
         return items, {"source": source, "error": str(e)}
 
 
-def get_news(sources=None, category="stock"):
+def get_news(sources=None, category="stock", user_source=False):
     if sources is None:
         sources, _ = load_sources()
     sources = [s for s in sources if _source_category(s) == category]
     key = (category, tuple(sorted(s["url"] for s in sources)))
 
     cached = _news_cache.get(key)
-    if cached and time.time() - cached["ts"] < NEWS_CACHE_TTL:
+    if cached and time.time() < cached["expires"]:
         return cached["data"]
 
     # refreshHotNews() và refreshLiveNews() ở client cùng gọi /api/news cho
     # cùng category gần như đồng thời (lúc tải trang, và mỗi 60s trùng
     # NEWS_CACHE_TTL) - khoá theo key để request đến sau đợi request đang
     # fetch xong rồi dùng chung kết quả, thay vì cả 2 cùng miss cache và tự
-    # fetch+dịch trùng lặp toàn bộ nguồn.
+    # fetch+dịch trùng lặp toàn bộ nguồn. Khoá nằm ở bảng RIÊNG (_news_fetch_locks),
+    # không nằm trong mục cache: xoá/đẩy mục cache ra không làm mất khoá của lượt đang
+    # tải, nên không thể ép nhiều lượt tải + dịch lại cùng lúc cho 1 key.
     with _news_cache_meta_lock:
-        entry = _news_cache.setdefault(key, {"data": None, "ts": 0, "lock": threading.Lock()})
-        fetch_lock = entry["lock"]
+        fetch_lock = _news_fetch_locks.setdefault(key, threading.Lock())
 
     with fetch_lock:
-        if entry["data"] is not None and time.time() - entry["ts"] < NEWS_CACHE_TTL:
-            return entry["data"]
+        cached = _news_cache.get(key)
+        if cached and time.time() < cached["expires"]:
+            return cached["data"]
 
         items = []
         errors = []
         if sources:
+            fetch_one = lambda src: _fetch_source_items(src, user_source=user_source)
             with ThreadPoolExecutor(max_workers=len(sources)) as pool:
-                for src_items, err in pool.map(_fetch_source_items, sources):
+                for src_items, err in pool.map(fetch_one, sources):
                     items.extend(src_items)
                     if err:
                         errors.append(err)
 
         merged = cluster_news_items(items)
         data = {"items": merged, "errors": errors}
-        entry["data"] = data
-        entry["ts"] = time.time()
-
+        # Lượt tải hỏng toàn bộ (không có tin nào nhưng có lỗi) chỉ cache ngắn, để sự cố
+        # tạm thời của nguồn không làm trống tin của mọi người trọn NEWS_CACHE_TTL.
+        ttl = NEWS_ERROR_CACHE_TTL if (errors and not merged) else NEWS_CACHE_TTL
+        now = time.time()
         with _news_cache_meta_lock:
+            _news_cache[key] = {"data": data, "ts": now, "expires": now + ttl}
             if len(_news_cache) > 30:
-                oldest = min(_news_cache, key=lambda k: _news_cache[k]["ts"])
-                if oldest != key:
-                    del _news_cache[oldest]
+                oldest = min((k for k in _news_cache if k != key), key=lambda k: _news_cache[k]["ts"])
+                del _news_cache[oldest]
+                lock = _news_fetch_locks.get(oldest)
+                if lock is not None and not lock.locked():
+                    del _news_fetch_locks[oldest]
         return data
 
 
@@ -1839,6 +1919,30 @@ CSP_HEADER = (
 class Handler(BaseHTTPRequestHandler):
     # Kết nối gửi request quá chậm/treo bị cắt sau 30 giây, không giữ luồng mãi.
     timeout = 30
+
+    # timeout ở trên chỉ tính cho TỪNG lần nhận dữ liệu: client gửi nhỏ giọt 1 byte/20s
+    # (slowloris) vẫn giữ luồng vô hạn. Thêm hạn chót TỔNG cho phần đọc dòng lệnh + header
+    # (watchdog đóng kết nối) và cho phần đọc body (_read_json_body).
+    def setup(self):
+        super().setup()
+        self._header_watchdog = threading.Timer(REQUEST_HEADER_DEADLINE, self._abort_connection)
+        self._header_watchdog.daemon = True
+        self._header_watchdog.start()
+
+    def _abort_connection(self):
+        try:
+            self.connection.shutdown(socket.SHUT_RDWR)
+        except OSError:
+            pass
+
+    def parse_request(self):
+        ok = super().parse_request()
+        self._header_watchdog.cancel()  # đã đọc xong header, phần xử lý không bị cắt
+        return ok
+
+    def finish(self):
+        self._header_watchdog.cancel()
+        super().finish()
 
     def end_headers(self):
         # Header bảo mật cho MỌI phản hồi (JSON, file tĩnh, redirect):
@@ -1960,6 +2064,11 @@ class Handler(BaseHTTPRequestHandler):
             return
 
         if parsed.path == "/api/quotes":
+            # Route ẩn danh, mỗi mã chưa có trong cache là 1 lần gọi VPS ~9s: giới hạn theo IP.
+            # Client tự làm mới vài lần/phút nên 60 lần/phút vẫn dư cho nhiều tab.
+            if not _check_rate_limit("quotes", self._client_ip(), QUOTES_RATE_LIMIT, 60):
+                self._send_json({"ok": False, "error": "Quá nhiều yêu cầu, thử lại sau"}, 429)
+                return
             qs = parse_qs(parsed.query)
             raw_tickers = qs.get("tickers", [",".join(DEFAULT_TICKERS)])[0]
             # Lọc mã hợp lệ và giới hạn số lượng: mỗi mã lạ là 1 lần gọi VPS + 1 mục cache
@@ -1993,7 +2102,14 @@ class Handler(BaseHTTPRequestHandler):
                     category = "stock"
                 user = self._current_user()
                 sources = user["sources"] if user else None
-                data = get_news(sources, category)
+                # Chỉ dùng nhóm suất "nguồn của user" khi tập nguồn khác danh sách mặc định;
+                # user giữ nguồn mặc định dùng chung key (và nhóm suất) với khách ẩn danh.
+                user_source = False
+                if user:
+                    default_sources, _ = load_sources()
+                    user_source = sorted(s.get("url", "") for s in sources or []) != sorted(
+                        s.get("url", "") for s in default_sources)
+                data = get_news(sources, category, user_source=user_source)
                 self._send_json({"ok": True, "data": data["items"], "errors": data["errors"]}, personal=bool(user))
             except Exception as e:
                 self._send_server_error(e)
@@ -2111,7 +2227,18 @@ class Handler(BaseHTTPRequestHandler):
         if length < 0 or length > MAX_JSON_BODY:
             # Mọi API chỉ nhận JSON vài trăm byte; không đọc cả body khổng lồ vào RAM.
             raise ValueError("Dữ liệu gửi lên quá lớn")
-        raw = self.rfile.read(length) if length else b""
+        # Đọc từng phần với hạn chót tổng, thay vì rfile.read(length) chờ đủ byte vô hạn.
+        deadline = time.monotonic() + REQUEST_BODY_DEADLINE
+        parts, got = [], 0
+        while got < length:
+            if time.monotonic() > deadline:
+                raise ValueError("Gửi dữ liệu quá chậm")
+            chunk = self.rfile.read1(length - got)
+            if not chunk:
+                break
+            parts.append(chunk)
+            got += len(chunk)
+        raw = b"".join(parts)
         if not raw:
             return {}
         data = json.loads(raw.decode("utf-8"))
@@ -2155,13 +2282,14 @@ class Handler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": f"Chỉ cho phép tối đa {MAX_SOURCES} nguồn"}, 400)
                 return
             try:
-                validate_feed(url)
+                validate_feed(url, user_source=True)
             except Exception as e:
                 self._send_json({"ok": False, "error": f"Không lấy được RSS từ URL này: {e}"}, 400)
                 return
             try:
                 new_sources = add_user_source(user["id"], name, url, lang, category)
-                _news_cache.clear()
+                # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
+                # Trước đây clear() toàn bộ cho phép mọi user xoá cache tin của cả web.
                 self._send_json({"ok": True, "data": new_sources})
             except ValueError as e:
                 if str(e) == "DUP":
@@ -2181,7 +2309,8 @@ class Handler(BaseHTTPRequestHandler):
                 return
             try:
                 new_sources = reset_user_sources(user["id"])
-                _news_cache.clear()
+                # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
+                # Trước đây clear() toàn bộ cho phép mọi user xoá cache tin của cả web.
                 self._send_json({"ok": True, "data": new_sources})
             except Exception as e:
                 self._send_server_error(e)
@@ -2446,7 +2575,8 @@ class Handler(BaseHTTPRequestHandler):
                 return
             try:
                 new_sources = remove_user_source(user["id"], name)
-                _news_cache.clear()
+                # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
+                # Trước đây clear() toàn bộ cho phép mọi user xoá cache tin của cả web.
                 self._send_json({"ok": True, "data": new_sources})
             except Exception as e:
                 self._send_server_error(e)
@@ -2612,8 +2742,35 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
 
+class LimitedThreadingHTTPServer(ThreadingHTTPServer):
+    """ThreadingHTTPServer mặc định mở 1 luồng cho MỖI kết nối, không giới hạn: nhiều kết
+    nối treo đủ làm cạn luồng/fd/RAM của instance Render free duy nhất. Quá giới hạn thì
+    đóng ngay kết nối mới thay vì mở thêm luồng."""
+    daemon_threads = True
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._conn_slots = threading.BoundedSemaphore(MAX_CONCURRENT_CONNECTIONS)
+
+    def process_request(self, request, client_address):
+        if not self._conn_slots.acquire(blocking=False):
+            self.shutdown_request(request)
+            return
+        try:
+            super().process_request(request, client_address)
+        except Exception:
+            self._conn_slots.release()
+            raise
+
+    def process_request_thread(self, request, client_address):
+        try:
+            super().process_request_thread(request, client_address)
+        finally:
+            self._conn_slots.release()
+
+
 if __name__ == "__main__":
-    server = ThreadingHTTPServer((HOST, PORT), Handler)
+    server = LimitedThreadingHTTPServer((HOST, PORT), Handler)
     start_daily_report_scheduler()
     start_market_warmer()
     print(f"stockPeek đang chạy tại http://{HOST}:{PORT}  (Ctrl+C để dừng)")

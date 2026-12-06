@@ -1574,7 +1574,8 @@ async function afterLoginSuccess() {
 }
 
 // Xoá bản lưu offline của các API cá nhân (nguồn tin, watchlist, tin tức) khi đăng xuất,
-// để máy dùng chung không hiện dữ liệu tài khoản trước khi mất mạng.
+// để máy dùng chung không hiện dữ liệu tài khoản trước khi mất mạng. /api/quotes cũng xoá:
+// URL của nó chứa danh mục mã của tài khoản (?tickers=...).
 async function clearPersonalApiCache() {
   if (!("caches" in window)) return;
   try {
@@ -1582,7 +1583,7 @@ async function clearPersonalApiCache() {
       const c = await caches.open(name);
       for (const req of await c.keys()) {
         const path = new URL(req.url).pathname;
-        if (path === "/api/sources" || path === "/api/watchlist" || path === "/api/news") await c.delete(req);
+        if (path === "/api/sources" || path === "/api/watchlist" || path === "/api/news" || path === "/api/quotes") await c.delete(req);
       }
     }
   } catch (e) {}
