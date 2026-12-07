@@ -2,6 +2,96 @@
   "items": [
     {
       "date": "2026-12-07",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-07T16:14:04+07:00",
+      "title": "Bản tin chiều 07/12: VN-Index lùi nhẹ về 1.657,8, khối ngoại đảo chiều mua ròng",
+      "summary": "VN-Index đóng cửa 1.657,8 điểm (-1,75; -0,11%), độ rộng HOSE 328 mã tăng / 377 mã giảm. Tổng GTGD HOSE khoảng 14.070 tỷ nhưng khớp lệnh chỉ hơn 8.000 tỷ, thấp hơn phiên 04/12 (9.094 tỷ), phần còn lại là thỏa thuận. Khối ngoại mua ròng 50,8 tỷ trên HOSE, đảo chiều so với bán ròng lúc 11h30. Phiên 08/12 nghiêng về kịch bản Cơ sở 1.645-1.668.",
+      "key_findings": [
+        "VN-Index 1.657,8 (-0,11%); 328 mã tăng / 377 mã giảm.",
+        "Khớp lệnh chỉ hơn 8.000 tỷ, thấp hơn 9.094 tỷ của 04/12; thỏa thuận suy luận khoảng 6.000 tỷ (cận trên).",
+        "Khối ngoại mua ròng 50,8 tỷ trên HOSE (97 tỷ cả ba sàn): mua HPG, FPT, CTG, TPB, MBB; bán chứng chỉ quỹ FUEVFVND, FRT, ACB, HDB.",
+        "VHM, BID, TCB, VPB kéo giảm khoảng 5,3 điểm; VIC, MCH, STB, GVR đỡ lại khoảng 5,3 điểm.",
+        "Mã theo dõi nổi bật: FRT 5,0; MBB 4,5; VNM 4,0."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 08/12",
+          "items": [
+            "Nghiêng về kịch bản Cơ sở: VN-Index 1.645-1.668.",
+            "Hỗ trợ 1.644-1.650; kháng cự 1.662-1.666."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng 50,8 tỷ HOSE (97 tỷ ba sàn), đảo chiều từ bán ròng khoảng 40 tỷ lúc 11h30. Mua: HPG 76,5; FPT 70,3; CTG 45,2; TPB 38,8; MBB 34 (tỷ). Bán: FUEVFVND -64; FRT -44; ACB -39; HDB -25 (tỷ).",
+            "Tự doanh: chưa có số phiên 07/12.",
+            "Thỏa thuận: suy luận khoảng 6.000 tỷ (cận trên).",
+            "Ngành hút/rút tiền: tiêu dùng thiết yếu tăng; năng lượng, truyền thông, y tế giảm."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa: BID, TCB, VPB kéo chỉ số giảm, STB đỡ lại. Khối ngoại mua ròng CTG 45,2 tỷ, TPB 38,8 tỷ, MBB 34 tỷ nhưng bán ACB 39 tỷ, HDB 25 tỷ."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM là trụ kéo giảm, VIC đỡ lại chỉ số; nhóm phân hóa theo từng mã."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG được khối ngoại mua ròng mạnh nhất phiên (76,5 tỷ); HPG nằm trong danh sách dự bị với điểm 4,0."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT bị khối ngoại bán ròng 44 tỷ nhưng vẫn dẫn đầu danh sách theo dõi với điểm 5,0."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Nhóm tiêu dùng thiết yếu tăng trong phiên; VNM nằm trong ba mã theo dõi nổi bật với điểm 4,0."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 5,0, cao nhất danh sách theo dõi; khối ngoại bán ròng 44 tỷ phiên 07/12."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,5; khối ngoại mua ròng 34 tỷ."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,0; nhóm tiêu dùng thiết yếu tăng."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Dự bị, điểm 4,0; là một trong các trụ kéo chỉ số giảm."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Dự bị, điểm 4,0; khối ngoại mua ròng 76,5 tỷ."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới.",
+        "Chờ VN-Index đóng cửa trên 1.666 kèm khớp lệnh vượt 9.000 tỷ.",
+        "Nếu VN-Index dưới 1.640 thì ưu tiên giảm rủi ro."
+      ],
+      "sources": [
+        "CafeF",
+        "Vietstock",
+        "HDBS",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-07",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
