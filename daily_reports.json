@@ -2,6 +2,315 @@
   "items": [
     {
       "date": "2026-12-07",
+      "session": "afternoon",
+      "generated_at": "2026-12-07T16:01:01+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Loạt thương vụ mua bán cổ phiếu đáng chú ý của lãnh đạo tuần đầu tháng 12",
+          "link": "http://vietstock.vn/2026/12/loat-thuong-vu-mua-ban-co-phieu-dang-chu-y-cua-lanh-dao-tuan-dau-thang-12-739-1521325.htm",
+          "pubDate": "Mon, 07 Dec 2026 15:02:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "VN-Index giằng co trước ngưỡng 1.700 điểm, chuyên gia cảnh báo gì?",
+          "link": "https://stockbiz.vn/tin-tuc/vn-index-giang-co-truoc-nguong-1700-diem-chuyen-gia-canh-bao-gi/43046036",
+          "pubDate": "Sun, 06 Dec 2026 11:21:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Will more budget airlines go bust and ticket prices go up?",
+          "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Mon, 07 Dec 2026 08:56:57 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Spending too much already this month? Here are 3 ways to stop",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Mon, 07 Dec 2026 08:43:14 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Sau lùm xùm thịt trâu giả bò, Việt Nam vẫn nhập hơn 177.000 tấn thịt Ấn Độ",
+          "link": "https://dantri.com.vn/kinh-doanh/sau-lum-xum-thit-trau-gia-bo-viet-nam-van-nhap-hon-177000-tan-thit-an-do-20261207151301439.htm",
+          "pubDate": "Mon, 07 Dec 2026 15:41:14 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "Chứng khoán LPS muốn huy động tối đa 1.800 tỷ đồng từ trái phiếu",
+          "link": "https://markettimes.vn/chung-khoan-lps-muon-huy-dong-toi-da-1-800-ty-dong-tu-trai-phieu-135284.html",
+          "pubDate": "Mon, 7 Dec 2026 15:39:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "Cổ đông Traphaco sắp nhận cổ tức tiền mặt tỷ lệ 11,8%",
+          "link": "https://markettimes.vn/co-dong-traphaco-sap-nhan-co-tuc-tien-mat-ty-le-11-8-135285.html",
+          "pubDate": "Mon, 7 Dec 2026 15:39:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "Cập nhật quy định mới về thu phí sử dụng đường bộ cao tốc",
+          "link": "https://markettimes.vn/cap-nhat-quy-dinh-moi-ve-thu-phi-su-dung-duong-bo-cao-toc-135286.html",
+          "pubDate": "Mon, 7 Dec 2026 15:39:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 07/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1657.8,
+            "change": -1.75,
+            "changePct": -0.11,
+            "tradingValue": 14069.23,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1767.29,
+            "change": 0.32,
+            "changePct": 0.02,
+            "tradingValue": 7447.67,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 226.51,
+            "change": 0.84,
+            "changePct": 0.37,
+            "tradingValue": 525.88,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 120.19,
+            "change": -0.24,
+            "changePct": -0.2,
+            "tradingValue": 312.01,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 1.75,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "IDC",
+              "changePct": 4.05
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 0.58,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "VNM",
+              "changePct": 1.47
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": 0.13,
+            "up": 1,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 0.5
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.38,
+            "up": 2,
+            "down": 5,
+            "total": 8,
+            "leader": {
+              "ticker": "STB",
+              "changePct": 1.55
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": -0.74,
+            "up": 1,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 0.85
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -0.79,
+            "up": 0,
+            "down": 4,
+            "total": 4,
+            "leader": {
+              "ticker": "PLX",
+              "changePct": -0.5
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -0.89,
+            "up": 0,
+            "down": 6,
+            "total": 6,
+            "leader": {
+              "ticker": "VIX",
+              "changePct": -0.42
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -1.21,
+            "up": 1,
+            "down": 4,
+            "total": 6,
+            "leader": {
+              "ticker": "VIC",
+              "changePct": 0.64
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "IDC",
+              "last": 36000,
+              "changePct": 4.05,
+              "volume": 221030
+            },
+            {
+              "ticker": "SZC",
+              "last": 18850,
+              "changePct": 3.01,
+              "volume": 80220
+            },
+            {
+              "ticker": "STB",
+              "last": 71900,
+              "changePct": 1.55,
+              "volume": 655610
+            },
+            {
+              "ticker": "VNM",
+              "last": 55300,
+              "changePct": 1.47,
+              "volume": 218650
+            },
+            {
+              "ticker": "KBC",
+              "last": 26450,
+              "changePct": 1.34,
+              "volume": 157610
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "VHM",
+              "last": 52900,
+              "changePct": -3.82,
+              "volume": 1231050
+            },
+            {
+              "ticker": "VRE",
+              "last": 23050,
+              "changePct": -1.91,
+              "volume": 212130
+            },
+            {
+              "ticker": "BID",
+              "last": 29350,
+              "changePct": -1.84,
+              "volume": 535820
+            },
+            {
+              "ticker": "FRT",
+              "last": 158000,
+              "changePct": -1.8,
+              "volume": 52160
+            },
+            {
+              "ticker": "NVL",
+              "last": 9980,
+              "changePct": -1.67,
+              "volume": 1118160
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VHM",
+              "last": 52900,
+              "changePct": -3.82,
+              "volume": 1231050
+            },
+            {
+              "ticker": "VPB",
+              "last": 20150,
+              "changePct": -0.98,
+              "volume": 1208570
+            },
+            {
+              "ticker": "VIX",
+              "last": 11800,
+              "changePct": -0.42,
+              "volume": 1194200
+            },
+            {
+              "ticker": "HPG",
+              "last": 20100,
+              "changePct": 0.5,
+              "volume": 1158790
+            },
+            {
+              "ticker": "SSI",
+              "last": 18600,
+              "changePct": -1.06,
+              "volume": 1140660
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 1,75 điểm (-0,11%) phiên 07/12, đạt 1.657,80 điểm, giá trị giao dịch 14.069,23 tỷ đồng. Nhóm ngành mạnh nhất: Bất động sản khu công nghiệp (bình quân 1,75%, 3/4 mã tăng); yếu nhất: Bất động sản (-1,21%). Tăng mạnh: IDC (+4,05%), SZC (+3,01%), STB (+1,55%). Giảm mạnh: VHM (-3,82%), VRE (-1,91%), BID (-1,84%)."
+      },
+      "summary": "VN-Index giảm 1,75 điểm (-0,11%) phiên 07/12, đạt 1.657,80 điểm, giá trị giao dịch 14.069,23 tỷ đồng. Nhóm ngành mạnh nhất: Bất động sản khu công nghiệp (bình quân 1,75%, 3/4 mã tăng); yếu nhất: Bất động sản (-1,21%). Tăng mạnh: IDC (+4,05%), SZC (+3,01%), STB (+1,55%). Giảm mạnh: VHM (-3,82%), VRE (-1,91%), BID (-1,84%). Tin được nhiều nguồn đưa nhất: \"Loạt thương vụ mua bán cổ phiếu đáng chú ý của lãnh đạo tuần đầu tháng 12\" (2 nguồn)."
+    },
+    {
+      "date": "2026-12-07",
       "session": "morning",
       "generated_at": "2026-12-07T08:30:30+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
