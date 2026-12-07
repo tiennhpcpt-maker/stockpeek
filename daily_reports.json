@@ -1,6 +1,324 @@
 {
   "items": [
     {
+      "date": "2026-12-07",
+      "session": "morning",
+      "generated_at": "2026-12-07T08:30:30+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "VN-Index giằng co trước ngưỡng 1.700 điểm, chuyên gia cảnh báo gì?",
+          "link": "https://stockbiz.vn/tin-tuc/vn-index-giang-co-truoc-nguong-1700-diem-chuyen-gia-canh-bao-gi/43046036",
+          "pubDate": "Sun, 06 Dec 2026 11:21:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Bitcoin lao dốc, công ty của ông Trump bất ngờ bị ‘call margin’ 25 triệu USD",
+          "link": "https://stockbiz.vn/tin-tuc/bitcoin-lao-doc-cong-ty-cua-ong-trump-bat-ngo-bi-call-margin-25-trieu-usd/43045907",
+          "pubDate": "Sun, 06 Dec 2026 10:16:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Hé lộ danh sách hơn 130 cổ phiếu dự kiến vào bảng chính trên sàn HoSE",
+          "link": "https://stockbiz.vn/tin-tuc/he-lo-danh-sach-hon-130-co-phieu-du-kien-vao-bang-chinh-tren-san-hose/43045745",
+          "pubDate": "Sun, 06 Dec 2026 08:44:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        },
+        {
+          "title": "Nâng hạng tín nhiệm mở đường đón vốn quốc tế",
+          "link": "https://stockbiz.vn/tin-tuc/nang-hang-tin-nhiem-mo-duong-don-von-quoc-te/43044870",
+          "pubDate": "Sun, 06 Dec 2026 01:51:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        },
+        {
+          "title": "Sau khoản vay hợp vốn 500 triệu USD và hai lần nâng hạng tín nhiệm, ACB khẳng định vị thế trong Top doanh nghiệp dẫn đầu về quản trị",
+          "link": "https://markettimes.vn/sau-khoan-vay-hop-von-500-trieu-usd-va-hai-lan-nang-hang-tin-nhiem-acb-khang-dinh-vi-the-trong-top-doanh-nghiep-dan-dau-ve-quan-tri-135235.html",
+          "pubDate": "Mon, 7 Dec 2026 08:00:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "Top cổ phiếu đáng chú ý đầu phiên 07/12",
+          "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0712-830-1521184.htm",
+          "pubDate": "Mon, 07 Dec 2026 08:00:00 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "Hội đồng Thẩm định nói gì về bộ tiêu chí  Vietnam ESG Awards 2026?",
+          "link": "https://dantri.com.vn/kinh-doanh/hoi-dong-tham-dinh-noi-gi-ve-bo-tieu-chi-vietnam-esg-awards-2026-20261206135751675.htm",
+          "pubDate": "Mon, 07 Dec 2026 07:58:12 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+          "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+          "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "CNBC Markets"
+          ]
+        }
+      ],
+      "mentioned_tickers": [
+        {
+          "ticker": "ACB",
+          "count": 1
+        }
+      ],
+      "title": "Bản tin sáng 07/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1659.55,
+            "change": 9.81,
+            "changePct": 0.59,
+            "tradingValue": 13587.75,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1766.97,
+            "change": 13.73,
+            "changePct": 0.78,
+            "tradingValue": 6521.6,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 225.67,
+            "change": 0.83,
+            "changePct": 0.37,
+            "tradingValue": 496.23,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 120.43,
+            "change": 0.09,
+            "changePct": 0.07,
+            "tradingValue": 617.33,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 2.28,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "FRT",
+              "changePct": 6.98
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 1.43,
+            "up": 4,
+            "down": 0,
+            "total": 4,
+            "leader": {
+              "ticker": "PVS",
+              "changePct": 2.23
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 1.12,
+            "up": 8,
+            "down": 0,
+            "total": 8,
+            "leader": {
+              "ticker": "TCB",
+              "changePct": 1.9
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 0.65,
+            "up": 4,
+            "down": 0,
+            "total": 6,
+            "leader": {
+              "ticker": "VIX",
+              "changePct": 1.72
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 0.59,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "SZC",
+              "changePct": 2.23
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.01,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "MSN",
+              "changePct": 0.9
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.28,
+            "up": 1,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "DXG",
+              "changePct": 1.48
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -0.59,
+            "up": 0,
+            "down": 3,
+            "total": 3,
+            "leader": {
+              "ticker": "HSG",
+              "changePct": -0.4
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "FRT",
+              "last": 160900,
+              "changePct": 6.98,
+              "volume": 119530
+            },
+            {
+              "ticker": "DGW",
+              "last": 38700,
+              "changePct": 3.06,
+              "volume": 110810
+            },
+            {
+              "ticker": "MWG",
+              "last": 69100,
+              "changePct": 2.37,
+              "volume": 521780
+            },
+            {
+              "ticker": "PVS",
+              "last": 27500,
+              "changePct": 2.23,
+              "volume": 258620
+            },
+            {
+              "ticker": "SZC",
+              "last": 18300,
+              "changePct": 2.23,
+              "volume": 49870
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "PNJ",
+              "last": 11750,
+              "changePct": -3.29,
+              "volume": 567560
+            },
+            {
+              "ticker": "NVL",
+              "last": 10150,
+              "changePct": -1.46,
+              "volume": 1070780
+            },
+            {
+              "ticker": "VNM",
+              "last": 54500,
+              "changePct": -1.27,
+              "volume": 197060
+            },
+            {
+              "ticker": "VRE",
+              "last": 23500,
+              "changePct": -1.26,
+              "volume": 365430
+            },
+            {
+              "ticker": "NKG",
+              "last": 11300,
+              "changePct": -0.88,
+              "volume": 252620
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 11850,
+              "changePct": 1.72,
+              "volume": 2038460
+            },
+            {
+              "ticker": "HPG",
+              "last": 20000,
+              "changePct": -0.5,
+              "volume": 1800020
+            },
+            {
+              "ticker": "TCB",
+              "last": 21400,
+              "changePct": 1.9,
+              "volume": 1440110
+            },
+            {
+              "ticker": "VPB",
+              "last": 20350,
+              "changePct": 0.74,
+              "volume": 1285700
+            },
+            {
+              "ticker": "SSI",
+              "last": 18800,
+              "changePct": 0.27,
+              "volume": 1160960
+            }
+          ]
+        },
+        "summary": "VN-Index tăng 9,81 điểm (0,59%) phiên 04/12, đạt 1.659,55 điểm, giá trị giao dịch 13.587,75 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 2,28%, 3/4 mã tăng); yếu nhất: Thép (-0,59%). Tăng mạnh: FRT (+6,98%), DGW (+3,06%), MWG (+2,37%). Giảm mạnh: PNJ (-3,29%), NVL (-1,46%), VNM (-1,27%)."
+      },
+      "market_from": "2026-12-04",
+      "summary": "Phiên trước: VN-Index tăng 9,81 điểm (0,59%) phiên 04/12, đạt 1.659,55 điểm, giá trị giao dịch 13.587,75 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 2,28%, 3/4 mã tăng); yếu nhất: Thép (-0,59%). Tăng mạnh: FRT (+6,98%), DGW (+3,06%), MWG (+2,37%). Giảm mạnh: PNJ (-3,29%), NVL (-1,46%), VNM (-1,27%). Tin được nhiều nguồn đưa nhất: \"VN-Index giằng co trước ngưỡng 1.700 điểm, chuyên gia cảnh báo gì?\" (2 nguồn)."
+    },
+    {
       "date": "2026-12-04",
       "session": "afternoon",
       "generated_at": "2026-12-04T16:00:59+07:00",
