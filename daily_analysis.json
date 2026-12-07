@@ -1,6 +1,111 @@
 {
   "items": [
     {
+      "date": "2026-12-07",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-07T08:14:19+07:00",
+      "title": "Bản tin sáng 07/12: Phố Wall giảm mạnh, ưu tiên kịch bản Cơ sở 1.640-1.665",
+      "summary": "VN-Index phiên 04/12 đóng cửa 1.659,55 điểm (+9,81; +0,59%), cả tuần +5,65 điểm, GTGD HOSE 13.587,7 tỷ. Khối ngoại mua ròng 164,7 tỷ, tự doanh mua ròng 351 tỷ. Đêm qua Phố Wall giảm mạnh (S&P 500 -1,47%, Nasdaq -2,37%, SOX -6,4%) và Fed dự kiến tăng lãi suất 25 điểm cơ bản ngày 8-9/12, nên rủi ro mở cửa thấp. Mail là bản tóm tắt ngắn, bảng và phụ lục xem bản HTML.",
+      "key_findings": [
+        "VN-Index 1.659,55 (+0,59%), cả tuần +5,65 điểm",
+        "GTGD HOSE 13.587,7 tỷ: khớp lệnh 9.094,2 tỷ, thỏa thuận 4.493,6 tỷ",
+        "Khối ngoại mua ròng 164,7 tỷ; tự doanh mua ròng 351 tỷ (tập trung MWG, KBC)",
+        "Phố Wall giảm mạnh; việc làm Mỹ tháng 11 -6.000 (dự báo +90.000); Fed dự kiến tăng lãi suất 25 điểm cơ bản",
+        "Theo dõi: FRT 6,0; TCB 4,5; MBB 4,0; dự bị FPT 3,5, VNM 3,5"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 07/12",
+          "items": [
+            "Cơ sở: nghiêng về vùng 1.640-1.665, rủi ro mở cửa thấp do quốc tế",
+            "Tích cực: đóng cửa trên 1.666 kèm khớp lệnh tăng",
+            "Tiêu cực: dưới 1.640 ưu tiên giảm rủi ro"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "S&P 500 -1,47%, Nasdaq -2,37%, chỉ số chip SOX -6,4%",
+            "Việc làm Mỹ tháng 11 -6.000, dự báo +90.000",
+            "Fed dự kiến tăng lãi suất 25 điểm cơ bản trong cuộc họp 8-9/12"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng 164,7 tỷ trên HOSE",
+            "Tự doanh: mua ròng 351 tỷ, tập trung MWG, KBC",
+            "Trong nước (suy luận): bán ròng khoảng 516 tỷ (không gồm tự doanh)",
+            "Thỏa thuận: 4.493,6 tỷ trên tổng GTGD 13.587,7 tỷ"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bán lẻ",
+          "view": "Tự doanh mua ròng tập trung vào MWG; FRT là mã nổi bật nhất danh mục theo dõi với điểm 6,0."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "TCB (4,5) và MBB (4,0) nằm trong nhóm ba mã theo dõi nổi bật."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "KBC được tự doanh mua ròng tập trung trong phiên 04/12."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong danh sách dự bị với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 6,0, mã theo dõi nổi bật nhất."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,5, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,0, mã theo dõi nổi bật."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, danh sách dự bị."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 3,5, danh sách dự bị."
+        },
+        {
+          "ticker": "MWG",
+          "note": "Tự doanh mua ròng tập trung."
+        },
+        {
+          "ticker": "KBC",
+          "note": "Tự doanh mua ròng tập trung."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới trước phản ứng mở cửa",
+        "Chờ đóng cửa trên 1.666 kèm khớp lệnh tăng để xác nhận",
+        "Nếu VN-Index dưới 1.640 thì ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "Vietstock",
+        "ĐTCK",
+        "Thời báo Tài chính",
+        "Vietnam+",
+        "Reuters"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-04",
       "session": "afternoon",
       "kind": "bulletin",
