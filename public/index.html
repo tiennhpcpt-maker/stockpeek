@@ -16,13 +16,22 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">📈 <span>stockPeek</span><small>Liếc phát biết giá</small></div>
-    <div class="addbox">
-      <input id="tickerInput" type="text" placeholder="Thêm mã CK, vd: HPG, MWG..." />
-      <button id="addBtn">+ Thêm</button>
+    <div class="topbar-row">
+      <div class="brand">📈 <span>stockPeek</span><small>Liếc phát biết giá</small></div>
+      <div class="topbar-actions">
+        <button id="installAppBtn" class="auth-btn primary install-btn" hidden>📲 Cài app</button>
+        <div id="authArea" class="auth-area"></div>
+      </div>
     </div>
-    <button id="installAppBtn" class="auth-btn primary install-btn" hidden>📲 Cài app</button>
-    <div id="authArea" class="auth-area"></div>
+    <!-- Thanh điều hướng: máy tính = hàng tab dưới header; điện thoại = thanh tab cố định dưới đáy (style.css) -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Chuyển mục">
+      <button data-view="news" class="active"><span>📰</span>Tin tức</button>
+      <button data-view="market"><span>📊</span>Thị trường</button>
+      <button data-view="watchlist"><span>⭐</span>Danh mục</button>
+      <button data-view="sector"><span>🏭</span>Ngành</button>
+      <button data-view="report"><span>📋</span>Báo cáo</button>
+      <button data-view="account"><span>👤</span>Tài khoản</button>
+    </nav>
   </header>
 
   <div id="installModalBackdrop" class="auth-modal-backdrop" hidden>
@@ -123,13 +132,15 @@
   </div>
 
   <main>
+    <!-- ===== Tin tức ===== -->
+    <div class="view-title" data-view="news"><h1>Tin tức</h1><p>Tin nóng được nhiều nguồn cùng đưa và dòng tin mới nhất</p></div>
     <div class="news-tabs" id="newsTabs" data-view="news">
       <button class="news-tab active" data-category="stock">📊 Chứng khoán</button>
       <button class="news-tab" data-category="tech">💻 Công nghệ</button>
     </div>
 
     <div class="news-group" data-category="stock" data-view="news">
-      <section class="hot-news-panel">
+      <section class="panel hot-news-panel">
         <div class="section-head">
           <h2>🔥 Tin nóng chứng khoán</h2>
           <span class="updated" id="hotNewsUpdated">—</span>
@@ -137,7 +148,7 @@
         <div id="hotNewsList" class="feed"></div>
       </section>
 
-      <section class="live-news-panel">
+      <section class="panel live-news-panel">
         <div class="section-head">
           <h2>⚡ Tin trực tiếp chứng khoán</h2>
           <span class="updated" id="liveNewsUpdated">—</span>
@@ -147,7 +158,7 @@
     </div>
 
     <div class="news-group" data-category="tech" data-view="news" hidden>
-      <section class="hot-news-panel">
+      <section class="panel hot-news-panel">
         <div class="section-head">
           <h2>🔥 Tin nóng công nghệ</h2>
           <span class="updated" id="hotNewsUpdatedTech">—</span>
@@ -155,7 +166,7 @@
         <div id="hotNewsListTech" class="feed"></div>
       </section>
 
-      <section class="live-news-panel">
+      <section class="panel live-news-panel">
         <div class="section-head">
           <h2>⚡ Tin trực tiếp công nghệ</h2>
           <span class="updated" id="liveNewsUpdatedTech">—</span>
@@ -164,33 +175,43 @@
       </section>
     </div>
 
-    <section class="indices-panel" data-view="market">
+    <!-- ===== Thị trường ===== -->
+    <div class="view-title" data-view="market"><h1>Thị trường</h1><p>Chỉ số chính và nhận định chung trong ngày</p></div>
+    <section class="panel indices-panel" data-view="market">
       <div class="section-head">
-        <h2>Thị trường chứng khoán</h2>
+        <h2>📈 Chỉ số thị trường</h2>
         <span class="updated" id="indicesUpdated">—</span>
       </div>
       <div id="indicesGrid" class="indices-grid"></div>
     </section>
 
-    <section class="watchlist" data-view="watchlist">
+    <section class="panel overview-panel" data-view="market">
       <div class="section-head">
-        <h2>Danh mục theo dõi</h2>
-        <span class="updated" id="quotesUpdated">—</span>
-      </div>
-      <div id="watchlistGrid" class="watchlist-grid"></div>
-    </section>
-
-    <section class="overview-panel" data-view="market">
-      <div class="section-head">
-        <h2>Nhận định thị trường chung</h2>
+        <h2>🧭 Nhận định thị trường chung</h2>
         <span class="updated" id="overviewUpdated">—</span>
       </div>
       <div id="overviewContent"></div>
     </section>
 
-    <section class="sector-panel" data-view="sector">
+    <!-- ===== Danh mục ===== -->
+    <div class="view-title" data-view="watchlist"><h1>Danh mục</h1><p>Các mã bạn đang theo dõi, giá tự làm mới</p></div>
+    <section class="panel watchlist" data-view="watchlist">
       <div class="section-head">
-        <h2>Phân tích theo nhóm ngành</h2>
+        <h2>⭐ Danh mục theo dõi</h2>
+        <span class="updated" id="quotesUpdated">—</span>
+      </div>
+      <div class="addbox watchlist-addbox">
+        <input id="tickerInput" type="text" placeholder="Thêm mã CK, vd: HPG, MWG..." autocapitalize="characters" />
+        <button id="addBtn">+ Thêm</button>
+      </div>
+      <div id="watchlistGrid" class="watchlist-grid"></div>
+    </section>
+
+    <!-- ===== Ngành ===== -->
+    <div class="view-title" data-view="sector"><h1>Phân tích ngành</h1><p>Diễn biến theo nhóm ngành và mã đáng chú ý</p></div>
+    <section class="panel sector-panel" data-view="sector">
+      <div class="section-head">
+        <h2>🏭 Phân tích theo nhóm ngành</h2>
         <div class="section-head-actions">
           <span class="updated" id="sectorUpdated">—</span>
         </div>
@@ -199,7 +220,9 @@
       <div id="sectorGrid" class="sector-grid"></div>
     </section>
 
-    <section class="report-panel" data-view="report">
+    <!-- ===== Báo cáo ===== -->
+    <div class="view-title" data-view="report"><h1>Báo cáo</h1><p>Báo cáo hàng ngày và tổng kết tuần</p></div>
+    <section class="panel report-panel" data-view="report">
       <div class="report-modes" role="tablist" aria-label="Loại báo cáo">
         <button id="reportModeDaily" class="report-mode active" role="tab" aria-selected="true">📋 Hàng ngày</button>
         <button id="reportModeWeekly" class="report-mode" role="tab" aria-selected="false">📅 Tuần</button>
@@ -226,12 +249,21 @@
       </div>
     </section>
 
-    <section class="sources-panel" data-view="news">
-      <div class="section-head sources-toggle" id="sourcesToggle">
-        <h2>Nguồn tin tức</h2>
-        <span class="toggle-icon" id="sourcesToggleIcon">▸ Xem / sửa</span>
+    <!-- ===== Tài khoản ===== -->
+    <div class="view-title" data-view="account"><h1>Tài khoản</h1><p>Đăng nhập, nguồn tin riêng và cài app</p></div>
+    <section class="panel account-panel" data-view="account">
+      <div class="section-head">
+        <h2>👤 Tài khoản</h2>
       </div>
-      <div id="sourcesBody" class="sources-body" hidden>
+      <div id="accountInfo" class="account-info"></div>
+    </section>
+
+    <section class="panel sources-panel" data-view="account">
+      <div class="section-head sources-toggle" id="sourcesToggle">
+        <h2>📡 Nguồn tin tức</h2>
+        <span class="toggle-icon" id="sourcesToggleIcon">▾ Thu gọn</span>
+      </div>
+      <div id="sourcesBody" class="sources-body">
         <button id="resetSourcesBtn" class="auth-btn" hidden>↺ Đặt lại về mặc định</button>
         <div id="sourcesList" class="sources-list"></div>
         <div id="sourceGuestNote" class="empty">Đăng nhập để thêm/xoá nguồn tin theo ý mình — danh sách trên là nguồn mặc định dùng chung.</div>
@@ -252,15 +284,6 @@
       </div>
     </section>
   </main>
-
-  <!-- Thanh tab dưới đáy, chỉ hiện trên điện thoại (xem style.css) -->
-  <nav class="bottom-nav" id="bottomNav">
-    <button data-view="news" class="active"><span>📰</span>Tin tức</button>
-    <button data-view="market"><span>📊</span>Thị trường</button>
-    <button data-view="watchlist"><span>⭐</span>Danh mục</button>
-    <button data-view="sector"><span>🏭</span>Ngành</button>
-    <button data-view="report"><span>📋</span>Báo cáo</button>
-  </nav>
 
   <script src="/app.js"></script>
 </body>

@@ -12,6 +12,7 @@
   --ref: #e6c229;
   --ceil: #c084fc;
   --floor: #60a5fa;
+  --panel-bg: #111215;
 }
 
 :root[data-theme="light"] {
@@ -23,6 +24,7 @@
   --border: #e5e7eb;
   --accent: #d4c400;
   --accent-text: #1a1c1e;
+  --panel-bg: #ffffff;
 }
 
 * { box-sizing: border-box; }
@@ -36,17 +38,26 @@ body {
 }
 
 .topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 14px 24px;
   background: var(--bg);
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 10;
-  flex-wrap: wrap;
+}
+.topbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 24px;
+}
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
 }
 
 .brand {
@@ -365,9 +376,9 @@ body {
 }
 
 main {
-  max-width: 820px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 20px 16px 60px;
+  padding: 8px 24px 60px;
 }
 
 .news-tabs {
@@ -399,7 +410,8 @@ main {
   align-items: baseline;
   justify-content: space-between;
   gap: 8px 16px;
-  margin: 32px 0 12px;
+  margin: 20px 0 12px;
+  flex-wrap: wrap;
 }
 .section-head h2 { font-size: 15px; margin: 0; letter-spacing: 0.2px; }
 .updated { font-size: 12px; color: var(--text-dim); white-space: nowrap; }
@@ -844,11 +856,110 @@ main {
   min-height: 14px;
 }
 
-/* ---- Giao diện app trên điện thoại (PWA) ----
-   Trên màn hình hẹp, mỗi lúc chỉ hiện 1 nhóm section theo tab đang chọn
-   ở thanh dưới đáy (body[data-view], set trong app.js). Desktop giữ nguyên
-   dạng 1 trang cuộn dài, thanh tab bị ẩn. */
-.bottom-nav { display: none; }
+/* ---- Bố cục dạng app: thanh tab + từng mục dạng thẻ ----
+   Mỗi lúc chỉ hiện 1 nhóm mục theo tab đang chọn (body[data-view], set trong
+   app.js - switchMobileView). Máy tính: thanh tab nằm ngang dưới header;
+   điện thoại: thanh tab cố định dưới đáy. */
+body[data-view="news"] main > [data-view]:not([data-view="news"]),
+body[data-view="market"] main > [data-view]:not([data-view="market"]),
+body[data-view="watchlist"] main > [data-view]:not([data-view="watchlist"]),
+body[data-view="sector"] main > [data-view]:not([data-view="sector"]),
+body[data-view="report"] main > [data-view]:not([data-view="report"]),
+body[data-view="account"] main > [data-view]:not([data-view="account"]) {
+  display: none;
+}
+
+/* Tiêu đề lớn của từng mục */
+.view-title { margin: 18px 2px 14px; }
+.view-title h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.2px; }
+.view-title p { margin: 4px 0 0; font-size: 13px; color: var(--text-dim); }
+
+/* Thẻ mục có tiêu đề */
+.panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px 18px 18px;
+  margin-bottom: 16px;
+}
+.panel > .section-head:first-child,
+.panel > div > .section-head:first-child {
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.panel .report-modes + #dailyReportWrap > .section-head,
+.panel .report-modes + #dailyReportWrap + #weeklyWrap > .section-head { margin-top: 0; }
+.panel h2 { font-size: 16px; }
+.news-tabs { margin-bottom: 16px; }
+
+/* Ô thêm mã trong thẻ Danh mục */
+.watchlist-addbox { margin-bottom: 14px; }
+.watchlist-addbox input { flex: 1; min-width: 0; }
+
+/* Thẻ Tài khoản */
+.account-row { display: flex; align-items: center; gap: 12px; }
+.account-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--accent); color: var(--accent-text);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 18px; flex: none;
+}
+.account-meta { flex: 1; min-width: 0; }
+.account-name { font-weight: 700; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-email { font-size: 12.5px; color: var(--text-dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-note { font-size: 13px; color: var(--text-dim); line-height: 1.55; margin: 12px 0; }
+.account-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Thanh tab - máy tính: hàng tab ngang dưới header */
+.bottom-nav {
+  display: flex;
+  gap: 4px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.bottom-nav::-webkit-scrollbar { display: none; }
+.bottom-nav button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px 12px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-dim);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.bottom-nav button:hover { color: var(--text); }
+.bottom-nav button span { font-size: 16px; line-height: 1; filter: grayscale(1); opacity: 0.7; }
+.bottom-nav button.active { color: var(--text); border-bottom-color: var(--accent); }
+.bottom-nav button.active span { filter: none; opacity: 1; }
+
+/* Máy tính rộng: Tin nóng + Tin trực tiếp đặt cạnh nhau */
+@media (min-width: 1000px) {
+  .news-group:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+  }
+  .news-group > .panel { margin-bottom: 0; }
+  .live-news-panel { position: sticky; top: 120px; max-height: calc(100vh - 136px); overflow-y: auto; }
+  body[data-view="account"] main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 0 16px;
+    align-items: start;
+  }
+  body[data-view="account"] main > .view-title { grid-column: 1 / -1; }
+}
 
 @media (max-width: 720px) {
   body {
@@ -856,25 +967,20 @@ main {
     overscroll-behavior-y: contain;
   }
 
-  .topbar {
+  .topbar-row {
     padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
     gap: 10px;
   }
   .brand { font-size: 18px; }
-  .addbox { width: 100%; order: 3; }
-  .addbox input { flex: 1; min-width: 0; font-size: 16px; } /* 16px: iOS không tự zoom khi gõ */
-  body:not([data-view="watchlist"]) .topbar > .addbox { display: none; }
+  .addbox input { font-size: 16px; } /* 16px: iOS không tự zoom khi gõ */
+  /* Header điện thoại chỉ giữ nút Đăng nhập (khách); tên/Quản trị/Đăng xuất nằm ở mục Tài khoản */
+  .topbar .auth-name, .topbar #logoutBtn, .topbar #adminOpenBtn { display: none; }
 
-  main { padding: 12px 12px calc(84px + env(safe-area-inset-bottom)); }
-  main > [data-view] > .section-head:first-child { margin-top: 16px; }
-
-  body[data-view="news"] main > [data-view]:not([data-view="news"]),
-  body[data-view="market"] main > [data-view]:not([data-view="market"]),
-  body[data-view="watchlist"] main > [data-view]:not([data-view="watchlist"]),
-  body[data-view="sector"] main > [data-view]:not([data-view="sector"]),
-  body[data-view="report"] main > [data-view]:not([data-view="report"]) {
-    display: none;
-  }
+  main { padding: 4px 12px calc(84px + env(safe-area-inset-bottom)); }
+  .view-title { margin: 14px 4px 12px; }
+  .view-title h1 { font-size: 20px; }
+  .panel { padding: 14px 12px 14px; border-radius: 16px; margin-bottom: 12px; }
+  .panel h2 { font-size: 15px; }
 
   .indices-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .index-card { padding: 12px; }
@@ -887,37 +993,37 @@ main {
   .stock-card .price { font-size: 20px; }
 
   .bottom-nav {
-    display: flex;
     position: fixed;
     left: 0;
     right: 0;
     bottom: 0;
     z-index: 20;
+    max-width: none;
+    margin: 0;
+    gap: 0;
+    padding: 0 0 env(safe-area-inset-bottom);
+    overflow: visible;
     background: var(--card-bg);
     border-top: 1px solid var(--border);
-    padding-bottom: env(safe-area-inset-bottom);
   }
   .bottom-nav button {
     flex: 1;
-    display: flex;
+    min-width: 0;
     flex-direction: column;
-    align-items: center;
-    gap: 2px;
+    gap: 3px;
     padding: 8px 0 10px;
-    background: none;
-    border: none;
-    color: var(--text-dim);
-    font-size: 11px;
-    font-weight: 600;
-    cursor: pointer;
+    border-bottom: none;
+    border-top: 2px solid transparent;
+    font-size: 10.5px;
   }
-  .bottom-nav button span { font-size: 20px; line-height: 1; filter: grayscale(1); opacity: 0.7; }
-  .bottom-nav button.active { color: var(--accent); }
-  .bottom-nav button.active span { filter: none; opacity: 1; }
+  .bottom-nav button span { font-size: 20px; }
+  .bottom-nav button.active { color: var(--accent); border-top-color: var(--accent); }
+  :root[data-theme="light"] .bottom-nav button.active { color: var(--text); }
 }
 
 @media (max-width: 360px) {
   .indices-grid, .watchlist-grid { grid-template-columns: 1fr; }
+  .bottom-nav button { font-size: 9.5px; }
 }
 
 /* ---- Nút + hướng dẫn cài app ---- */
@@ -927,8 +1033,7 @@ main {
 .install-modal b { color: var(--text); }
 @media (max-width: 720px) {
   .brand small { display: none; }
-  .topbar .install-btn { margin-left: auto; padding: 8px 10px; }
-  .topbar .install-btn + .auth-area { margin-left: 0; }
+  .topbar .install-btn { padding: 8px 10px; }
 }
 
 /* ---- Báo cáo hàng ngày ---- */
@@ -1003,7 +1108,6 @@ main {
 @media (max-width: 720px) {
   .report-panel .section-head { flex-wrap: wrap; gap: 8px; }
   .report-indices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bottom-nav button { font-size: 10.5px; }
 }
 
 /* ---- Tab Thị trường: nhận định lấy từ bản tin ---- */
@@ -1077,3 +1181,9 @@ main {
 .wk-bar.clip rect { stroke: var(--text); stroke-dasharray: 3 2; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .wk-chart [data-key] { cursor: pointer; }
 @media (max-width: 720px) { .wk-ch-val, .wk-ch-lab { font-size: 10px; } }
+
+/* Danh sách nguồn tin trên điện thoại: URL xuống dòng riêng thay vì bị cắt sát mép */
+@media (max-width: 720px) {
+  .source-manage-row { flex-wrap: wrap; row-gap: 4px; }
+  .source-manage-row .source-url { flex-basis: 100%; order: 3; }
+}

@@ -943,6 +943,44 @@ function renderAuthArea() {
     area.innerHTML = `<button id="loginOpenBtn" class="auth-btn primary">Đăng nhập</button>`;
     document.getElementById("loginOpenBtn").addEventListener("click", () => openAuthModal());
   }
+  renderAccountInfo();
+}
+
+// Thẻ "Tài khoản" trong mục Tài khoản (thanh tab) - bản đầy đủ của authArea trên header.
+function renderAccountInfo() {
+  const box = document.getElementById("accountInfo");
+  if (!box) return;
+  if (currentUser) {
+    const isAdmin = currentUser.role === "admin";
+    box.innerHTML = `
+      <div class="account-row">
+        <div class="account-avatar">${escapeHtml((currentUser.name || currentUser.email || "?").trim().charAt(0).toUpperCase())}</div>
+        <div class="account-meta">
+          <div class="account-name">${escapeHtml(currentUser.name || currentUser.email)}</div>
+          <div class="account-email">${escapeHtml(currentUser.email || "")}</div>
+        </div>
+        <span class="admin-role-badge${isAdmin ? " admin" : ""}">${isAdmin ? "Quản trị viên" : "Thành viên"}</span>
+      </div>
+      <p class="account-note">Danh mục theo dõi và nguồn tin của bạn được lưu theo tài khoản, dùng chung trên mọi thiết bị.</p>
+      <div class="account-actions">
+        ${isAdmin ? `<button class="auth-btn" data-account-action="admin">⚙️ Quản trị</button>` : ""}
+        <button class="auth-btn" data-account-action="logout">Đăng xuất</button>
+      </div>`;
+  } else {
+    box.innerHTML = `
+      <p class="account-note">Bạn đang xem với tư cách khách. Danh mục theo dõi chỉ lưu trên máy này. Đăng nhập để lưu danh mục và nguồn tin riêng, dùng trên mọi thiết bị.</p>
+      <div class="account-actions">
+        <button class="auth-btn primary" data-account-action="login">Đăng nhập / Đăng ký</button>
+      </div>`;
+  }
+  box.querySelectorAll("[data-account-action]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const act = btn.dataset.accountAction;
+      if (act === "admin") openAdminModal();
+      else if (act === "logout") logout();
+      else openAuthModal();
+    });
+  });
 }
 
 // ===================== Quản trị tài khoản (admin) =====================
@@ -1743,19 +1781,13 @@ document.addEventListener("visibilitychange", () => {
   }
 });
 
-// Link "Xem trong tab Báo cáo" ở tab Thị trường: điện thoại thì chuyển tab dưới
-// đáy, máy tính (mọi khối cùng 1 trang) thì cuộn tới khối Báo cáo.
+// Link "Xem trong tab Báo cáo" ở tab Thị trường: chuyển sang mục tương ứng trên thanh tab.
 document.addEventListener("click", (e) => {
   const link = e.target.closest("[data-goto]");
   if (!link) return;
   e.preventDefault();
-  const view = link.dataset.goto;
-  const nav = document.getElementById("bottomNav");
-  if (nav && getComputedStyle(nav).display !== "none") {
-    switchMobileView(view);
-  } else {
-    document.querySelector(`main > section[data-view="${view}"]`)?.scrollIntoView({ behavior: "smooth" });
-  }
+  // Thanh tab hiện ở mọi cỡ màn hình (máy tính: trên, điện thoại: dưới đáy).
+  switchMobileView(link.dataset.goto);
 });
 
 // ---- Tự cập nhật giao diện (không cần cài lại app) ----
