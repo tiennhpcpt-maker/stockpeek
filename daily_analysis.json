@@ -2,6 +2,91 @@
   "items": [
     {
       "date": "2026-12-08",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-08T16:17:21+07:00",
+      "title": "Bản tin chiều 08/12: VN-Index giảm 0,90%, ngoại bán ròng mạnh, chưa giải ngân mới",
+      "summary": "VN-Index đóng cửa 1.642,96 điểm (-14,84; -0,90%), HOSE có 82 mã tăng và 239 mã giảm. Tổng GTGD HOSE 20.596 tỷ, trong đó khớp lệnh 10.923 tỷ và thỏa thuận 9.673 tỷ. Khối ngoại bán ròng khoảng 1.838-1.990 tỷ, chủ yếu ở MCH (1.881 tỷ). Bản tin nghiêng về kịch bản Cơ sở 1.630-1.655 cho phiên 09/12.",
+      "key_findings": [
+        "VN-Index 1.642,96 (-0,90%), độ rộng tiêu cực: 82 mã tăng / 239 mã giảm",
+        "GTGD HOSE 20.596 tỷ: khớp lệnh 10.923 tỷ, thỏa thuận 9.673 tỷ",
+        "Khối ngoại bán ròng khoảng 1.838-1.990 tỷ, chủ yếu MCH (1.881 tỷ)",
+        "Mã theo dõi nổi bật: VNM 4,5; FRT 4,5 (cảnh báo mất ngưỡng 155); FPT 4,0",
+        "Chưa giải ngân mới; đóng cửa dưới 1.634 thì ưu tiên giảm rủi ro"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 09/12",
+          "items": [
+            "Cơ sở: nghiêng về vùng 1.630-1.655",
+            "Ngưỡng cảnh giác: đóng cửa dưới 1.634 thì ưu tiên giảm rủi ro"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 1.838-1.990 tỷ, chủ yếu MCH (1.881 tỷ)",
+            "Tự doanh: chưa có số phiên 08/12",
+            "Thỏa thuận: 9.673 tỷ, chiếm gần một nửa tổng GTGD HOSE"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM được chấm 4,5 điểm, thuộc nhóm mã theo dõi nổi bật nhất phiên chiều."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được chấm 4,5 điểm nhưng có cảnh báo mất ngưỡng 155."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (3,5) là mã dự bị, TCB (3,0) cũng nằm trong danh sách dự bị."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG rời top 3 mã theo dõi nổi bật."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5, nằm trong top 3 mã theo dõi."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5; cảnh báo: mất ngưỡng 155."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0, nằm trong top 3 mã theo dõi."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,5, mã dự bị."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0, mã dự bị."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Rời top 3 mã theo dõi."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới",
+        "Nếu VN-Index đóng cửa dưới 1.634 thì ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "Bản tin chứng khoán chiều (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-08",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
