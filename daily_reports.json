@@ -1,6 +1,320 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "session": "morning",
+      "generated_at": "2026-12-08T08:30:35+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "VN-Index hồi phục, hướng tới vùng 1680 điểm trong tuần tới?",
+          "link": "https://vneconomy.vn/vn-index-hoi-phuc-huong-toi-vung-1680-diem-trong-tuan-toi.htm",
+          "pubDate": "Tue, 08 Dec 2026 00:32:20 GMT",
+          "sourceCount": 3,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Chứng khoán phái sinh ngày 08/12/2026: Chưa hết thận trọng?",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-ngay-08122026-chua-het-than-trong-1636-1521379.htm",
+          "pubDate": "Mon, 07 Dec 2026 19:30:00 +0700",
+          "sourceCount": 3,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Vietstock",
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Loạt thương vụ mua bán cổ phiếu đáng chú ý của lãnh đạo tuần đầu tháng 12",
+          "link": "http://vietstock.vn/2026/12/loat-thuong-vu-mua-ban-co-phieu-dang-chu-y-cua-lanh-dao-tuan-dau-thang-12-739-1521325.htm",
+          "pubDate": "Tue, 08 Dec 2026 08:00:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "10 cổ phiếu được Chứng khoán Rồng Việt dự báo có thể tăng giá 60–103%",
+          "link": "https://stockbiz.vn/tin-tuc/10-co-phieu-duoc-chung-khoan-rong-viet-du-bao-co-the-tang-gia-60103/43059940",
+          "pubDate": "Mon, 07 Dec 2026 15:15:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Chứng khoán Việt Nam: Định giá thấp nhất 10 năm, nhưng chưa phù hợp lướt sóng",
+          "link": "https://stockbiz.vn/tin-tuc/chung-khoan-viet-nam-dinh-gia-thap-nhat-10-nam-nhung-chua-phu-hop-luot-song/43059910",
+          "pubDate": "Mon, 07 Dec 2026 15:09:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Chứng khoán thêm gần 2,8 triệu tài khoản sau 11 tháng",
+          "link": "https://stockbiz.vn/tin-tuc/chung-khoan-them-gan-28-trieu-tai-khoan-sau-11-thang/43059180",
+          "pubDate": "Mon, 07 Dec 2026 12:25:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        },
+        {
+          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Tue, 08 Dec 2026 01:09:29 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Áp lực bủa vây Nvidia, ghế CEO của ông Jensen Huang tiếp tục lung lay?",
+          "link": "https://dantri.com.vn/kinh-doanh/ap-luc-bua-vay-nvidia-ghe-ceo-cua-ong-jensen-huang-tiep-tuc-lung-lay-20261208070822150.htm",
+          "pubDate": "Tue, 08 Dec 2026 08:03:52 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Bản tin sáng 08/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1657.8,
+            "change": -1.75,
+            "changePct": -0.11,
+            "tradingValue": 14069.23,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1767.29,
+            "change": 0.32,
+            "changePct": 0.02,
+            "tradingValue": 7447.67,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 226.51,
+            "change": 0.84,
+            "changePct": 0.37,
+            "tradingValue": 525.88,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 120.19,
+            "change": -0.24,
+            "changePct": -0.2,
+            "tradingValue": 312.01,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 1.75,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "IDC",
+              "changePct": 4.05
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 0.58,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "VNM",
+              "changePct": 1.47
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": 0.13,
+            "up": 1,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 0.5
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.38,
+            "up": 2,
+            "down": 5,
+            "total": 8,
+            "leader": {
+              "ticker": "STB",
+              "changePct": 1.55
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": -0.74,
+            "up": 1,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 0.85
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -0.79,
+            "up": 0,
+            "down": 4,
+            "total": 4,
+            "leader": {
+              "ticker": "PLX",
+              "changePct": -0.5
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -0.89,
+            "up": 0,
+            "down": 6,
+            "total": 6,
+            "leader": {
+              "ticker": "VIX",
+              "changePct": -0.42
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -1.21,
+            "up": 1,
+            "down": 4,
+            "total": 6,
+            "leader": {
+              "ticker": "VIC",
+              "changePct": 0.64
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "IDC",
+              "last": 36000,
+              "changePct": 4.05,
+              "volume": 221030
+            },
+            {
+              "ticker": "SZC",
+              "last": 18850,
+              "changePct": 3.01,
+              "volume": 80220
+            },
+            {
+              "ticker": "STB",
+              "last": 71900,
+              "changePct": 1.55,
+              "volume": 655610
+            },
+            {
+              "ticker": "VNM",
+              "last": 55300,
+              "changePct": 1.47,
+              "volume": 218650
+            },
+            {
+              "ticker": "KBC",
+              "last": 26450,
+              "changePct": 1.34,
+              "volume": 157610
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "VHM",
+              "last": 52900,
+              "changePct": -3.82,
+              "volume": 1231050
+            },
+            {
+              "ticker": "VRE",
+              "last": 23050,
+              "changePct": -1.91,
+              "volume": 212130
+            },
+            {
+              "ticker": "BID",
+              "last": 29350,
+              "changePct": -1.84,
+              "volume": 535820
+            },
+            {
+              "ticker": "FRT",
+              "last": 158000,
+              "changePct": -1.8,
+              "volume": 52160
+            },
+            {
+              "ticker": "NVL",
+              "last": 9980,
+              "changePct": -1.67,
+              "volume": 1118160
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VHM",
+              "last": 52900,
+              "changePct": -3.82,
+              "volume": 1231050
+            },
+            {
+              "ticker": "VPB",
+              "last": 20150,
+              "changePct": -0.98,
+              "volume": 1208570
+            },
+            {
+              "ticker": "VIX",
+              "last": 11800,
+              "changePct": -0.42,
+              "volume": 1194200
+            },
+            {
+              "ticker": "HPG",
+              "last": 20100,
+              "changePct": 0.5,
+              "volume": 1158790
+            },
+            {
+              "ticker": "SSI",
+              "last": 18600,
+              "changePct": -1.06,
+              "volume": 1140660
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 1,75 điểm (-0,11%) phiên 07/12, đạt 1.657,80 điểm, giá trị giao dịch 14.069,23 tỷ đồng. Nhóm ngành mạnh nhất: Bất động sản khu công nghiệp (bình quân 1,75%, 3/4 mã tăng); yếu nhất: Bất động sản (-1,21%). Tăng mạnh: IDC (+4,05%), SZC (+3,01%), STB (+1,55%). Giảm mạnh: VHM (-3,82%), VRE (-1,91%), BID (-1,84%)."
+      },
+      "market_from": "2026-12-07",
+      "summary": "Phiên trước: VN-Index giảm 1,75 điểm (-0,11%) phiên 07/12, đạt 1.657,80 điểm, giá trị giao dịch 14.069,23 tỷ đồng. Nhóm ngành mạnh nhất: Bất động sản khu công nghiệp (bình quân 1,75%, 3/4 mã tăng); yếu nhất: Bất động sản (-1,21%). Tăng mạnh: IDC (+4,05%), SZC (+3,01%), STB (+1,55%). Giảm mạnh: VHM (-3,82%), VRE (-1,91%), BID (-1,84%). Tin được nhiều nguồn đưa nhất: \"VN-Index hồi phục, hướng tới vùng 1680 điểm trong tuần tới?\" (3 nguồn)."
+    },
+    {
       "date": "2026-12-07",
       "session": "afternoon",
       "generated_at": "2026-12-07T16:01:01+07:00",
