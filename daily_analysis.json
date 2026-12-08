@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-08T08:17:07+07:00",
+      "title": "Bản tin sáng 08/12: VN-Index 1.657,8, thanh khoản thấp, nghiêng về nửa dưới vùng cơ sở",
+      "summary": "VN-Index phiên tham chiếu 07/12 đóng cửa 1.657,8 điểm (-0,11%), khớp lệnh HOSE 8.015,5 tỷ, thấp hơn trung bình 30 phiên 26,1%. Khối ngoại mua ròng 50,7 tỷ nhưng tự doanh bán ròng 806 tỷ. Chứng khoán Mỹ giảm mạnh phiên 07/12. Phiên 08/12 nghiêng về kịch bản cơ sở 1.640-1.668, lệch về nửa dưới; chưa nên giải ngân mới.",
+      "key_findings": [
+        "VN-Index 1.657,8 (-0,11%); khớp lệnh HOSE 8.015,5 tỷ, thỏa thuận 6.053,7 tỷ, tổng 14.069,2 tỷ.",
+        "Thanh khoản khớp lệnh thấp hơn trung bình 30 phiên 26,1%.",
+        "Khối ngoại mua ròng 50,7 tỷ; tự doanh bán ròng 806 tỷ (nguồn khác ghi 877 tỷ).",
+        "Mỹ phiên 07/12 giảm: S&P 500 -1,02%, Nasdaq -1,49%.",
+        "Mã theo dõi nổi bật: HPG 4,5; FRT 4,5; VNM 4,0; dự bị MBB 4,0, TCB 3,5."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 08/12",
+          "items": [
+            "Cơ sở: vùng 1.640-1.668, lệch về nửa dưới (kịch bản được nghiêng về).",
+            "Xác nhận tích cực: đóng cửa trên 1.668 kèm khớp lệnh trên 9.100 tỷ.",
+            "Tiêu cực: dưới 1.640 ưu tiên giảm rủi ro."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng 50,7 tỷ.",
+            "Tự doanh: bán ròng 806 tỷ (nguồn khác: 877 tỷ).",
+            "Thỏa thuận: 6.053,7 tỷ."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ phiên 07/12 giảm: S&P 500 -1,02%, Nasdaq -1,49%."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thép",
+          "view": "HPG nằm trong nhóm mã theo dõi nổi bật với điểm 4,5."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT nằm trong nhóm mã theo dõi nổi bật với điểm 4,5."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong nhóm mã theo dõi nổi bật với điểm 4,0."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (4,0) và TCB (3,5) là các mã dự bị trong danh sách theo dõi."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "HPG",
+          "note": "Điểm 4,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,0, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,0, mã dự bị."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,5, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới.",
+        "Chờ đóng cửa trên 1.668 kèm khớp lệnh trên 9.100 tỷ để xác nhận.",
+        "Nếu VN-Index dưới 1.640 thì ưu tiên giảm rủi ro."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "Bản tin chiều 07/12"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-07",
       "session": "afternoon",
       "kind": "bulletin",
