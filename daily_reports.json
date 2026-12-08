@@ -2,6 +2,315 @@
   "items": [
     {
       "date": "2026-12-08",
+      "session": "afternoon",
+      "generated_at": "2026-12-08T16:00:32+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Chứng khoán tháng 12: Định giá về vùng đáy, cơ hội đón sóng 2027?",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-thang-12-dinh-gia-ve-vung-day-co-hoi-don-song-2027-145-1521278.htm",
+          "pubDate": "Tue, 08 Dec 2026 09:02:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "Elon Musk mất 36 tỷ USD vì thương vụ Tesla - SpaceX đổ bể",
+          "link": "https://vnexpress.net/elon-musk-mat-36-ty-usd-vi-thuong-vu-tesla-spacex-do-be-5153515.html",
+          "pubDate": "Tue, 08 Dec 2026 07:54:40 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "VN-Index hồi phục, hướng tới vùng 1680 điểm trong tuần tới?",
+          "link": "https://vneconomy.vn/vn-index-hoi-phuc-huong-toi-vung-1680-diem-trong-tuan-toi.htm",
+          "pubDate": "Tue, 08 Dec 2026 00:32:20 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Chứng khoán phái sinh ngày 08/12/2026: Chưa hết thận trọng?",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-ngay-08122026-chua-het-than-trong-1636-1521379.htm",
+          "pubDate": "Mon, 07 Dec 2026 19:30:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock",
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Áp lực bán đè giá giảm sâu hơn, VN-Index mất mốc 1650",
+          "link": "https://vneconomy.vn/ap-luc-ban-de-gia-giam-sau-hon-vn-index-mat-moc-1650.htm",
+          "pubDate": "Tue, 08 Dec 2026 08:30:03 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "KNIC Nam Long Thành công bố danh mục đầu tư 3,85 tỷ USD, thu hút dòng vốn chất lượng cao",
+          "link": "https://markettimes.vn/knic-nam-long-thanh-cong-bo-danh-muc-dau-tu-3-85-ty-usd-thu-hut-dong-von-chat-luong-cao-135336.html",
+          "pubDate": "Tue, 8 Dec 2026 15:29:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "KLB tiếp tục “cháy hàng”, MCH giảm kịch sàn trong ngày VN-Index “bốc hơi” gần 15 điểm",
+          "link": "https://markettimes.vn/klb-tiep-tuc-chay-hang-mch-giam-kich-san-trong-ngay-vn-index-boc-hoi-gan-15-diem-135334.html",
+          "pubDate": "Tue, 8 Dec 2026 15:21:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "VARS công bố Diễn đàn Thị trường Bất động sản Việt Nam 2027",
+          "link": "https://markettimes.vn/vars-cong-bo-dien-dan-thi-truong-bat-dong-san-viet-nam-2027-135331.html",
+          "pubDate": "Tue, 8 Dec 2026 15:11:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 08/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1642.96,
+            "change": -14.84,
+            "changePct": -0.9,
+            "tradingValue": 20803.68,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1749.72,
+            "change": -17.57,
+            "changePct": -0.99,
+            "tradingValue": 12464.0,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 223.39,
+            "change": -3.12,
+            "changePct": -1.38,
+            "tradingValue": 667.31,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.45,
+            "change": -0.74,
+            "changePct": -0.62,
+            "tradingValue": 499.13,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -0.12,
+            "up": 2,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "GAS",
+              "changePct": 1.96
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.55,
+            "up": 0,
+            "down": 3,
+            "total": 3,
+            "leader": {
+              "ticker": "SAB",
+              "changePct": -0.34
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.87,
+            "up": 2,
+            "down": 4,
+            "total": 6,
+            "leader": {
+              "ticker": "VIC",
+              "changePct": 0.42
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -1.35,
+            "up": 0,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "IDC",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -1.59,
+            "up": 0,
+            "down": 7,
+            "total": 8,
+            "leader": {
+              "ticker": "MBB",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": -1.9,
+            "up": 2,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "DGW",
+              "changePct": 1.31
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -2.8,
+            "up": 0,
+            "down": 5,
+            "total": 6,
+            "leader": {
+              "ticker": "HCM",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -3.8,
+            "up": 0,
+            "down": 3,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": -1.99
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "GAS",
+              "last": 72900,
+              "changePct": 1.96,
+              "volume": 78640
+            },
+            {
+              "ticker": "DGW",
+              "last": 38650,
+              "changePct": 1.31,
+              "volume": 129210
+            },
+            {
+              "ticker": "PVD",
+              "last": 17150,
+              "changePct": 0.59,
+              "volume": 504160
+            },
+            {
+              "ticker": "MWG",
+              "last": 69100,
+              "changePct": 0.58,
+              "volume": 320210
+            },
+            {
+              "ticker": "VIC",
+              "last": 238500,
+              "changePct": 0.42,
+              "volume": 154510
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "PNJ",
+              "last": 11100,
+              "changePct": -6.33,
+              "volume": 943870
+            },
+            {
+              "ticker": "NKG",
+              "last": 10600,
+              "changePct": -6.19,
+              "volume": 934440
+            },
+            {
+              "ticker": "VCI",
+              "last": 17400,
+              "changePct": -4.4,
+              "volume": 1431660
+            },
+            {
+              "ticker": "VCB",
+              "last": 47700,
+              "changePct": -3.93,
+              "volume": 776560
+            },
+            {
+              "ticker": "BCM",
+              "last": 30800,
+              "changePct": -3.75,
+              "volume": 39930
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 11400,
+              "changePct": -3.39,
+              "volume": 2948800
+            },
+            {
+              "ticker": "SSI",
+              "last": 18050,
+              "changePct": -2.96,
+              "volume": 2449060
+            },
+            {
+              "ticker": "HPG",
+              "last": 19700,
+              "changePct": -1.99,
+              "volume": 1719810
+            },
+            {
+              "ticker": "VPB",
+              "last": 19700,
+              "changePct": -2.23,
+              "volume": 1654770
+            },
+            {
+              "ticker": "VCI",
+              "last": 17400,
+              "changePct": -4.4,
+              "volume": 1431660
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 14,84 điểm (-0,90%) phiên 08/12, đạt 1.642,96 điểm, giá trị giao dịch 20.803,68 tỷ đồng. Nhóm ngành mạnh nhất: Dầu khí (bình quân -0,12%, 2/4 mã tăng); yếu nhất: Thép (-3,80%). Tăng mạnh: GAS (+1,96%), DGW (+1,31%), PVD (+0,59%). Giảm mạnh: PNJ (-6,33%), NKG (-6,19%), VCI (-4,40%)."
+      },
+      "summary": "VN-Index giảm 14,84 điểm (-0,90%) phiên 08/12, đạt 1.642,96 điểm, giá trị giao dịch 20.803,68 tỷ đồng. Nhóm ngành mạnh nhất: Dầu khí (bình quân -0,12%, 2/4 mã tăng); yếu nhất: Thép (-3,80%). Tăng mạnh: GAS (+1,96%), DGW (+1,31%), PVD (+0,59%). Giảm mạnh: PNJ (-6,33%), NKG (-6,19%), VCI (-4,40%). Tin được nhiều nguồn đưa nhất: \"Chứng khoán tháng 12: Định giá về vùng đáy, cơ hội đón sóng 2027?\" (2 nguồn)."
+    },
+    {
+      "date": "2026-12-08",
       "session": "morning",
       "generated_at": "2026-12-08T08:30:35+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
