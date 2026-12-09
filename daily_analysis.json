@@ -2,6 +2,91 @@
   "items": [
     {
       "date": "2026-12-09",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-09T16:15:28+07:00",
+      "title": "Bản tin chiều 09/12: VN-Index bật mạnh lên 1.671,98 nhờ tin đàm phán thương mại với Mỹ",
+      "summary": "VN-Index đóng cửa 1.671,98 điểm (+29,02; +1,77%), đảo chiều mạnh sau giờ nghỉ trưa nhờ thông tin Việt Nam hoàn tất đàm phán thương mại đối ứng với Mỹ, vượt cả kịch bản Tích cực của bản trưa. Khối ngoại mua ròng khoảng 406 tỷ trên HOSE. Tổng GTGD HOSE 14.371,6 tỷ, giảm 30,9% so với 08/12. Phiên 10/12 nghiêng kịch bản Cơ sở, chờ Fed và CPI Mỹ.",
+      "key_findings": [
+        "VN-Index đóng cửa 1.671,98 (+29,02; +1,77%), vượt kịch bản Tích cực của bản trưa (bản trưa nghiêng Cơ sở 1.628-1.645).",
+        "Khối ngoại mua ròng khoảng 406 tỷ trên HOSE (sáng -34 tỷ; phiên 08/12 -1.990 tỷ).",
+        "GTGD HOSE 14.371,6 tỷ (-30,9% so với 08/12): thỏa thuận 3.599 tỷ, khớp lệnh khoảng 10.773 tỷ (tự tính, gần như đi ngang so với 10.720 tỷ hôm qua).",
+        "Ba mã Vingroup đóng góp 17,74 điểm, hơn 61% mức tăng của chỉ số.",
+        "Phiên 10/12: chưa mua đuổi; đóng cửa dưới 1.650 thì ưu tiên giảm rủi ro."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 10/12",
+          "items": [
+            "Cơ sở (nghiêng về): VN-Index quanh 1.655-1.690, chờ Fed (khoảng 02h ngày 10/12) và CPI Mỹ.",
+            "Chưa mua đuổi sau nhịp tăng mạnh.",
+            "Đóng cửa dưới 1.650 thì ưu tiên giảm rủi ro."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 406 tỷ trên HOSE (sáng -34 tỷ; 08/12 -1.990 tỷ).",
+            "Tự doanh: phiên 09/12 chưa có số.",
+            "Thỏa thuận: 3.599 tỷ; khớp lệnh khoảng 10.773 tỷ (tự tính)."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "Ba mã Vingroup đóng góp 17,74 điểm, hơn 61% mức tăng của VN-Index trong phiên 09/12, dẫn dắt nhịp bật sau tin đàm phán thương mại với Mỹ."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "MBB được chọn vào nhóm ba mã theo dõi với điểm 4,0 (thay FPT); VPB nằm trong danh sách dự bị với điểm 3,5."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM dẫn đầu danh sách theo dõi với điểm 4,5."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được chấm 4,5 nhưng kèm cảnh báo, cần thận trọng khi giải ngân."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5, nằm trong ba mã theo dõi phiên 10/12."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5 (có cảnh báo), nằm trong ba mã theo dõi."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 4,0, thay FPT trong ba mã theo dõi."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, chuyển xuống danh sách dự bị."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 3,5, danh sách dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi sau phiên tăng mạnh.",
+        "Theo dõi Fed (khoảng 02h ngày 10/12) và CPI Mỹ.",
+        "Nếu VN-Index đóng cửa dưới 1.650 thì ưu tiên giảm rủi ro."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF",
+        "Báo chí"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-09",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
