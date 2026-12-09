@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "date": "2026-12-09",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-09T08:15:21+07:00",
+      "title": "Bản tin sáng 09/12: VN-Index lùi về 1.642,96, nghiêng kịch bản Cơ sở 1.630-1.655",
+      "summary": "VN-Index đóng cửa phiên tham chiếu 08/12 tại 1.642,96 điểm (-0,90%). Khối ngoại bán ròng 1.990 tỷ, tự doanh bán ròng 1.868 tỷ; tổng giá trị khớp lệnh HOSE 10.720 tỷ, thỏa thuận 10.084 tỷ, tổng 20.804 tỷ (TCBS). Chứng khoán Mỹ hồi phục phiên 08/12, thị trường chờ quyết định của Fed. Phiên 09/12 nghiêng về kịch bản Cơ sở. Đây là bản nhanh, chưa có phần quét dòng tiền chi tiết theo mã.",
+      "key_findings": [
+        "VN-Index 1.642,96 điểm (-0,90%) phiên 08/12",
+        "Khối ngoại bán ròng 1.990 tỷ, tự doanh bán ròng 1.868 tỷ",
+        "Thanh khoản: khớp lệnh HOSE 10.720 tỷ, thỏa thuận 10.084 tỷ, tổng 20.804 tỷ",
+        "Mỹ hồi phục phiên 08/12, thị trường chờ Fed",
+        "Phiên 09/12 nghiêng kịch bản Cơ sở, vùng 1.630-1.655"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 09/12",
+          "items": [
+            "Cơ sở (nghiêng về): VN-Index dao động vùng 1.630-1.655",
+            "Ngưỡng rủi ro: đóng cửa dưới 1.630 thì ưu tiên giảm rủi ro"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Chứng khoán Mỹ hồi phục phiên 08/12, thị trường chờ quyết định của Fed"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong nhóm theo dõi nổi bật với điểm 4,5."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT điểm 4,5 nhưng kèm cảnh báo."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "MBB (3,5) và TCB (3,0) nằm trong nhóm dự bị theo dõi."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5, có cảnh báo."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, nhóm theo dõi nổi bật."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,5, mã dự bị."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0, mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới",
+        "Nếu VN-Index đóng cửa dưới 1.630 thì ưu tiên giảm rủi ro"
+      ],
+      "sources": [
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-08",
       "session": "afternoon",
       "kind": "bulletin",
