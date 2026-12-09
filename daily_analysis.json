@@ -2,6 +2,98 @@
   "items": [
     {
       "date": "2026-12-09",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-09T13:14:20+07:00",
+      "title": "Bản tin trưa 09/12: VN-Index lùi về 1.634-1.639, chứng khoán được kéo sau 10h30",
+      "summary": "VN-Index phiên sáng lùi về vùng 1.634-1.639 (nguồn ghi không thống nhất, chưa xác minh), sau khi đóng cửa 08/12 ở 1.642,96 (-0,90%). Thanh khoản sáng hơn 6.100 tỷ (chưa rõ có gồm thỏa thuận). Khối ngoại bán ròng nhẹ khoảng 34 tỷ trên HOSE, nhóm chứng khoán được kéo mạnh sau 10h30 còn dầu khí và ngân hàng yếu. Số liệu phiên sáng là số tạm.",
+      "key_findings": [
+        "VN-Index sáng 1.634-1.639; phiên 08/12 đóng cửa 1.642,96 (-0,90%)",
+        "Thanh khoản sáng hơn 6.100 tỷ; thỏa thuận 815 tỷ lúc 10h30",
+        "Khối ngoại bán ròng khoảng 34 tỷ trên HOSE (hôm qua -1.990 tỷ)",
+        "Chứng khoán được kéo mạnh sau 10h30, dầu khí và ngân hàng yếu",
+        "Chờ Fed rạng sáng 10/12, chưa giải ngân mới"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 09/12",
+          "items": [
+            "Cơ sở: dao động 1.628-1.645",
+            "Hỗ trợ: 1.630-1.636",
+            "Kháng cự: 1.650-1.658"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng nhẹ khoảng 34 tỷ trên HOSE (hôm qua -1.990 tỷ); mua FPT khoảng 70 tỷ, bán ngân hàng (HDB, CTG, BID)",
+            "Thỏa thuận: 815 tỷ lúc 10h30",
+            "Ngành hút/rút tiền: chứng khoán được kéo mạnh sau 10h30; dầu khí và ngân hàng yếu"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Nhóm yếu trong phiên sáng, khối ngoại bán HDB, CTG, BID. MBB (3,5), TCB (3,0), VPB (3,0) nằm trong danh sách dự bị."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Được kéo mạnh sau 10h30, là nhóm dẫn dắt phiên sáng."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Yếu trong phiên sáng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM được chấm 4,5 điểm, đứng đầu danh sách theo dõi."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được chấm 4,5 điểm kèm cảnh báo."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5; nằm trong ba mã theo dõi."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5 (có cảnh báo); nằm trong ba mã theo dõi."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5; khối ngoại mua khoảng 70 tỷ, nhưng giá sáng đã dưới ngưỡng giữ 47,2 (theo suy luận)."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,5; mã dự bị."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0; mã dự bị."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 3,0; mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới",
+        "Nếu VN-Index dưới 1.630 thì ưu tiên giảm rủi ro",
+        "Chờ kết quả Fed rạng sáng 10/12"
+      ],
+      "sources": [
+        "Người Quan Sát",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-09",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
