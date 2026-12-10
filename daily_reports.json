@@ -2,6 +2,320 @@
   "items": [
     {
       "date": "2026-12-10",
+      "session": "afternoon",
+      "generated_at": "2026-12-10T16:00:02+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Top cổ phiếu đáng chú ý đầu phiên 10/12",
+          "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1012-830-1522502.htm",
+          "pubDate": "Thu, 10 Dec 2026 08:38:00 GMT",
+          "sourceCount": 3,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường",
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "VN-Index thoát hiểm ngoạn mục cuối phiên",
+          "link": "https://markettimes.vn/vn-index-thoat-hiem-ngoan-muc-cuoi-phien-135522.html",
+          "pubDate": "Thu, 10 Dec 2026 15:40:01 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Thanh Niên Chứng khoán"
+          ]
+        },
+        {
+          "title": "Giá xăng tăng trở lại sau 7 kỳ giảm liên tiếp, dầu diesel giảm gần 1.000 đồng/lít",
+          "link": "https://markettimes.vn/gia-xang-tang-tro-lai-sau-7-ky-giam-lien-tiep-dau-diesel-giam-gan-1-000-dong-lit-135517.html",
+          "pubDate": "Thu, 10 Dec 2026 15:23:01 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "Hai bảng cổ phiếu mới tại HOSE kỳ vọng thúc đẩy cải thiện cơ cấu cổ đông, tăng free-float",
+          "link": "http://vietstock.vn/2026/12/hai-bang-co-phieu-moi-tai-hose-ky-vong-thuc-day-cai-thien-co-cau-co-dong-tang-free-float-143-1522566.htm",
+          "pubDate": "Thu, 10 Dec 2026 11:30:13 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "VN-Index giảm điểm đầu phiên sau quyết định tăng lãi suất của Fed",
+          "link": "https://stockbiz.vn/tin-tuc/vn-index-giam-diem-dau-phien-sau-quyet-dinh-tang-lai-suat-cua-fed/43103165",
+          "pubDate": "Thu, 10 Dec 2026 03:23:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Vì sao Fed tiếp tục tăng lãi suất?",
+          "link": "https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm",
+          "pubDate": "Thu, 10 Dec 2026 02:06:20 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Tuổi Trẻ Chứng khoán",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Blog chứng khoán: “Cớ” đã có, đợi dòng tiền",
+          "link": "https://vneconomy.vn/blog-chung-khoan-co-da-co-doi-dong-tien.htm",
+          "pubDate": "Wed, 09 Dec 2026 09:20:35 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Sau Fed, Ngân hàng Trung ương Nhật Bản dự báo sẽ tăng lãi suất trong tháng 12/2026",
+          "link": "https://markettimes.vn/sau-fed-ngan-hang-trung-uong-nhat-ban-du-bao-se-tang-lai-suat-trong-thang-12-2026-135524.html",
+          "pubDate": "Thu, 10 Dec 2026 15:55:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 10/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1672.03,
+            "change": 0.05,
+            "changePct": 0.0,
+            "tradingValue": 9761.54,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1772.89,
+            "change": -0.18,
+            "changePct": -0.01,
+            "tradingValue": 4928.81,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 227.64,
+            "change": 0.34,
+            "changePct": 0.15,
+            "tradingValue": 555.72,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.18,
+            "change": -0.15,
+            "changePct": -0.13,
+            "tradingValue": 269.47,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Thép",
+            "avgChangePct": 3.19,
+            "up": 3,
+            "down": 0,
+            "total": 3,
+            "leader": {
+              "ticker": "HSG",
+              "changePct": 6.7
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 1.26,
+            "up": 4,
+            "down": 0,
+            "total": 4,
+            "leader": {
+              "ticker": "PVS",
+              "changePct": 2.61
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 0.34,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 1.36
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 0.28,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "IDC",
+              "changePct": 1.4
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.1,
+            "up": 1,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "VIC",
+              "changePct": 1.02
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.49,
+            "up": 1,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "MSN",
+              "changePct": 0.15
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.83,
+            "up": 0,
+            "down": 7,
+            "total": 8,
+            "leader": {
+              "ticker": "TCB",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -1.12,
+            "up": 0,
+            "down": 5,
+            "total": 6,
+            "leader": {
+              "ticker": "MBS",
+              "changePct": 0.0
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "HSG",
+              "last": 10350,
+              "changePct": 6.7,
+              "volume": 695540
+            },
+            {
+              "ticker": "PVS",
+              "last": 27500,
+              "changePct": 2.61,
+              "volume": 332070
+            },
+            {
+              "ticker": "NKG",
+              "last": 10850,
+              "changePct": 1.88,
+              "volume": 469890
+            },
+            {
+              "ticker": "IDC",
+              "last": 36100,
+              "changePct": 1.4,
+              "volume": 103520
+            },
+            {
+              "ticker": "PNJ",
+              "last": 11200,
+              "changePct": 1.36,
+              "volume": 492450
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "VIX",
+              "last": 11850,
+              "changePct": -2.07,
+              "volume": 1900560
+            },
+            {
+              "ticker": "VND",
+              "last": 13500,
+              "changePct": -1.46,
+              "volume": 352220
+            },
+            {
+              "ticker": "VCB",
+              "last": 48650,
+              "changePct": -1.42,
+              "volume": 230830
+            },
+            {
+              "ticker": "BID",
+              "last": 24750,
+              "changePct": -1.39,
+              "volume": 273450
+            },
+            {
+              "ticker": "SSI",
+              "last": 18450,
+              "changePct": -1.34,
+              "volume": 672670
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 11850,
+              "changePct": -2.07,
+              "volume": 1900560
+            },
+            {
+              "ticker": "HPG",
+              "last": 20200,
+              "changePct": 1.0,
+              "volume": 1336150
+            },
+            {
+              "ticker": "HSG",
+              "last": 10350,
+              "changePct": 6.7,
+              "volume": 695540
+            },
+            {
+              "ticker": "VHM",
+              "last": 55000,
+              "changePct": 0.0,
+              "volume": 675150
+            },
+            {
+              "ticker": "SSI",
+              "last": 18450,
+              "changePct": -1.34,
+              "volume": 672670
+            }
+          ]
+        },
+        "summary": "VN-Index tăng 0,05 điểm (0,00%) phiên 10/12, đạt 1.672,03 điểm, giá trị giao dịch 9.761,54 tỷ đồng. Nhóm ngành mạnh nhất: Thép (bình quân 3,19%, 3/3 mã tăng); yếu nhất: Chứng khoán (-1,12%). Tăng mạnh: HSG (+6,70%), PVS (+2,61%), NKG (+1,88%). Giảm mạnh: VIX (-2,07%), VND (-1,46%), VCB (-1,42%)."
+      },
+      "summary": "VN-Index tăng 0,05 điểm (0,00%) phiên 10/12, đạt 1.672,03 điểm, giá trị giao dịch 9.761,54 tỷ đồng. Nhóm ngành mạnh nhất: Thép (bình quân 3,19%, 3/3 mã tăng); yếu nhất: Chứng khoán (-1,12%). Tăng mạnh: HSG (+6,70%), PVS (+2,61%), NKG (+1,88%). Giảm mạnh: VIX (-2,07%), VND (-1,46%), VCB (-1,42%). Tin được nhiều nguồn đưa nhất: \"Top cổ phiếu đáng chú ý đầu phiên 10/12\" (3 nguồn)."
+    },
+    {
+      "date": "2026-12-10",
       "session": "morning",
       "generated_at": "2026-12-10T08:30:58+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
