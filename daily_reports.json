@@ -1,6 +1,319 @@
 {
   "items": [
     {
+      "date": "2026-12-10",
+      "session": "morning",
+      "generated_at": "2026-12-10T08:30:58+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Nâng chuẩn minh bạch thị trường chứng khoán",
+          "link": "https://stockbiz.vn/tin-tuc/nang-chuan-minh-bach-thi-truong-chung-khoan/43098944",
+          "pubDate": "Wed, 09 Dec 2026 23:43:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "Thanh Niên Chứng khoán"
+          ]
+        },
+        {
+          "title": "VN-Index hồi phục, nhà đầu tư nên quan sát và chờ tín hiệu vượt 1.700 điểm",
+          "link": "https://stockbiz.vn/tin-tuc/vn-index-hoi-phuc-nha-dau-tu-nen-quan-sat-va-cho-tin-hieu-vuot-1700-diem/43098924",
+          "pubDate": "Wed, 09 Dec 2026 23:38:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường",
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Fed tăng lãi suất 0,25 điểm phần trăm, dự báo tăng thêm 2 lần năm 2027",
+          "link": "https://dantri.com.vn/kinh-doanh/fed-tang-lai-suat-025-diem-phan-tram-du-bao-tang-them-2-lan-nam-2027-20261210021305652.htm",
+          "pubDate": "Thu, 10 Dec 2026 04:34:04 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "VN-Index hồi phục, hướng tới vùng 1680 điểm trong tuần tới?",
+          "link": "https://vneconomy.vn/vn-index-hoi-phuc-huong-toi-vung-1680-diem-trong-tuan-toi.htm",
+          "pubDate": "Wed, 09 Dec 2026 15:00:58 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Blog chứng khoán: “Cớ” đã có, đợi dòng tiền",
+          "link": "https://vneconomy.vn/blog-chung-khoan-co-da-co-doi-dong-tien.htm",
+          "pubDate": "Wed, 09 Dec 2026 09:20:35 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "VN-Index mất thêm 13 điểm, thủng mốc 1.700 điểm",
+          "link": "https://thanhnien.vn/vn-index-mat-them-13-diem-thung-moc-1700-diem-185261119161022859.htm",
+          "pubDate": "Wed, 09 Dec 2026 15:39:16 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Thanh Niên Chứng khoán",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 10 Dec 2026 01:27:14 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Loạt trung tâm dữ liệu muốn được hoàn tiền điện đã trả theo giá cao",
+          "link": "https://dantri.com.vn/kinh-doanh/loat-trung-tam-du-lieu-muon-duoc-hoan-tien-dien-da-tra-theo-gia-cao-20261210075833946.htm",
+          "pubDate": "Thu, 10 Dec 2026 08:20:28 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Bản tin sáng 10/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1671.98,
+            "change": 29.02,
+            "changePct": 1.77,
+            "tradingValue": 14371.56,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1773.07,
+            "change": 23.35,
+            "changePct": 1.33,
+            "tradingValue": 8107.62,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 227.3,
+            "change": 3.91,
+            "changePct": 1.75,
+            "tradingValue": 912.54,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.33,
+            "change": -0.12,
+            "changePct": -0.1,
+            "tradingValue": 352.74,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 4.11,
+            "up": 6,
+            "down": 0,
+            "total": 6,
+            "leader": {
+              "ticker": "VIX",
+              "changePct": 6.14
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": 2.48,
+            "up": 6,
+            "down": 0,
+            "total": 6,
+            "leader": {
+              "ticker": "VHM",
+              "changePct": 5.77
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 1.45,
+            "up": 7,
+            "down": 0,
+            "total": 8,
+            "leader": {
+              "ticker": "VCB",
+              "changePct": 3.46
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 1.44,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "SZC",
+              "changePct": 3.73
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": 0.98,
+            "up": 3,
+            "down": 0,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 1.52
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 0.6,
+            "up": 2,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "MWG",
+              "changePct": 2.46
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 0.54,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "MSN",
+              "changePct": 1.19
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -1.18,
+            "up": 1,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "PVS",
+              "changePct": 0.75
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "VIX",
+              "last": 12100,
+              "changePct": 6.14,
+              "volume": 4498350
+            },
+            {
+              "ticker": "VND",
+              "last": 13700,
+              "changePct": 5.79,
+              "volume": 1410390
+            },
+            {
+              "ticker": "VHM",
+              "last": 55000,
+              "changePct": 5.77,
+              "volume": 1151770
+            },
+            {
+              "ticker": "SZC",
+              "last": 19450,
+              "changePct": 3.73,
+              "volume": 93870
+            },
+            {
+              "ticker": "SSI",
+              "last": 18700,
+              "changePct": 3.6,
+              "volume": 2452750
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "GAS",
+              "last": 71100,
+              "changePct": -2.47,
+              "volume": 65770
+            },
+            {
+              "ticker": "PVD",
+              "last": 16750,
+              "changePct": -2.33,
+              "volume": 517650
+            },
+            {
+              "ticker": "IDC",
+              "last": 35600,
+              "changePct": -1.11,
+              "volume": 133390
+            },
+            {
+              "ticker": "PLX",
+              "last": 29700,
+              "changePct": -0.67,
+              "volume": 118920
+            },
+            {
+              "ticker": "PNJ",
+              "last": 11050,
+              "changePct": -0.45,
+              "volume": 664310
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 12100,
+              "changePct": 6.14,
+              "volume": 4498350
+            },
+            {
+              "ticker": "HPG",
+              "last": 20000,
+              "changePct": 1.52,
+              "volume": 2537050
+            },
+            {
+              "ticker": "SSI",
+              "last": 18700,
+              "changePct": 3.6,
+              "volume": 2452750
+            },
+            {
+              "ticker": "VPB",
+              "last": 20200,
+              "changePct": 2.54,
+              "volume": 1680980
+            },
+            {
+              "ticker": "VND",
+              "last": 13700,
+              "changePct": 5.79,
+              "volume": 1410390
+            }
+          ]
+        },
+        "summary": "VN-Index tăng 29,02 điểm (1,77%) phiên 09/12, đạt 1.671,98 điểm, giá trị giao dịch 14.371,56 tỷ đồng. Nhóm ngành mạnh nhất: Chứng khoán (bình quân 4,11%, 6/6 mã tăng); yếu nhất: Dầu khí (-1,18%). Tăng mạnh: VIX (+6,14%), VND (+5,79%), VHM (+5,77%). Giảm mạnh: GAS (-2,47%), PVD (-2,33%), IDC (-1,11%)."
+      },
+      "market_from": "2026-12-09",
+      "summary": "Phiên trước: VN-Index tăng 29,02 điểm (1,77%) phiên 09/12, đạt 1.671,98 điểm, giá trị giao dịch 14.371,56 tỷ đồng. Nhóm ngành mạnh nhất: Chứng khoán (bình quân 4,11%, 6/6 mã tăng); yếu nhất: Dầu khí (-1,18%). Tăng mạnh: VIX (+6,14%), VND (+5,79%), VHM (+5,77%). Giảm mạnh: GAS (-2,47%), PVD (-2,33%), IDC (-1,11%). Tin được nhiều nguồn đưa nhất: \"Nâng chuẩn minh bạch thị trường chứng khoán\" (2 nguồn)."
+    },
+    {
       "date": "2026-12-09",
       "session": "afternoon",
       "generated_at": "2026-12-09T16:00:49+07:00",
