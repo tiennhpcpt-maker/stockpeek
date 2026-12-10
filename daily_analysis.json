@@ -2,6 +2,74 @@
   "items": [
     {
       "date": "2026-12-10",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-10T16:16:27+07:00",
+      "title": "Bản tin chiều 10/12: VN-Index đi ngang 1.672, thanh khoản giảm mạnh",
+      "summary": "VN-Index đóng cửa 1.672,03 điểm (+0,05), gần như đi ngang. Khớp lệnh HOSE 7.007 tỷ đồng, giảm 34,2% so với phiên 09/12. Khối ngoại bán ròng 59,5 tỷ đồng trên HOSE, tự doanh chưa có số. Bản tin dạng tóm tắt, phiên 11/12 nghiêng về kịch bản Cơ sở trong vùng 1.655-1.680.",
+      "key_findings": [
+        "VN-Index 1.672,03 điểm (+0,05 điểm)",
+        "Thanh khoản HOSE 7.007 tỷ đồng, giảm 34,2% so với 09/12",
+        "Khối ngoại bán ròng 59,5 tỷ đồng trên HOSE; tự doanh chưa có số",
+        "Ba mã theo dõi: HPG 4,5; FRT 4,5 (cảnh báo dòng tiền yếu); FPT 4,0",
+        "Mã dự bị: TCB 4,0; MBB 3,5"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 11/12",
+          "items": [
+            "Cơ sở (nghiêng về): VN-Index dao động vùng 1.655-1.680"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thép",
+          "view": "HPG được chấm 4,5 điểm, nằm trong nhóm ba mã theo dõi của phiên."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được chấm 4,5 điểm nhưng có cảnh báo dòng tiền yếu."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "TCB (4,0) và MBB (3,5) nằm trong danh sách dự bị."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "HPG",
+          "note": "Điểm 4,5; mã theo dõi chính của phiên."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5; cảnh báo dòng tiền yếu."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0; mã theo dõi."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 4,0; mã dự bị."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,5; mã dự bị."
+        }
+      ],
+      "action_items": [
+        "Theo dõi HPG, FRT, FPT trong phiên 11/12; dự bị TCB, MBB",
+        "Tham khảo, không phải khuyến nghị đầu tư"
+      ],
+      "sources": [
+        "Bản tin chứng khoán chiều (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-10",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
