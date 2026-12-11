@@ -1,6 +1,77 @@
 {
   "items": [
     {
+      "date": "2026-12-11",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-11T08:16:52+07:00",
+      "title": "Bản tin sáng 11/12: Phố Wall và châu Á giảm mạnh, nghiêng kịch bản thiên giảm",
+      "summary": "VN-Index phiên 10/12 đóng cửa 1.672,03 điểm (+0,05), khớp lệnh HOSE khoảng 7.007 tỷ đồng. Khối ngoại bán ròng 59,5 tỷ, tự doanh mua ròng khoảng 57 tỷ. Qua đêm chứng khoán Mỹ giảm mạnh, đầu phiên 11/12 châu Á tiếp tục giảm. Phiên hôm nay nghiêng kịch bản Cơ sở thiên giảm, vùng 1.640-1.665, mốc cần giữ 1.650. Bản này là bản tóm lược, chưa kèm bức tranh dòng tiền theo mã.",
+      "key_findings": [
+        "VN-Index 10/12: 1.672,03 (+0,05 điểm), thanh khoản HOSE khoảng 7.007 tỷ",
+        "Khối ngoại bán ròng 59,5 tỷ; tự doanh mua ròng khoảng 57 tỷ",
+        "Qua đêm: Dow -3,13%, S&P 500 -2,91%, Nasdaq -3,03%",
+        "Đầu phiên 11/12: Kospi -3,81%, Nikkei -2,72%",
+        "Kịch bản Cơ sở thiên giảm 1.640-1.665, mốc cần giữ 1.650"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 11/12",
+          "items": [
+            "Cơ sở (thiên giảm): VN-Index dao động 1.640-1.665",
+            "Mốc cần giữ: 1.650"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ qua đêm: Dow -3,13%, S&P 500 -2,91%, Nasdaq -3,03%",
+            "Châu Á đầu phiên 11/12: Kospi -3,81%, Nikkei -2,72%"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 59,5 tỷ (phiên 10/12)",
+            "Tự doanh: mua ròng khoảng 57 tỷ (phiên 10/12)"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thép",
+          "view": "HPG nằm trong danh mục theo dõi với điểm 4,5."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được theo dõi với điểm 4,5 nhưng thanh khoản thấp."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "HPG",
+          "note": "Điểm 4,5, nằm trong danh mục theo dõi."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5, thanh khoản thấp nên cần thận trọng."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, theo dõi."
+        }
+      ],
+      "action_items": [
+        "Theo dõi mốc 1.650 của VN-Index",
+        "Thận trọng do thị trường Mỹ và châu Á giảm mạnh"
+      ],
+      "sources": [
+        "Bản tin chứng khoán sáng (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-10",
       "session": "afternoon",
       "kind": "bulletin",
