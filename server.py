@@ -470,7 +470,9 @@ def _is_admin(user):
     # Đăng ký thường không xác minh email: ai cũng tạo được tài khoản mang email
     # admin nếu email đó chưa có tài khoản. Nên "admin gốc" theo email chỉ tính khi
     # tài khoản đã gắn Google (Google đã xác minh email_verified lúc đăng nhập).
-    if user.get("google_id") and (user.get("email") or "").lower() in ADMIN_EMAILS:
+    # Dùng google_email (email đã xác minh ở lần đăng nhập Google GẦN NHẤT), không dùng
+    # email lưu lần đầu: tài khoản Google đã bỏ địa chỉ admin thì không giữ quyền mãi.
+    if user.get("google_id") and (user.get("google_email") or "").lower() in ADMIN_EMAILS:
         return True
     return user.get("role") == "admin"
 
@@ -570,6 +572,9 @@ def create_local_user(email, password, name):
 def find_or_create_google_user(google_id, email, name):
     existing = find_user_by_google_id(google_id)
     if existing:
+        if (existing.get("google_email") or "").lower() != (email or "").lower():
+            # Ghi email Google mới nhất (chỉ khi đổi, mỗi lần ghi là 1 commit GitHub).
+            existing = update_user_data(existing["id"], lambda u: {**u, "google_email": email})
         return existing
     existing_by_email = find_user_by_email(email)
     if existing_by_email:
@@ -585,7 +590,7 @@ def find_or_create_google_user(google_id, email, name):
         # (chưa từng chứng minh sở hữu email) -> đưa về mặc định như tài khoản Google
         # mới, để kẻ đăng ký trước không cài sẵn nguồn RSS/tên giả vào tài khoản nạn nhân.
         return update_user_data(existing_by_email["id"], lambda u: {
-            **u, "google_id": google_id, "provider": "google", "salt": None, "password_hash": None,
+            **u, "google_id": google_id, "google_email": email, "provider": "google", "salt": None, "password_hash": None,
             "name": name or (email.split("@")[0] if email else "Người dùng Google"),
             "watchlist": list(DEFAULT_TICKERS),
             "sources": [dict(s) for s in DEFAULT_SOURCES],
@@ -614,6 +619,7 @@ def find_or_create_google_user(google_id, email, name):
             "salt": None,
             "provider": "google",
             "google_id": google_id,
+            "google_email": email,
             "role": "user",
             "watchlist": list(DEFAULT_TICKERS),
             "sources": [dict(s) for s in DEFAULT_SOURCES],
@@ -627,9 +633,12 @@ def find_or_create_google_user(google_id, email, name):
     return result["user"]
 
 
-def update_user_data(user_id, mutate_user_fn):
+def update_user_data(user_id, mutate_user_fn, expected_sv=None):
     """mutate_user_fn(user_dict) -> user_dict_moi. Ghi lại vào users.json, tự
-    thử lại nếu xung đột ghi đồng thời."""
+    thử lại nếu xung đột ghi đồng thời.
+    expected_sv: session_version của phiên gửi request. Nếu bản ghi đã đổi phiên
+    (đăng xuất, liên kết Google) trong lúc request đang chạy thì huỷ ghi, để thao tác
+    của phiên cũ không lọt vào tài khoản vừa được reset."""
     result = {}
 
     def mutate(data):
@@ -640,6 +649,8 @@ def update_user_data(user_id, mutate_user_fn):
         new_users = []
         for u in users:
             if u.get("id") == user_id:
+                if expected_sv is not None and int(u.get("session_version") or 0) != int(expected_sv):
+                    raise ValueError("SESSION_REVOKED")
                 u = mutate_user_fn(dict(u))
                 found = True
             new_users.append(u)
@@ -688,7 +699,7 @@ def google_oauth_redirect_uri(handler):
 
 # ===================== Danh mục / nguồn tin riêng theo tài khoản =====================
 
-def add_user_source(user_id, name, url, lang="vi", category="stock"):
+def add_user_source(user_id, name, url, lang="vi", category="stock", expected_sv=None):
     if len(name) > MAX_SOURCE_NAME_LEN or len(url) > MAX_SOURCE_URL_LEN:
         raise ValueError("TOO_LONG")
     def mutate(user):
@@ -706,20 +717,20 @@ def add_user_source(user_id, name, url, lang="vi", category="stock"):
         user["sources"] = sources + [entry]
         return user
 
-    updated = update_user_data(user_id, mutate)
+    updated = update_user_data(user_id, mutate, expected_sv=expected_sv)
     return updated["sources"]
 
 
-def remove_user_source(user_id, name):
+def remove_user_source(user_id, name, expected_sv=None):
     def mutate(user):
         user["sources"] = [s for s in (user.get("sources") or []) if s.get("name") != name]
         return user
 
-    updated = update_user_data(user_id, mutate)
+    updated = update_user_data(user_id, mutate, expected_sv=expected_sv)
     return updated["sources"]
 
 
-def reset_user_sources(user_id):
+def reset_user_sources(user_id, expected_sv=None):
     """Xoá toàn bộ nguồn tin riêng của tài khoản, thay bằng bản sao danh sách
     mặc định (sources.json) tại thời điểm gọi — dùng khi danh sách mặc định
     đã có thêm nguồn mới (vd: category mới) mà tài khoản cũ chưa có, vì danh
@@ -730,11 +741,11 @@ def reset_user_sources(user_id):
         user["sources"] = [dict(s) for s in default_sources]
         return user
 
-    updated = update_user_data(user_id, mutate)
+    updated = update_user_data(user_id, mutate, expected_sv=expected_sv)
     return updated["sources"]
 
 
-def add_user_ticker(user_id, ticker):
+def add_user_ticker(user_id, ticker, expected_sv=None):
     def mutate(user):
         watchlist = user.get("watchlist") or []
         if ticker not in watchlist:
@@ -742,16 +753,16 @@ def add_user_ticker(user_id, ticker):
         user["watchlist"] = watchlist
         return user
 
-    updated = update_user_data(user_id, mutate)
+    updated = update_user_data(user_id, mutate, expected_sv=expected_sv)
     return updated["watchlist"]
 
 
-def remove_user_ticker(user_id, ticker):
+def remove_user_ticker(user_id, ticker, expected_sv=None):
     def mutate(user):
         user["watchlist"] = [t for t in (user.get("watchlist") or []) if t != ticker]
         return user
 
-    updated = update_user_data(user_id, mutate)
+    updated = update_user_data(user_id, mutate, expected_sv=expected_sv)
     return updated["watchlist"]
 
 
@@ -1853,7 +1864,10 @@ def get_news(sources=None, category="stock", user_source=False):
     if sources is None:
         sources, _ = load_sources()
     sources = [s for s in sources if _source_category(s) == category]
-    key = (category, tuple(sorted(s["url"] for s in sources)))
+    # Khoá gồm cả tên và ngôn ngữ: chỉ theo URL thì nguồn riêng trùng URL mặc định nhưng
+    # đặt tên/ngôn ngữ khác sẽ ghi vào mục cache chung của khách và báo cáo ngày.
+    key = (category, tuple(sorted(
+        (s["url"], s.get("name", ""), s.get("lang", "vi")) for s in sources)))
 
     cached = _news_cache.get(key)
     if cached and time.time() < cached["expires"]:
@@ -2006,6 +2020,11 @@ class Handler(BaseHTTPRequestHandler):
     def _send_server_error(self, e, status=502):
         """Lỗi nội bộ (GitHub API, VPS, mạng...): ghi chi tiết vào log Render, trình
         duyệt chỉ nhận câu chung — không lộ tên repo, đường dẫn, thông báo của API."""
+        if isinstance(e, ValueError) and str(e) == "SESSION_REVOKED":
+            # Phiên bị thu hồi (đăng xuất / liên kết Google) trong lúc request đang chạy.
+            self._send_json({"ok": False, "error": "Phiên đăng nhập đã hết hiệu lực, vui lòng đăng nhập lại"},
+                            401, set_cookie=self._clear_cookie_header())
+            return
         print(f"[lỗi] {self.command} {urlparse(self.path).path}: {type(e).__name__}: {e}", flush=True)
         self._send_json({"ok": False, "error": "Máy chủ đang gặp lỗi, vui lòng thử lại sau"}, status)
 
@@ -2335,7 +2354,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": f"Không lấy được RSS từ URL này: {e}"}, 400)
                 return
             try:
-                new_sources = add_user_source(user["id"], name, url, lang, category)
+                new_sources = add_user_source(user["id"], name, url, lang, category, expected_sv=int(user.get("session_version") or 0))
                 # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
                 # Trước đây clear() toàn bộ cho phép mọi user xoá cache tin của cả web.
                 self._send_json({"ok": True, "data": new_sources})
@@ -2359,7 +2378,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
                 return
             try:
-                new_sources = reset_user_sources(user["id"])
+                new_sources = reset_user_sources(user["id"], expected_sv=int(user.get("session_version") or 0))
                 # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
                 # Trước đây clear() toàn bộ cho phép mọi user xoá cache tin của cả web.
                 self._send_json({"ok": True, "data": new_sources})
@@ -2503,7 +2522,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
                 return
             try:
-                new_list = add_user_ticker(user["id"], ticker)
+                new_list = add_user_ticker(user["id"], ticker, expected_sv=int(user.get("session_version") or 0))
                 self._send_json({"ok": True, "data": new_list})
             except Exception as e:
                 self._send_server_error(e)
@@ -2588,7 +2607,10 @@ class Handler(BaseHTTPRequestHandler):
             # dùng tiếp tới 30 ngày. Tốn 1 lần ghi users.json; lỗi ghi vẫn xoá cookie.
             user = self._current_user()
             revoked = False
-            if user and _account_write_allowed(user):
+            # Không áp _account_write_allowed: kẻ cầm cookie đánh cắp có thể làm đầy hạn mức
+            # ghi để chặn chủ tài khoản thu hồi phiên. Lần đăng xuất đầu đã thu hồi cả cookie
+            # của kẻ đó (session_version tăng), nên không spam được route này để đốt quota.
+            if user:
                 try:
                     update_user_data(user["id"], lambda u: {
                         **u, "session_version": int(u.get("session_version") or 0) + 1})
@@ -2650,7 +2672,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
                 return
             try:
-                new_sources = remove_user_source(user["id"], name)
+                new_sources = remove_user_source(user["id"], name, expected_sv=int(user.get("session_version") or 0))
                 # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
                 # Trước đây clear() toàn bộ cho phép mọi user xoá cache tin của cả web.
                 self._send_json({"ok": True, "data": new_sources})
@@ -2686,7 +2708,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
                 return
             try:
-                new_list = remove_user_ticker(user["id"], ticker)
+                new_list = remove_user_ticker(user["id"], ticker, expected_sv=int(user.get("session_version") or 0))
                 self._send_json({"ok": True, "data": new_list})
             except Exception as e:
                 self._send_server_error(e)
