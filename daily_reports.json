@@ -2,6 +2,308 @@
   "items": [
     {
       "date": "2026-12-11",
+      "session": "afternoon",
+      "generated_at": "2026-12-11T16:00:05+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "VN-Index tiếp đà hồi phục, hướng tới vùng 1680 điểm",
+          "link": "https://vneconomy.vn/vn-index-tiep-da-hoi-phuc-huong-toi-vung-1680-diem.htm",
+          "pubDate": "Thu, 10 Dec 2026 16:03:24 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Blog chứng khoán: Tiền “luồn lách” đánh nhỏ",
+          "link": "https://vneconomy.vn/blog-chung-khoan-tien-luon-lach-danh-nho.htm",
+          "pubDate": "Thu, 10 Dec 2026 09:15:26 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Khối ngoại mạnh tay \"xả\" hơn 500 tỷ đồng một cổ phiếu ngân hàng trong phiên cuối tuần",
+          "link": "https://stockbiz.vn/tin-tuc/khoi-ngoai-manh-tay-xa-hon-500-ty-dong-mot-co-phieu-ngan-hang-trong-phien-cuoi-tuan/43128728",
+          "pubDate": "Fri, 11 Dec 2026 08:57:00 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Fri, 11 Dec 2026 08:45:53 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Siết kiểm tra sau vụ dâu tây, quýt nhập khẩu vượt ngưỡng thuốc trừ sâu",
+          "link": "https://dantri.com.vn/kinh-doanh/siet-kiem-tra-sau-vu-dau-tay-quyt-nhap-khau-vuot-nguong-thuoc-tru-sau-20261211151810080.htm",
+          "pubDate": "Fri, 11 Dec 2026 15:38:54 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "Thiếu tiền đỡ, thị trường quay đầu giảm diện rộng",
+          "link": "https://vneconomy.vn/thieu-tien-do-thi-truong-quay-dau-giam-dien-rong.htm",
+          "pubDate": "Fri, 11 Dec 2026 08:27:36 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "UK economy stalls in October but overall growth robust",
+          "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Fri, 11 Dec 2026 08:12:50 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Chuyên gia: Vàng sắp ghi nhận năm tồi tệ nhất trong hơn 1 thập kỷ, nhưng có thể về mốc 5.000 USD vào năm sau",
+          "link": "https://markettimes.vn/chuyen-gia-vang-sap-ghi-nhan-nam-toi-te-nhat-trong-hon-1-thap-ky-nhung-co-the-ve-moc-5-000-usd-vao-nam-sau-135617.html",
+          "pubDate": "Fri, 11 Dec 2026 15:11:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 11/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1660.1,
+            "change": -11.93,
+            "changePct": -0.71,
+            "tradingValue": 13915.13,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1755.96,
+            "change": -16.93,
+            "changePct": -0.95,
+            "tradingValue": 8422.94,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 226.83,
+            "change": -0.81,
+            "changePct": -0.36,
+            "tradingValue": 724.51,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.24,
+            "change": 0.06,
+            "changePct": 0.05,
+            "tradingValue": 871.83,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 0.31,
+            "up": 1,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 6.7
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": 0.13,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "KBC",
+              "changePct": 1.9
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.44,
+            "up": 0,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "VNM",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.9,
+            "up": 0,
+            "down": 7,
+            "total": 8,
+            "leader": {
+              "ticker": "ACB",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -1.12,
+            "up": 0,
+            "down": 5,
+            "total": 6,
+            "leader": {
+              "ticker": "VIC",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -1.41,
+            "up": 0,
+            "down": 6,
+            "total": 6,
+            "leader": {
+              "ticker": "VIX",
+              "changePct": -0.42
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -1.44,
+            "up": 0,
+            "down": 3,
+            "total": 3,
+            "leader": {
+              "ticker": "HSG",
+              "changePct": -0.97
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -3.57,
+            "up": 0,
+            "down": 4,
+            "total": 4,
+            "leader": {
+              "ticker": "PLX",
+              "changePct": -2.34
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "PNJ",
+              "last": 11950,
+              "changePct": 6.7,
+              "volume": 1596450
+            },
+            {
+              "ticker": "KBC",
+              "last": 26800,
+              "changePct": 1.9,
+              "volume": 246270
+            },
+            {
+              "ticker": "BCM",
+              "last": 31850,
+              "changePct": 1.11,
+              "volume": 61420
+            },
+            {
+              "ticker": "IDC",
+              "last": 36400,
+              "changePct": 0.83,
+              "volume": 215430
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "PVD",
+              "last": 16100,
+              "changePct": -5.01,
+              "volume": 512220
+            },
+            {
+              "ticker": "PVS",
+              "last": 26400,
+              "changePct": -4.0,
+              "volume": 294940
+            },
+            {
+              "ticker": "DGW",
+              "last": 37200,
+              "changePct": -3.5,
+              "volume": 104800
+            },
+            {
+              "ticker": "SZC",
+              "last": 18800,
+              "changePct": -3.34,
+              "volume": 76550
+            },
+            {
+              "ticker": "GAS",
+              "last": 69300,
+              "changePct": -2.94,
+              "volume": 81620
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 11800,
+              "changePct": -0.42,
+              "volume": 2039780
+            },
+            {
+              "ticker": "PNJ",
+              "last": 11950,
+              "changePct": 6.7,
+              "volume": 1596450
+            },
+            {
+              "ticker": "HPG",
+              "last": 19800,
+              "changePct": -1.98,
+              "volume": 1403270
+            },
+            {
+              "ticker": "SSI",
+              "last": 18150,
+              "changePct": -1.63,
+              "volume": 964500
+            },
+            {
+              "ticker": "VPB",
+              "last": 19800,
+              "changePct": -1.25,
+              "volume": 662090
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 11,93 điểm (-0,71%) phiên 11/12, đạt 1.660,10 điểm, giá trị giao dịch 13.915,13 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 0,31%, 1/4 mã tăng); yếu nhất: Dầu khí (-3,57%). Tăng mạnh: PNJ (+6,70%), KBC (+1,90%), BCM (+1,11%). Giảm mạnh: PVD (-5,01%), PVS (-4,00%), DGW (-3,50%)."
+      },
+      "summary": "VN-Index giảm 11,93 điểm (-0,71%) phiên 11/12, đạt 1.660,10 điểm, giá trị giao dịch 13.915,13 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 0,31%, 1/4 mã tăng); yếu nhất: Dầu khí (-3,57%). Tăng mạnh: PNJ (+6,70%), KBC (+1,90%), BCM (+1,11%). Giảm mạnh: PVD (-5,01%), PVS (-4,00%), DGW (-3,50%). Tin được nhiều nguồn đưa nhất: \"VN-Index tiếp đà hồi phục, hướng tới vùng 1680 điểm\" (2 nguồn)."
+    },
+    {
+      "date": "2026-12-11",
       "session": "morning",
       "generated_at": "2026-12-11T08:30:10+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
