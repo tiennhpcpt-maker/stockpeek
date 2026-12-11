@@ -2,6 +2,70 @@
   "items": [
     {
       "date": "2026-12-11",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-11T13:15:36+07:00",
+      "title": "Bản tin trưa 11/12: VN-Index lùi nhẹ về 1.666,79, chiều nghiêng kịch bản cơ sở",
+      "summary": "Chốt phiên sáng VN-Index đạt 1.666,79 điểm (-5,24 điểm, -0,31%). Khớp lệnh HOSE khoảng 3.333 tỷ đồng, thỏa thuận 4.763 tỷ đồng, khối ngoại bán ròng hơn 110 tỷ đồng. Phiên chiều nghiêng về kịch bản Cơ sở với vùng 1.650-1.670. Chưa đủ điều kiện mua thăm dò vì độ rộng thị trường còn yếu.",
+      "key_findings": [
+        "VN-Index 1.666,79 điểm, giảm 5,24 điểm (-0,31%) lúc chốt phiên sáng",
+        "Khớp lệnh HOSE khoảng 3.333 tỷ đồng; thỏa thuận 4.763 tỷ đồng",
+        "Khối ngoại bán ròng hơn 110 tỷ đồng",
+        "Chiều nay nghiêng kịch bản Cơ sở 1.650-1.670",
+        "Chưa mua thăm dò do độ rộng còn yếu"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 11/12",
+          "items": [
+            "Cơ sở: VN-Index dao động 1.650-1.670",
+            "Chưa đủ điều kiện mua thăm dò vì độ rộng còn yếu"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng hơn 110 tỷ đồng phiên sáng",
+            "Thỏa thuận: 4.763 tỷ đồng"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thép",
+          "view": "HPG nằm trong danh sách theo dõi với điểm 4,5."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT nằm trong danh sách theo dõi với điểm 4,5, lưu ý thanh khoản thấp."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "HPG",
+          "note": "Điểm 4,5, theo dõi."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5, theo dõi; thanh khoản thấp."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5, theo dõi."
+        }
+      ],
+      "action_items": [
+        "Chưa mua thăm dò; chờ độ rộng thị trường cải thiện",
+        "Theo dõi HPG, FRT, FPT"
+      ],
+      "sources": [
+        "Bản tin chứng khoán trưa (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-11",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
