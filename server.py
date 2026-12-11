@@ -56,6 +56,8 @@ MAX_SOURCE_NAME_LEN = 80     # ký tự; tên nguồn tin (khớp giới hạn t
 MAX_SOURCE_URL_LEN = 2048    # ký tự; URL nguồn RSS
 ACCOUNT_WRITE_RATE_LIMIT = 60     # lần ghi users.json mỗi tài khoản trong 1 cửa sổ
 ACCOUNT_WRITE_RATE_WINDOW = 60 * 60  # giây
+INGEST_FAIL_LIMIT = 20       # lần sai mã /api/ingest/analysis mỗi IP trong 1 cửa sổ
+INGEST_FAIL_WINDOW = 60 * 60  # giây
 NEWS_CACHE_TTL = 60  # 1 phút - để Tin nóng/Tin trực tiếp cập nhật gần thời gian thực
 _news_cache = {}  # key: (category, tuple(sorted urls)) -> {"data", "ts", "expires"}
 _news_fetch_locks = {}  # key -> Lock (single-flight theo key, tách khỏi cache)
@@ -328,6 +330,13 @@ def _account_write_allowed(user):
     return _check_rate_limit("account_write", user["id"], ACCOUNT_WRITE_RATE_LIMIT, ACCOUNT_WRITE_RATE_WINDOW)
 
 
+def _rate_limit_exceeded(bucket, ip, limit, window):
+    """Chỉ xem (không ghi thêm lần gọi): True nếu (bucket, ip) đã đạt giới hạn trong cửa sổ."""
+    now = time.time()
+    with _login_attempts_lock:
+        return len([t for t in _login_attempts.get((bucket, ip), []) if now - t < window]) >= limit
+
+
 def _check_rate_limit(bucket, ip, limit, window):
     """Đếm số lần gọi theo (bucket, ip) trong `window` giây; True = còn trong giới hạn."""
     now = time.time()
@@ -351,32 +360,37 @@ def _check_login_rate_limit(ip):
     return _check_rate_limit("login", ip, LOGIN_RATE_LIMIT, LOGIN_RATE_WINDOW)
 
 
-# Thêm 1 lớp theo TỪNG EMAIL: kẻ dò mật khẩu đổi IP liên tục (botnet/proxy) vẫn chỉ
-# được LOGIN_EMAIL_FAIL_LIMIT lần SAI cho 1 tài khoản mỗi cửa sổ. Chỉ đếm lần sai, nên
-# chủ tài khoản đăng nhập đúng không bị ảnh hưởng; khoá tạm, tự hết sau cửa sổ.
-LOGIN_EMAIL_FAIL_LIMIT = 8
+# Khoá tạm theo lần SAI, 2 tầng (tự hết sau cửa sổ):
+# - Theo (email, IP): 8 lần sai từ 1 IP khoá email đó với RIÊNG IP đó. Trước 12/2026 khoá
+#   chỉ theo email, nên ai biết email cũng khoá được chủ tài khoản bằng 8 request/15 phút.
+# - Theo email (mọi IP): trần cao hơn, chặn dò mật khẩu bằng botnet đổi IP liên tục. Muốn
+#   khoá chủ tài khoản ở tầng này kẻ tấn công cần nhiều IP khác nhau.
+LOGIN_EMAIL_FAIL_LIMIT = 8          # lần sai / (email, IP) / cửa sổ
+LOGIN_EMAIL_GLOBAL_FAIL_LIMIT = 100  # lần sai / email (mọi IP) / cửa sổ
 LOGIN_EMAIL_FAIL_WINDOW = 15 * 60
 
 
-_login_failures = {}  # email -> [timestamps]; dict RIÊNG, không chung với giới hạn theo IP
+_login_failures = {}  # email hoặc (email, ip) -> [timestamps]; dict RIÊNG, không chung với giới hạn theo IP
 _login_failures_lock = threading.Lock()
 LOGIN_FAILURES_MAX_KEYS = 20000
 
 
-def _login_email_locked(email):
-    """True nếu email này đã sai quá giới hạn trong cửa sổ (không ghi thêm lần thử)."""
+def _login_email_locked(email, ip):
+    """True nếu email đã sai quá giới hạn từ IP này, hoặc quá trần chung (không ghi thêm lần thử)."""
     now = time.time()
     with _login_failures_lock:
-        fails = [t for t in _login_failures.get(email, []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
-        return len(fails) >= LOGIN_EMAIL_FAIL_LIMIT
+        per_ip = [t for t in _login_failures.get((email, ip), []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
+        total = [t for t in _login_failures.get(email, []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
+        return len(per_ip) >= LOGIN_EMAIL_FAIL_LIMIT or len(total) >= LOGIN_EMAIL_GLOBAL_FAIL_LIMIT
 
 
-def _record_login_failure(email):
+def _record_login_failure(email, ip):
     now = time.time()
     with _login_failures_lock:
-        fails = [t for t in _login_failures.get(email, []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
-        fails.append(now)
-        _login_failures[email] = fails
+        for key in (email, (email, ip)):
+            fails = [t for t in _login_failures.get(key, []) if now - t < LOGIN_EMAIL_FAIL_WINDOW]
+            fails.append(now)
+            _login_failures[key] = fails
         if len(_login_failures) > LOGIN_FAILURES_MAX_KEYS:
             # Chỉ dọn email đã hết cửa sổ; email còn đang bị khoá không bao giờ bị đẩy ra.
             for k in [k for k, v in _login_failures.items() if now - v[-1] >= LOGIN_EMAIL_FAIL_WINDOW]:
@@ -2090,7 +2104,10 @@ class Handler(BaseHTTPRequestHandler):
                 tickers = DEFAULT_TICKERS
             try:
                 data = get_quotes(tickers)
-                self._send_json({"ok": True, "data": data, "ts": time.time()})
+                # Có phiên đăng nhập thì URL chứa danh mục của tài khoản: X-Personal để
+                # service worker không lưu vào cache (người sau trên cùng máy đọc được).
+                has_session = "session=" in (self.headers.get("Cookie") or "")
+                self._send_json({"ok": True, "data": data, "ts": time.time()}, personal=has_session)
             except Exception as e:
                 self._send_server_error(e)
             return
@@ -2256,8 +2273,27 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("Body phải là JSON object")
         return data
 
+    def _reject_cross_site(self, require_json=False):
+        """Chống CSRF (kể cả login CSRF): từ chối request ghi do trang web KHÁC gửi tới.
+        Trình duyệt hiện đại gửi Sec-Fetch-Site; form chéo trang có giá trị "cross-site".
+        require_json: thêm điều kiện Content-Type application/json — form HTML chéo trang
+        không đặt được kiểu này nếu không qua preflight CORS (server không cho phép)."""
+        if (self.headers.get("Sec-Fetch-Site") or "").lower() == "cross-site":
+            self._send_json({"ok": False, "error": "Yêu cầu từ trang khác bị từ chối"}, 403)
+            return True
+        if require_json:
+            ctype = (self.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            if ctype != "application/json":
+                self._send_json({"ok": False, "error": "Cần gửi dữ liệu dạng JSON"}, 415)
+                return True
+        return False
+
     def do_POST(self):
         parsed = urlparse(self.path)
+        # /api/ingest/analysis là máy gọi máy (có mã Bearer), không đi qua trình duyệt.
+        if parsed.path != "/api/ingest/analysis" and self._reject_cross_site(
+                require_json=parsed.path in ("/api/auth/login", "/api/auth/register")):
+            return
 
         if parsed.path == "/api/sources":
             try:
@@ -2377,6 +2413,11 @@ class Handler(BaseHTTPRequestHandler):
             # Proxy "Thông tin bí mật cho mạng" của môi trường cloud gắn header Authorization,
             # nhưng không chắc đúng dạng "Bearer <mã>" (đã gặp 11/2026) — nhận cả "bearer <mã>",
             # "Bearer<mã>" hoặc chỉ "<mã>".
+            # Chặn TRƯỚC khi so mã: trước 12/2026 giới hạn chỉ đổi 401 thành 429 sau khi đã so,
+            # nên lần đoán đúng vẫn lọt dù IP đã vượt giới hạn.
+            if _rate_limit_exceeded("ingest", self._client_ip(), INGEST_FAIL_LIMIT, INGEST_FAIL_WINDOW):
+                self._send_json({"ok": False, "error": "Sai mã quá nhiều lần"}, 429)
+                return
             auth = (self.headers.get("Authorization") or "").strip()
             m = re.match(r"(?i)bearer\s*", auth)
             given = (auth[m.end():] if m else auth).strip()
@@ -2386,7 +2427,7 @@ class Handler(BaseHTTPRequestHandler):
                 print(f"[ingest] 401: Authorization={'có' if auth else 'không'}, "
                       f"tiền tố bearer={'có' if m else 'không'}, dài header={len(auth)}, "
                       f"dài mã gửi={len(given)}, dài mã server={len(expected)}", flush=True)
-                if not _check_rate_limit("ingest", self._client_ip(), 20, 3600):
+                if not _check_rate_limit("ingest", self._client_ip(), INGEST_FAIL_LIMIT, INGEST_FAIL_WINDOW):
                     self._send_json({"ok": False, "error": "Sai mã quá nhiều lần"}, 429)
                     return
                 self._send_json({"ok": False, "error": "Sai hoặc thiếu mã xác thực"}, 401)
@@ -2517,7 +2558,7 @@ class Handler(BaseHTTPRequestHandler):
             if not isinstance(password, str) or len(password) > MAX_PASSWORD_LEN:
                 self._send_json({"ok": False, "error": "Email hoặc mật khẩu không đúng"}, 401)
                 return
-            if _login_email_locked(email):
+            if _login_email_locked(email, self._client_ip()):
                 self._send_json(
                     {"ok": False, "error": "Tài khoản này bị tạm khoá do nhập sai nhiều lần, thử lại sau 15 phút"}, 429
                 )
@@ -2525,11 +2566,11 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 user = find_user_by_email(email)
                 if not user or user.get("provider") != "local" or not user.get("salt"):
-                    _record_login_failure(email)
+                    _record_login_failure(email, self._client_ip())
                     self._send_json({"ok": False, "error": "Email hoặc mật khẩu không đúng"}, 401)
                     return
                 if not verify_password(password, user["salt"], user["password_hash"]):
-                    _record_login_failure(email)
+                    _record_login_failure(email, self._client_ip())
                     self._send_json({"ok": False, "error": "Email hoặc mật khẩu không đúng"}, 401)
                     return
                 token = create_session_token(user)
@@ -2589,6 +2630,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_DELETE(self):
         parsed = urlparse(self.path)
+        if self._reject_cross_site():
+            return
 
         if parsed.path == "/api/sources":
             qs = parse_qs(parsed.query)

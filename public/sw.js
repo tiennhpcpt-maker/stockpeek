@@ -1,7 +1,7 @@
 // Service worker cho bản cài trên điện thoại (PWA).
 // Chiến lược: luôn lấy mạng trước (giá/tin phải mới), mất mạng mới dùng
 // bản đã lưu lần cuối để app vẫn mở được và hiện dữ liệu gần nhất.
-const CACHE = "stockpeek-v8"; // v8: bỏ các bản lưu API cá nhân của v7
+const CACHE = "stockpeek-v9"; // v9: bỏ bản lưu /api/quotes theo danh mục tài khoản của v8
 const SHELL = ["/", "/style.css", "/app.js", "/manifest.webmanifest", "/icon-192.png"];
 
 self.addEventListener("install", (event) => {

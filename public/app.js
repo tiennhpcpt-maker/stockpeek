@@ -1712,7 +1712,10 @@ document.querySelectorAll(".news-tab").forEach((btn) => {
 });
 
 const urlParams = new URLSearchParams(window.location.search);
-const googleLoginErrorReason = urlParams.get("reason");
+// Chỉ hiện mã lỗi dạng mã máy (vd: access_denied, state_mismatch, token_400_invalid_grant);
+// không hiện câu chữ tuỳ ý từ URL để kẻ xấu không chèn lời dụ dỗ vào hộp đăng nhập.
+const rawGoogleLoginErrorReason = urlParams.get("reason") || "";
+const googleLoginErrorReason = /^[a-z0-9_]{1,40}$/i.test(rawGoogleLoginErrorReason) ? rawGoogleLoginErrorReason : "";
 if (urlParams.get("login_error") === "google") {
   window.history.replaceState({}, "", window.location.pathname);
 }
