@@ -52,6 +52,10 @@ QUOTES_RATE_LIMIT = 60  # lần /api/quotes mỗi phút mỗi IP
 MAX_QUOTE_TICKERS = 60  # 1 lần /api/quotes: đủ cho danh mục (50) + chỉ số
 MAX_WATCHLIST = 50          # mã trong danh mục theo dõi của 1 tài khoản
 MAX_JSON_BODY = 64 * 1024   # byte; body JSON lớn hơn bị từ chối
+MAX_SOURCE_NAME_LEN = 80     # ký tự; tên nguồn tin (khớp giới hạn tên ở /api/auth/register)
+MAX_SOURCE_URL_LEN = 2048    # ký tự; URL nguồn RSS
+ACCOUNT_WRITE_RATE_LIMIT = 60     # lần ghi users.json mỗi tài khoản trong 1 cửa sổ
+ACCOUNT_WRITE_RATE_WINDOW = 60 * 60  # giây
 NEWS_CACHE_TTL = 60  # 1 phút - để Tin nóng/Tin trực tiếp cập nhật gần thời gian thực
 _news_cache = {}  # key: (category, tuple(sorted urls)) -> {"data", "ts", "expires"}
 _news_fetch_locks = {}  # key -> Lock (single-flight theo key, tách khỏi cache)
@@ -213,6 +217,8 @@ def _source_category(src):
 
 
 def add_source_entry(name, url, lang="vi", category="stock"):
+    if len(name) > MAX_SOURCE_NAME_LEN or len(url) > MAX_SOURCE_URL_LEN:
+        raise ValueError("TOO_LONG")
     def mutate(sources):
         if not isinstance(sources, list):
             sources = [dict(s) for s in DEFAULT_SOURCES]
@@ -314,6 +320,12 @@ def _ip_kind(v):
     if ip.is_private or ip.is_loopback or ip.is_link_local:
         return "private"
     return "cloudflare" if any(ip in n for n in _CLOUDFLARE_NETS) else "public"
+
+
+def _account_write_allowed(user):
+    """Giới hạn số lần ghi users.json của 1 tài khoản: mỗi lần ghi là 1 commit GitHub qua token
+    chung, không giới hạn thì 1 tài khoản đốt hết quota GitHub và làm hỏng đăng nhập của mọi người."""
+    return _check_rate_limit("account_write", user["id"], ACCOUNT_WRITE_RATE_LIMIT, ACCOUNT_WRITE_RATE_WINDOW)
 
 
 def _check_rate_limit(bucket, ip, limit, window):
@@ -663,6 +675,8 @@ def google_oauth_redirect_uri(handler):
 # ===================== Danh mục / nguồn tin riêng theo tài khoản =====================
 
 def add_user_source(user_id, name, url, lang="vi", category="stock"):
+    if len(name) > MAX_SOURCE_NAME_LEN or len(url) > MAX_SOURCE_URL_LEN:
+        raise ValueError("TOO_LONG")
     def mutate(user):
         sources = user.get("sources") or []
         if any(s.get("name", "").lower() == name.lower() for s in sources):
@@ -747,14 +761,9 @@ def _is_public_ip(raw_ip):
         return False
     if getattr(ip, "ipv4_mapped", None):
         ip = ip.ipv4_mapped
-    return not (
-        ip.is_private
-        or ip.is_loopback
-        or ip.is_link_local
-        or ip.is_reserved
-        or ip.is_multicast
-        or ip.is_unspecified
-    )
+    # Chỉ cho địa chỉ định tuyến công khai (is_global). Danh sách cấm cũ (private/loopback/...)
+    # bỏ lọt các dải không công khai như 100.64.0.0/10 (CGNAT) mà Python không coi là private.
+    return ip.is_global and not ip.is_multicast
 
 
 def _is_public_hostname(hostname):
@@ -2263,6 +2272,9 @@ class Handler(BaseHTTPRequestHandler):
             if not name or not url:
                 self._send_json({"ok": False, "error": "Cần nhập cả tên nguồn và URL"}, 400)
                 return
+            if len(name) > MAX_SOURCE_NAME_LEN or len(url) > MAX_SOURCE_URL_LEN:
+                self._send_json({"ok": False, "error": f"Tên nguồn tối đa {MAX_SOURCE_NAME_LEN} ký tự, URL tối đa {MAX_SOURCE_URL_LEN} ký tự"}, 400)
+                return
             # Khách chưa đăng nhập KHÔNG được sửa sources.json (danh sách mặc định của cả web):
             # trước 11/2026 route này cho khách thêm/xoá nguồn chung — ai cũng chèn được nguồn
             # rác hoặc xoá hết tin của mọi khách. Danh sách chung chỉ sửa qua /api/admin/sources.
@@ -2307,6 +2319,9 @@ class Handler(BaseHTTPRequestHandler):
             if not user:
                 self._send_json({"ok": False, "error": "Cần đăng nhập"}, 401)
                 return
+            if not _account_write_allowed(user):
+                self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
+                return
             try:
                 new_sources = reset_user_sources(user["id"])
                 # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
@@ -2330,6 +2345,9 @@ class Handler(BaseHTTPRequestHandler):
             category = "tech" if body.get("category") == "tech" else "stock"
             if not name or not url:
                 self._send_json({"ok": False, "error": "Cần nhập cả tên nguồn và URL"}, 400)
+                return
+            if len(name) > MAX_SOURCE_NAME_LEN or len(url) > MAX_SOURCE_URL_LEN:
+                self._send_json({"ok": False, "error": f"Tên nguồn tối đa {MAX_SOURCE_NAME_LEN} ký tự, URL tối đa {MAX_SOURCE_URL_LEN} ký tự"}, 400)
                 return
             try:
                 validate_feed(url)
@@ -2433,8 +2451,15 @@ class Handler(BaseHTTPRequestHandler):
             if not re.fullmatch(r"[A-Z0-9]{2,10}", ticker):
                 self._send_json({"ok": False, "error": "Mã cổ phiếu không hợp lệ"}, 400)
                 return
-            if ticker not in (user.get("watchlist") or []) and len(user.get("watchlist") or []) >= MAX_WATCHLIST:
+            if ticker in (user.get("watchlist") or []):
+                # Đã có: không ghi (mỗi lần ghi là 1 commit GitHub).
+                self._send_json({"ok": True, "data": user.get("watchlist") or []})
+                return
+            if len(user.get("watchlist") or []) >= MAX_WATCHLIST:
                 self._send_json({"ok": False, "error": f"Danh mục tối đa {MAX_WATCHLIST} mã"}, 400)
+                return
+            if not _account_write_allowed(user):
+                self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
                 return
             try:
                 new_list = add_user_ticker(user["id"], ticker)
@@ -2522,7 +2547,7 @@ class Handler(BaseHTTPRequestHandler):
             # dùng tiếp tới 30 ngày. Tốn 1 lần ghi users.json; lỗi ghi vẫn xoá cookie.
             user = self._current_user()
             revoked = False
-            if user:
+            if user and _account_write_allowed(user):
                 try:
                     update_user_data(user["id"], lambda u: {
                         **u, "session_version": int(u.get("session_version") or 0) + 1})
@@ -2573,6 +2598,14 @@ class Handler(BaseHTTPRequestHandler):
                 # Xem chú thích ở POST /api/sources: khách không được xoá nguồn chung.
                 self._send_json({"ok": False, "error": "Cần đăng nhập để xoá nguồn tin riêng"}, 401)
                 return
+            if user.get("sources") is not None and not any(
+                    s.get("name") == name for s in user["sources"]):
+                # Không có nguồn này: không ghi.
+                self._send_json({"ok": True, "data": user["sources"]})
+                return
+            if not _account_write_allowed(user):
+                self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
+                return
             try:
                 new_sources = remove_user_source(user["id"], name)
                 # Không xoá cache tin: key cache = tập URL nguồn, đổi nguồn thì tự ra key mới.
@@ -2602,6 +2635,13 @@ class Handler(BaseHTTPRequestHandler):
                 return
             qs = parse_qs(parsed.query)
             ticker = qs.get("ticker", [""])[0].strip().upper()
+            if ticker not in (user.get("watchlist") or []):
+                # Không có mã này: không ghi.
+                self._send_json({"ok": True, "data": user.get("watchlist") or []})
+                return
+            if not _account_write_allowed(user):
+                self._send_json({"ok": False, "error": "Thao tác quá nhiều lần, thử lại sau"}, 429)
+                return
             try:
                 new_list = remove_user_ticker(user["id"], ticker)
                 self._send_json({"ok": True, "data": new_list})
