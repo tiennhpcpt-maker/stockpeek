@@ -1,6 +1,77 @@
 {
   "items": [
     {
+      "date": "2026-12-14",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-14T08:18:01+07:00",
+      "title": "Bản tin sáng 14/12: VN-Index lùi về 1.660, nghiêng kịch bản Cơ sở 1.645-1.670",
+      "summary": "Phiên tham chiếu 11/12, VN-Index đóng cửa 1.660,10 điểm (-11,93; -0,71%). Khớp lệnh HOSE 7.953,5 tỷ, thỏa thuận 5.961,6 tỷ; khối ngoại và tự doanh cùng bán ròng. Phiên hôm nay nghiêng kịch bản Cơ sở với vùng 1.645-1.670. Đây là bản rút gọn của email, chi tiết đầy đủ nằm trong bản HTML.",
+      "key_findings": [
+        "VN-Index 11/12: 1.660,10 điểm, giảm 11,93 điểm (-0,71%)",
+        "Khớp lệnh HOSE 7.953,5 tỷ; thỏa thuận 5.961,6 tỷ",
+        "Khối ngoại bán ròng 734,7 tỷ; tự doanh bán ròng 771 tỷ",
+        "Kịch bản Cơ sở cho phiên 14/12: vùng 1.645-1.670",
+        "Nhóm theo dõi: FRT 4,5; FPT 3,5; TCB 3,0; HPG rời nhóm 3 mã"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 14/12",
+          "items": [
+            "Cơ sở (nghiêng về): VN-Index dao động vùng 1.645-1.670"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 734,7 tỷ",
+            "Tự doanh: bán ròng 771 tỷ",
+            "Thỏa thuận: 5.961,6 tỷ"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bán lẻ",
+          "view": "FRT đứng đầu nhóm theo dõi với 4,5 điểm."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "TCB nằm trong nhóm theo dõi với 3,0 điểm."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG rời nhóm 3 mã theo dõi trong bản tin sáng nay."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm theo dõi 4,5, cao nhất nhóm."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm theo dõi 3,5."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm theo dõi 3,0."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Rời nhóm 3 mã theo dõi."
+        }
+      ],
+      "action_items": [
+        "Theo dõi FRT, FPT, TCB trong phiên; HPG rời danh sách theo dõi"
+      ],
+      "sources": [
+        "Bản tin chứng khoán sáng (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-11",
       "session": "midday",
       "kind": "bulletin",
