@@ -2,6 +2,72 @@
   "items": [
     {
       "date": "2026-12-14",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-14T13:13:40+07:00",
+      "title": "Bản tin trưa 14/12: VN-Index tăng 0,90% nhưng thanh khoản thấp, đà tăng dựa vào VHM, VIC",
+      "summary": "Chốt phiên sáng 14/12, VN-Index đạt 1.674,99 điểm (+14,89 điểm, +0,90%). Tổng GTGD HOSE 3.912 tỷ đồng, khối ngoại mua ròng hơn 110 tỷ. Chiều nay nghiêng về kịch bản Cơ sở với vùng 1.665-1.678. Chưa đủ điều kiện mua đuổi vì thanh khoản thấp và đà tăng phụ thuộc nhiều vào VHM, VIC.",
+      "key_findings": [
+        "VN-Index chốt phiên sáng 1.674,99 điểm, tăng 14,89 điểm (+0,90%).",
+        "Tổng GTGD HOSE 3.912 tỷ đồng, trong đó thỏa thuận 538,9 tỷ, khớp lệnh khoảng 3.373 tỷ (suy luận).",
+        "Khối ngoại mua ròng hơn 110 tỷ đồng; tự doanh chưa có số.",
+        "Đà tăng dựa nhiều vào VHM, VIC; thanh khoản thấp nên chưa đủ điều kiện mua đuổi.",
+        "Danh sách theo dõi: FRT 4,5; VHM 4,0 (tạm tính); FPT 3,5."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 14/12",
+          "items": [
+            "Cơ sở: VN-Index dao động vùng 1.665-1.678.",
+            "Chưa đủ điều kiện mua đuổi do thanh khoản thấp và đà tăng dựa nhiều vào VHM, VIC."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng hơn 110 tỷ đồng phiên sáng.",
+            "Tự doanh: chưa có số.",
+            "Thỏa thuận: 538,9 tỷ đồng.",
+            "Khớp lệnh: khoảng 3.373 tỷ đồng (suy luận)."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "VHM và VIC là hai mã dẫn dắt đà tăng của chỉ số phiên sáng; VHM được chấm 4,0 điểm (tạm tính)."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT đứng đầu danh sách theo dõi với 4,5 điểm."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm theo dõi 4,5, cao nhất trong danh sách."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Điểm 4,0 (tạm tính); cùng VIC dẫn dắt đà tăng phiên sáng."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm theo dõi 3,5."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi; chờ thanh khoản cải thiện và độ lan tỏa tốt hơn.",
+        "Theo dõi FRT, VHM, FPT."
+      ],
+      "sources": [
+        "Bản tin chứng khoán trưa (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-14",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
