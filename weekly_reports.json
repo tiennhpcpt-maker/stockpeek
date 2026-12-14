@@ -2,6 +2,207 @@
   "items": [
     {
       "schema_version": 1,
+      "week_id": "2026-W50",
+      "partial": true,
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-11",
+        "label": "07-11/12/2026"
+      },
+      "generated_at": "2026-12-14T14:12:31+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức, không phải khuyến nghị đầu tư.",
+      "summary": {
+        "headline": "VN-Index tuần 07-11/12 gần đi ngang, +0,55 điểm (+0,03%) lên 1.660,10; HNX-Index +0,51% lên 226,83.",
+        "vnindex_close": 1660.1,
+        "vnindex_week_change": 0.55,
+        "vnindex_week_pct": 0.03,
+        "prev_week_close": 1659.55,
+        "foreign_net_week_bn": {
+          "hose": -2329,
+          "all_markets": -2217
+        },
+        "support": "1.630-1.640 (ASEANSC)",
+        "resistance": "1.680-1.700 (ASEANSC); 1.686 (HDBS)"
+      },
+      "days": [],
+      "sector_flows": [
+        {
+          "sector": "Công nghệ",
+          "status": "Hút tiền",
+          "signal": 1,
+          "tickers": [
+            "CMG",
+            "FPT"
+          ],
+          "evidence": "Nhóm +1,68% trong tuần; CMG +14,69%; ngoại mua FPT khoảng 109 tỷ ngày 11/12.",
+          "outlook": "CMG tăng nóng, cần theo dõi thanh khoản."
+        },
+        {
+          "sector": "Bất động sản",
+          "status": "Hút tiền, tập trung Vingroup",
+          "signal": 1,
+          "tickers": [
+            "VIC",
+            "VPI",
+            "TCH",
+            "KDH"
+          ],
+          "evidence": "Nhóm +3,16% nhờ Vingroup (VIC, VPI) nhưng TCH -7,57%, KDH -6,07%, nên dòng tiền chưa lan tỏa.",
+          "outlook": "Cần kiểm tra độ lan tỏa ngoài nhóm Vingroup."
+        },
+        {
+          "sector": "Bất động sản khu công nghiệp",
+          "status": "Tín hiệu ngắn",
+          "signal": 0,
+          "tickers": [
+            "KBC",
+            "IDC"
+          ],
+          "evidence": "KBC +1,9% phiên 11/12, IDC tăng; tín hiệu còn ngắn, cần thêm phiên xác nhận.",
+          "outlook": "Chờ thêm phiên xác nhận."
+        },
+        {
+          "sector": "Ngân hàng",
+          "status": "Phân hóa, yếu",
+          "signal": 0,
+          "tickers": [
+            "KLB",
+            "MSB",
+            "VCB",
+            "HDB"
+          ],
+          "evidence": "Phân hóa và yếu: KLB +22,98%, MSB +6,33% trong tuần, còn VCB, HDB chịu áp lực bán ngoại. Mã nhỏ tăng nóng có rủi ro chốt lời.",
+          "outlook": "Theo dõi áp lực bán ngoại ở HDB, VCB."
+        },
+        {
+          "sector": "Bán lẻ",
+          "status": "Chưa rõ xu hướng",
+          "signal": 0,
+          "tickers": [
+            "PNJ"
+          ],
+          "evidence": "PNJ biến động trái chiều (+6,7% phiên 11/12 dù khối ngoại bán ròng khoảng 80 tỷ); chưa rõ xu hướng cả nhóm.",
+          "outlook": "Chưa đủ dữ liệu cả nhóm."
+        },
+        {
+          "sector": "Chứng khoán",
+          "status": "Yếu",
+          "signal": -1,
+          "tickers": [
+            "SSI",
+            "VCI"
+          ],
+          "evidence": "Yếu: phiên 11/12 SSI -1,63%, VCI -2,23%; chưa có tín hiệu hút tiền trở lại.",
+          "outlook": "Cần dòng tiền quay lại."
+        },
+        {
+          "sector": "Thép",
+          "status": "Tiêu cực nhẹ",
+          "signal": -1,
+          "tickers": [
+            "HPG",
+            "NKG",
+            "SMC"
+          ],
+          "evidence": "Tiêu cực nhẹ: phiên 11/12 HPG -1,98%, NKG -1,38%, SMC -5,86%.",
+          "outlook": "Chờ tín hiệu cân bằng."
+        },
+        {
+          "sector": "Dầu khí - Năng lượng",
+          "status": "Bị rút tiền mạnh",
+          "signal": -1,
+          "tickers": [
+            "BSR",
+            "PVD"
+          ],
+          "evidence": "Năng lượng -6,08%; BSR -7,66%, PVD -6,4% cả tuần.",
+          "outlook": "Bị rút tiền mạnh, giá dầu thế giới giảm sâu phiên 11/12; áp lực có thể còn nếu giá dầu tiếp tục giảm."
+        },
+        {
+          "sector": "Thực phẩm - Đồ uống",
+          "status": "Phân hóa",
+          "signal": 0,
+          "tickers": [
+            "MCH",
+            "VNM"
+          ],
+          "evidence": "MCH giảm 8,27% tuần và bị khối ngoại bán; VNM được mua ròng quy mô nhỏ.",
+          "outlook": "Theo dõi áp lực bán ngoại ở MCH."
+        }
+      ],
+      "watchlist": [
+        {
+          "ticker": "FPT",
+          "sector": "Công nghệ",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng khoảng 109 tỷ đồng phiên 11/12 dù giá -1,45%. Rủi ro: dòng vốn ngoại có thể đảo chiều. Theo dõi việc duy trì mua ròng. Tín hiệu dòng tiền, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "CMG",
+          "sector": "Công nghệ",
+          "signal": "RỦI RO",
+          "reason": "Tăng 14,69% tuần, tăng trần phiên 11/12. Rủi ro tăng nóng. Theo dõi thanh khoản; tín hiệu giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": 14.69
+        },
+        {
+          "ticker": "PC1",
+          "sector": "Công nghiệp",
+          "signal": "THEO DÕI",
+          "reason": "Tăng 9,09% tuần, +2,86% phiên 11/12. Rủi ro: nhóm công nghiệp chưa đồng thuận. Tín hiệu giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": 9.09
+        },
+        {
+          "ticker": "VIC",
+          "sector": "Bất động sản",
+          "signal": "RỦI RO",
+          "reason": "Đóng góp +18,6 điểm cho VN-Index trong tuần. Rủi ro tập trung: VIC đảo chiều sẽ tác động lớn tới chỉ số.",
+          "week_pct": null
+        },
+        {
+          "ticker": "HDB",
+          "sector": "Ngân hàng",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại bán ròng hơn 520 tỷ đồng phiên 11/12, giá vẫn +0,73%. Theo dõi đến khi áp lực bán ngoại hạ nhiệt.",
+          "week_pct": null
+        },
+        {
+          "ticker": "BSR",
+          "sector": "Dầu khí",
+          "signal": "RỦI RO",
+          "reason": "Giảm 7,66% tuần, -3,56% phiên 11/12. Rủi ro giá dầu; chờ tín hiệu cân bằng.",
+          "week_pct": -7.66
+        }
+      ],
+      "outlook": {
+        "base_case": "Chỉ số còn dưới vùng cản 1.700 và thanh khoản phiên cuối tuần thấp, nên chưa đủ tín hiệu xác nhận phục hồi.",
+        "risks": [
+          "Hỗ trợ 1.630-1.640, kháng cự 1.680-1.700 (ASEANSC); mất 1.630 thì có thể về 1.600.",
+          "SSV ước tính 64% xác suất chỉ số trong vùng 1.600-1.700 trong 2 tuần tới, 36% mất mốc 1.600; Yuanta khuyến nghị tỷ trọng 30% cổ phiếu, 70% tiền mặt.",
+          "Sự kiện cần theo dõi trong tuần 14-18/12: đáo hạn phái sinh, quyết định lãi suất của các ngân hàng trung ương, họp G20."
+        ],
+        "actions": [
+          "Theo dõi mốc 1.630-1.640 (hỗ trợ) và khoảng 1.686-1.700 (kháng cự) kèm thanh khoản trước khi đánh giá xu hướng.",
+          "Kiểm tra độ lan tỏa ngoài nhóm Vingroup và công nghệ; thận trọng với mã đã tăng nóng như KLB, CMG.",
+          "Theo dõi áp lực bán ngoại ở HDB, MCH, VCB và diễn biến giá dầu đối với nhóm dầu khí."
+        ]
+      },
+      "data_quality": [
+        "Không có số liệu từng ngày đầy đủ.",
+        "Khối ngoại toàn thị trường -2.217 tỷ đồng là số tính từ HOSE bán khoảng 2.329 tỷ và HNX mua khoảng 112 tỷ.",
+        "Danh sách theo dõi là tín hiệu dòng tiền và giá, chưa phải khuyến nghị của công ty chứng khoán."
+      ],
+      "sources": [
+        "Vietstock",
+        "Dân Việt",
+        "Nhân Dân",
+        "Thời báo Tài chính Việt Nam",
+        "HDBS",
+        "Thương Trường"
+      ]
+    },
+    {
+      "schema_version": 1,
       "week_id": "2026-W49",
       "partial": true,
       "period": {
