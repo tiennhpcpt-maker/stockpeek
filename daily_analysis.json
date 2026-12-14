@@ -1,6 +1,123 @@
 {
   "items": [
     {
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "origin": "Báo cáo chứng khoán tuần 07-11/12/2026",
+      "generated_at": "2026-12-14T14:10:54+07:00",
+      "title": "Báo cáo tuần 07-11/12: VN-Index đi ngang quanh 1.660, dòng tiền phân hóa, phụ thuộc VIC",
+      "summary": "VN-Index kết tuần tại 1.660,10 điểm (+0,03%), HNX-Index 226,83 (+0,51%). Dòng tiền phân hóa mạnh, chỉ số phụ thuộc nhiều vào VIC (+18,6 điểm). Khối ngoại bán ròng khoảng 2.200 tỷ đồng. Chỉ số còn dưới vùng cản 1.700 nên chưa đủ tín hiệu xác nhận phục hồi.",
+      "key_findings": [
+        "Giá trị giao dịch HOSE trung bình khoảng 14.584 tỷ/phiên (tăng hơn 14%), nhưng khớp lệnh phiên 11/12 chỉ khoảng 7.960 tỷ.",
+        "Khối ngoại bán tập trung ở HDB, MCH, VCB; phiên 11/12 mua ròng FPT khoảng 109 tỷ.",
+        "Năng lượng, dầu khí giảm sâu: BSR -7,66%, PVD -6,4%.",
+        "Mã tăng mạnh: KLB +22,98%, CMG +14,69%, PC1 +9,09%."
+      ],
+      "sections": [
+        {
+          "title": "Dòng tiền theo nhóm ngành",
+          "items": [
+            "Bất động sản: hút tiền nhờ Vingroup, +3,16%; TCH -7,57%, KDH -6,07%.",
+            "Công nghệ: hút tiền, +1,68%.",
+            "Công nghiệp, xây dựng: tích cực nhẹ, -0,09% tuần; +0,52% phiên 11/12.",
+            "Ngân hàng, tài chính: phân hóa, yếu, -1,43%.",
+            "Chứng khoán: yếu, SSI -1,63%, VCI -2,23% phiên 11/12.",
+            "Thép, vật liệu: tiêu cực nhẹ, HPG -1,98% phiên 11/12.",
+            "Tiêu dùng, bán lẻ: phân hóa, thiết yếu -2,03%, không thiết yếu +0,66%.",
+            "Năng lượng, dầu khí: rút tiền mạnh, -6,08%.",
+            "Y tế: rút tiền mạnh, -7,23%.",
+            "Tiện ích: tiêu cực nhẹ, -2,66%."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "Hút tiền nhờ Vingroup, nhóm +3,16% trong tuần; VIC đóng góp +18,6 điểm, VPI +3,52% phiên 11/12; TCH -7,57%, KDH -6,07%."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "KBC tăng 1,9% trong phiên 11/12."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "Nhóm ngân hàng, tài chính phân hóa và yếu, -1,43%; khối ngoại bán ròng ở HDB, VCB; KLB +22,98% tuần, EIB +2,61% phiên 11/12."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Yếu: SSI -1,63%, VCI -2,23% trong phiên 11/12."
+        },
+        {
+          "name": "Thép",
+          "view": "Tiêu cực nhẹ, HPG -1,98% trong phiên 11/12."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Rút tiền mạnh, nhóm năng lượng -6,08%; BSR -7,66%, PVD -6,4%. Cần theo dõi giá dầu."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Tiêu dùng phân hóa: nhóm thiết yếu -2,03%, không thiết yếu +0,66%."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM được khối ngoại mua ròng quy mô nhỏ; nhóm tiêu dùng thiết yếu giảm 2,03% trong tuần."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VIC",
+          "note": "Đóng góp +18,6 điểm cho VN-Index; cần thận trọng rủi ro tập trung."
+        },
+        {
+          "ticker": "VPI",
+          "note": "+3,52% phiên 11/12."
+        },
+        {
+          "ticker": "KBC",
+          "note": "+1,9% phiên 11/12."
+        },
+        {
+          "ticker": "CMG",
+          "note": "+14,69% tuần; tăng nóng, thận trọng."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Khối ngoại mua ròng khoảng 109 tỷ phiên 11/12."
+        },
+        {
+          "ticker": "PC1",
+          "note": "+9,09% tuần."
+        },
+        {
+          "ticker": "KLB",
+          "note": "+22,98% tuần; tăng nóng, thận trọng."
+        },
+        {
+          "ticker": "EIB",
+          "note": "+2,61% phiên 11/12."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Khối ngoại mua ròng quy mô nhỏ."
+        }
+      ],
+      "action_items": [
+        "Theo dõi hỗ trợ 1.630-1.640 và kháng cự 1.686-1.700 kèm thanh khoản.",
+        "Thận trọng với mã tăng nóng (KLB, CMG) và rủi ro tập trung ở VIC.",
+        "Theo dõi áp lực bán ngoại ở HDB, MCH, VCB và giá dầu đối với nhóm dầu khí."
+      ],
+      "sources": [
+        "Vietstock",
+        "Dân Việt",
+        "Nhân Dân",
+        "Thời báo Tài chính Việt Nam",
+        "HDBS",
+        "Thương Trường"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-14",
       "session": "midday",
       "kind": "bulletin",
