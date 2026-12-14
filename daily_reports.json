@@ -2,6 +2,315 @@
   "items": [
     {
       "date": "2026-12-14",
+      "session": "afternoon",
+      "generated_at": "2026-12-14T16:00:11+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Một cổ phiếu ngân hàng bị khối ngoại \"xả\" gần 700 tỷ đồng phiên 14/12",
+          "link": "https://stockbiz.vn/tin-tuc/mot-co-phieu-ngan-hang-bi-khoi-ngoai-xa-gan-700-ty-dong-phien-1412/43146895",
+          "pubDate": "Mon, 14 Dec 2026 08:22:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Chốt tiêu chí phân loại cổ phiếu HOSE vào bảng Prime Board và Standard Board",
+          "link": "http://vietstock.vn/2026/12/chot-tieu-chi-phan-loai-co-phieu-hose-vao-bang-prime-board-va-standard-board-143-1523496.htm",
+          "pubDate": "Mon, 14 Dec 2026 11:31:58 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "Lãi suất hạ nhiệt, thanh khoản chứng khoán vẫn \"bốc hơi\" hơn 60% so với đỉnh",
+          "link": "https://stockbiz.vn/tin-tuc/lai-suat-ha-nhiet-thanh-khoan-chung-khoan-van-boc-hoi-hon-60-so-voi-dinh/43147337",
+          "pubDate": "Mon, 14 Dec 2026 08:54:00 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Mon, 14 Dec 2026 08:45:52 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Cổ phiếu lớn hạ độ cao, VN-Index mất sạch đà tăng, thanh khoản vẫn cực nhỏ",
+          "link": "https://vneconomy.vn/co-phieu-lon-ha-do-cao-vn-index-mat-sach-da-tang-thanh-khoan-van-cuc-nho.htm",
+          "pubDate": "Mon, 14 Dec 2026 08:26:52 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Mua 180 toa tàu trị giá 130.600 tỷ đồng từ Trung Quốc cho tuyến tàu metro dài 24 km, chạy tối đa 80 km/h",
+          "link": "https://markettimes.vn/mua-180-toa-tau-tri-gia-130-600-ty-dong-tu-trung-quoc-cho-tuyen-tau-metro-dai-24-km-chay-toi-da-80-km-h-135821.html",
+          "pubDate": "Mon, 14 Dec 2026 15:07:01 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "MarketTimes Chứng khoán"
+          ]
+        },
+        {
+          "title": "SGI Capital: Một bộ phận nhà đầu tư phải bán cổ phiếu để trả nợ vay mua nhà",
+          "link": "https://dantri.com.vn/kinh-doanh/sgi-capital-mot-bo-phan-nha-dau-tu-phai-ban-co-phieu-de-tra-no-vay-mua-nha-20261214140101278.htm",
+          "pubDate": "Mon, 14 Dec 2026 15:02:15 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "Lãnh đạo mua bán cổ phiếu: Xuân Cầu Holdings rời Viwaseen, gia đình lãnh đạo Vinasun nâng sở hữu vượt 51%",
+          "link": "http://vietstock.vn/2026/12/lanh-dao-mua-ban-co-phieu-xuan-cau-holdings-roi-viwaseen-gia-dinh-lanh-dao-vinasun-nang-so-huu-vuot-51-739-1523560.htm",
+          "pubDate": "Mon, 14 Dec 2026 15:02:00 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Vietstock"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 14/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1662.02,
+            "change": 1.92,
+            "changePct": 0.12,
+            "tradingValue": 12743.25,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1765.4,
+            "change": 9.44,
+            "changePct": 0.54,
+            "tradingValue": 6958.25,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 228.32,
+            "change": 1.49,
+            "changePct": 0.66,
+            "tradingValue": 623.38,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.48,
+            "change": 0.24,
+            "changePct": 0.2,
+            "tradingValue": 456.04,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 1.77,
+            "up": 3,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 6.69
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": 1.14,
+            "up": 4,
+            "down": 2,
+            "total": 6,
+            "leader": {
+              "ticker": "VHM",
+              "changePct": 5.28
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 0.11,
+            "up": 2,
+            "down": 1,
+            "total": 6,
+            "leader": {
+              "ticker": "SSI",
+              "changePct": 0.55
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 0.04,
+            "up": 4,
+            "down": 3,
+            "total": 8,
+            "leader": {
+              "ticker": "MBB",
+              "changePct": 0.83
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -0.02,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "GAS",
+              "changePct": 1.3
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -0.22,
+            "up": 2,
+            "down": 1,
+            "total": 4,
+            "leader": {
+              "ticker": "IDC",
+              "changePct": 0.55
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": -0.72,
+            "up": 1,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "VNM",
+              "changePct": 0.18
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -2.09,
+            "up": 0,
+            "down": 2,
+            "total": 3,
+            "leader": {
+              "ticker": "HPG",
+              "changePct": 0.0
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "PNJ",
+              "last": 12750,
+              "changePct": 6.69,
+              "volume": 1281860
+            },
+            {
+              "ticker": "VHM",
+              "last": 57800,
+              "changePct": 5.28,
+              "volume": 1397580
+            },
+            {
+              "ticker": "VRE",
+              "last": 23500,
+              "changePct": 2.84,
+              "volume": 345070
+            },
+            {
+              "ticker": "GAS",
+              "last": 70200,
+              "changePct": 1.3,
+              "volume": 53390
+            },
+            {
+              "ticker": "MWG",
+              "last": 70100,
+              "changePct": 1.15,
+              "volume": 161580
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "NKG",
+              "last": 10300,
+              "changePct": -3.74,
+              "volume": 304680
+            },
+            {
+              "ticker": "HSG",
+              "last": 9990,
+              "changePct": -2.54,
+              "volume": 365910
+            },
+            {
+              "ticker": "SZC",
+              "last": 18500,
+              "changePct": -1.6,
+              "volume": 88280
+            },
+            {
+              "ticker": "SAB",
+              "last": 43200,
+              "changePct": -1.59,
+              "volume": 77930
+            },
+            {
+              "ticker": "PVD",
+              "last": 15850,
+              "changePct": -1.55,
+              "volume": 497500
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "VIX",
+              "last": 11850,
+              "changePct": 0.42,
+              "volume": 2037970
+            },
+            {
+              "ticker": "VHM",
+              "last": 57800,
+              "changePct": 5.28,
+              "volume": 1397580
+            },
+            {
+              "ticker": "PNJ",
+              "last": 12750,
+              "changePct": 6.69,
+              "volume": 1281860
+            },
+            {
+              "ticker": "HPG",
+              "last": 19800,
+              "changePct": 0.0,
+              "volume": 1112460
+            },
+            {
+              "ticker": "SSI",
+              "last": 18250,
+              "changePct": 0.55,
+              "volume": 938470
+            }
+          ]
+        },
+        "summary": "VN-Index tăng 1,92 điểm (0,12%) phiên 14/12, đạt 1.662,02 điểm, giá trị giao dịch 12.743,25 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 1,77%, 3/4 mã tăng); yếu nhất: Thép (-2,09%). Tăng mạnh: PNJ (+6,69%), VHM (+5,28%), VRE (+2,84%). Giảm mạnh: NKG (-3,74%), HSG (-2,54%), SZC (-1,60%)."
+      },
+      "summary": "VN-Index tăng 1,92 điểm (0,12%) phiên 14/12, đạt 1.662,02 điểm, giá trị giao dịch 12.743,25 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 1,77%, 3/4 mã tăng); yếu nhất: Thép (-2,09%). Tăng mạnh: PNJ (+6,69%), VHM (+5,28%), VRE (+2,84%). Giảm mạnh: NKG (-3,74%), HSG (-2,54%), SZC (-1,60%). Tin được nhiều nguồn đưa nhất: \"Một cổ phiếu ngân hàng bị khối ngoại \"xả\" gần 700 tỷ đồng phiên 14/12\" (2 nguồn)."
+    },
+    {
+      "date": "2026-12-14",
       "session": "morning",
       "generated_at": "2026-12-14T08:30:38+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
