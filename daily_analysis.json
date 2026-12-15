@@ -2,6 +2,86 @@
   "items": [
     {
       "date": "2026-12-15",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-15T13:13:39+07:00",
+      "title": "Bản tin trưa 15/12: VN-Index giảm 0,49%, độ rộng nghiêng về bên bán",
+      "summary": "Phiên sáng 15/12 VN-Index đóng cửa 11h30 ở 1.653,83 điểm (-8,19; -0,49%), HOSE có 98 mã tăng, 181 mã giảm, 61 mã đứng giá. Khối ngoại mua ròng khoảng 101 tỷ trên HOSE (số tạm). Đây là bản tin ngắn, dòng tiền theo mã kế thừa từ phiên đóng cửa 14/12. Kịch bản cơ sở cho phiên chiều là 1.645-1.662, rủi ro lệch xuống.",
+      "key_findings": [
+        "VN-Index 1.653,83 điểm (-8,19; -0,49%) tại thời điểm chốt phiên sáng.",
+        "Độ rộng HOSE: 98 tăng / 181 giảm / 61 đứng giá.",
+        "Khối ngoại mua ròng khoảng 101 tỷ trên HOSE (FPT +63 tỷ, E1VFVN30 +35 tỷ), số tạm của phiên sáng.",
+        "Thanh khoản sáng 7.307 tỷ (FireAnt), phạm vi chưa nêu rõ, nhiều khả năng gồm thỏa thuận (suy luận) nên không so thẳng với trung bình khớp lệnh cả ngày.",
+        "Mốc cần lưu ý: đáo hạn phái sinh 17/12, cơ cấu ETF 18/12."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 15/12",
+          "items": [
+            "Cơ sở: VN-Index dao động 1.645-1.662 điểm.",
+            "Rủi ro: lệch xuống dưới vùng cơ sở khi độ rộng đang nghiêng về bên giảm."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 101 tỷ trên HOSE, trong đó FPT +63 tỷ, E1VFVN30 +35 tỷ (số tạm phiên sáng).",
+            "Thỏa thuận (suy luận): thanh khoản sáng 7.307 tỷ nhiều khả năng đã gồm giao dịch thỏa thuận."
+          ]
+        },
+        {
+          "title": "Lịch sự kiện",
+          "items": [
+            "17/12: đáo hạn phái sinh.",
+            "18/12: cơ cấu ETF."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "VHM nằm trong danh mục theo dõi với điểm 4,5, cao nhất nhóm theo dõi của bản tin."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT điểm 4,0 và đã chạm dấu hiệu dừng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong danh mục theo dõi với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VHM",
+          "note": "Điểm theo dõi 4,5."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,0, đã chạm dấu hiệu dừng."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm theo dõi 3,5."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,0, dự bị; khối ngoại mua ròng khoảng 63 tỷ phiên sáng, chờ xác nhận khối ngoại sau phiên."
+        }
+      ],
+      "action_items": [
+        "FPT dự bị: chờ xác nhận dòng tiền khối ngoại sau phiên.",
+        "Theo dõi phiên chiều trong vùng 1.645-1.662, thận trọng rủi ro lệch xuống.",
+        "Chú ý đáo hạn phái sinh 17/12 và cơ cấu ETF 18/12."
+      ],
+      "sources": [
+        "FireAnt"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-15",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
