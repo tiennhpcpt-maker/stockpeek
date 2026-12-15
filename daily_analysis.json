@@ -1,6 +1,141 @@
 {
   "items": [
     {
+      "date": "2026-12-15",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-15T08:13:56+07:00",
+      "title": "Bản tin sáng 15/12: Mỹ giảm mạnh, Việt – Mỹ chốt đàm phán, kịch bản cơ sở 1.645–1.670",
+      "summary": "Đầu phiên 15/12 có hai tin trái chiều: S&P 500 giảm 1,2% và Việt – Mỹ ký Tuyên bố chung kết thúc đàm phán thương mại đối ứng (chưa công bố mức thuế). Phiên 14/12 VN-Index đóng cửa 1.662,02 (+0,12%), khớp lệnh HOSE khoảng 7.800 tỷ, thấp hơn khoảng 24,7% so với trung bình 30 phiên. Dòng tiền mâu thuẫn: tự doanh mua ròng khoảng 846 tỷ nhưng tập trung ở GEE (khoảng 745 tỷ), khối ngoại bán ròng khoảng 399 tỷ. Kịch bản nghiêng về vùng cơ sở 1.645–1.670, rủi ro lệch xuống.",
+      "key_findings": [
+        "S&P 500 -1,2% còn 6.984,58; Dow -1,0%; Nasdaq -1,2%; Nikkei, Kospi giảm khoảng 0,8–1,0% đầu phiên",
+        "Việt – Mỹ ký Tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng; chưa ký hiệp định, chưa công bố mức thuế",
+        "Khối ngoại bán ròng khoảng 399 tỷ (HOSE), phiên bán thứ 3; 5 phiên khoảng -2.780 tỷ",
+        "Tự doanh mua ròng hơn 846 tỷ nhưng chủ yếu từ GEE (khoảng 745 tỷ), không coi là lực mua lan tỏa",
+        "Danh sách theo dõi: VHM 4,5; FRT 4,0 (đã chạm dấu hiệu dừng); VNM 3,5; FPT xuống dự bị 3,0"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 15/12",
+          "items": [
+            "Tích cực: đóng cửa trên 1.675, thử 1.680–1.690 nếu tin Việt – Mỹ kéo cầu lan rộng, khớp lệnh trên 10.500 tỷ, ngoại ngừng bán",
+            "Cơ sở (nghiêng về): 1.645–1.670; mở cửa chịu sức ép từ Mỹ, được tin thương mại và trụ đỡ; thanh khoản thấp, chờ đáo hạn 17/12",
+            "Tiêu cực: dưới 1.645, hướng 1.630–1.640 nếu mất 1.650 kèm bán lan rộng, VHM trả đà tăng, ngoại tăng bán",
+            "Hỗ trợ 1.650–1.670, sâu hơn 1.630–1.645; kháng cự 1.675–1.690; MA20 khoảng 1.674, MA50 khoảng 1.710"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: -399,2 tỷ (HOSE, TCBS), nguồn khác ghi hơn -473 tỷ; 5 phiên -2.779,6 tỷ; HDB bán thỏa thuận hơn -696 tỷ",
+            "Tự doanh: hơn +846 tỷ; GEE khoảng +745, GMD +135; loại GEE còn khoảng +101 tỷ (suy luận)",
+            "Trong nước (suy luận): khoảng -447 tỷ phiên 14/12; 5 phiên khoảng +4.360 đến +4.560 tỷ, ước tính thô",
+            "Thỏa thuận: 4.943,5 tỷ (STB 931, HDB 783, GEE 744)",
+            "Ngành hút/rút tiền (theo giá): du lịch +1,86%, hàng cá nhân +0,85%; năng lượng -2,07%, bảo hiểm -1,62%, tài nguyên -1,28%; chưa có giá trị ròng theo ngành"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 14/12: Dow -494 điểm còn 48.499,55; S&P 500 còn 6.984,58; Nasdaq còn 23.308,75; lo lãi suất cao, hiệu quả đầu tư AI, chính sách chip",
+            "USD cao nhất 21 tháng; thị trường tính khả năng Fed tăng thêm ít nhất 0,5 điểm % trong 2027",
+            "Dầu sáng 15/12: Brent 84,49 (-0,5%), WTI 76,66 (+0,3%)",
+            "Tỷ giá trung tâm 25.704; Vietcombank bán 26.180",
+            "NHNN rút ròng 25.137 tỷ tuần 07–11/12; lãi suất liên ngân hàng kỳ hạn dài tăng",
+            "Cổ phiếu HNX sang HOSE tính vào VN-Index từ 28/12; cơ cấu ETF 18/12"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "VCB bị ngoại bán 3 phiên (-78,9 tỷ), HDB bị bán thỏa thuận hơn -696 tỷ; MBB đảo chiều mua (+30,1 tỷ), TCB đứt chuỗi mua. TCB được Nhất Việt khuyến nghị Mua, mục tiêu 26.300 đồng."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM tăng 5,28% lên 57,8, ngoại đảo chiều mua +161,5 tỷ, KL gấp 2,2 lần trung bình; nâng tổng đầu tư dự án Hạ Long Xanh lên 528.480 tỷ. VIC giảm 1,01% còn 245,0 nhưng vẫn quyết định hướng chỉ số, ngoại mua 4 phiên (+212,6 tỷ)."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI đóng cửa 18,25 (+0,55%), sát đáy 52 tuần 17,6, ngoại mua nhẹ +19,6 tỷ; VND bị ngoại bán 10 phiên liên tiếp (-67,8 tỷ)."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG ngoại mua 8/10 phiên (tổng 10 phiên +291,2 tỷ), tự doanh bán dưới 7 tỷ; điểm theo dõi 3,0."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT giảm 1,04% còn 152,6, đã chạm dấu hiệu dừng (ngoại bán -11,7 tỷ, KL 0,6 lần); PNJ bị tự doanh bán khoảng 18 tỷ."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Năng lượng giảm 2,07% phiên 14/12; PVT đóng cửa 17,45, ngoại bán chủ đạo (5 phiên -42,4 tỷ); Brent 84,49, 1 tháng -17,3%. PVD được VNDirect đánh giá tích cực."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM ngoại mua 9/10 phiên (+207,5 tỷ), lên top 3 theo dõi (3,5); chốt quyền cổ tức 17/12. MSN ngoại bán 2 phiên (-33,3 tỷ)."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VHM",
+          "note": "Điểm 4,5. Giá 57,8 (+5,28%), ngoại +161,5 tỷ, KL 2,2 lần trung bình. Rủi ro: mới 1 phiên mua, 10 phiên -262 tỷ. Theo dõi giữ trên 56 khi VN-Index giữ 1.645; dừng nếu đóng dưới 54,9 hoặc ngoại bán lại."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,0. Giá 152,6 (-1,04%), đã chạm dấu hiệu dừng: ngoại bán -11,7 tỷ, KL 0,6 lần. Chỉ theo dõi lại khi ngoại mua trở lại và giữ 150; dừng nếu mất 150."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Điểm 3,5. Giá 54,6 (+0,18%), ngoại mua 9/10 phiên (+207,5 tỷ). Cần khối lượng tăng kèm giá; dừng nếu ngoại bán ròng 2 phiên liên tiếp. Chốt quyền cổ tức 17/12."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Dự bị 3,0. Giá 47,7, ngoại mua 9 phiên (+865,7 tỷ) nhưng tự doanh -27 tỷ, 1 quý -25,3%. Giữ 47,0; dừng nếu dưới 45,6 hoặc ngoại chuyển bán."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,0. Ngoại mua 8/10 phiên, 10 phiên +291,2 tỷ; đà giá chưa xác nhận."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,0. Ngoại đảo chiều mua +30,1 tỷ, 5 phiên +78,7 tỷ."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 3,0. Ngoại mua 2 phiên (+20,7 tỷ), chưa rõ xu hướng."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 2,5. Đứt chuỗi mua (-4,6 tỷ) nhưng 10 phiên +408 tỷ; Nhất Việt khuyến nghị Mua, mục tiêu 26.300 đồng."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Điểm 2,0. Đóng cửa 20,85; bị bán thỏa thuận hơn -696 tỷ, theo dõi lực bán có lặp lại."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Giá 18,25 (+0,55%), sát đáy 52 tuần 17,6; nhạy với thị trường chung."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi đầu phiên theo tin Việt – Mỹ; chỉ cân nhắc thăm dò khi VN-Index đóng cửa trên 1.680, khớp lệnh trên khoảng 10.500 tỷ và độ rộng nghiêng tăng",
+        "Nếu đóng cửa dưới 1.645: ưu tiên giảm mã yếu hơn thị trường và phần margin",
+        "Rà soát FRT (đã chạm dấu hiệu dừng); giữ tỷ trọng tiền đến sau đáo hạn 17/12 và cơ cấu ETF 18/12",
+        "Tham khảo, không phải khuyến nghị đầu tư"
+      ],
+      "sources": [
+        "TCBS",
+        "Vietstock",
+        "VnExpress",
+        "Kinh tế Chứng khoán",
+        "Dân Việt",
+        "CafeF"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-14",
       "session": "afternoon",
       "kind": "bulletin",
