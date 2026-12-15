@@ -2,6 +2,88 @@
   "items": [
     {
       "date": "2026-12-15",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-15T16:15:23+07:00",
+      "title": "Bản tin chiều 15/12: VN-Index lùi nhẹ về 1.659,18, thanh khoản thấp",
+      "summary": "VN-Index đóng cửa 1.659,18 điểm (-2,84; -0,17%). Khớp lệnh HOSE khoảng 7.550-7.590 tỷ đồng, thấp hơn khoảng 21% so với trung bình 20 phiên (9.540 tỷ); thỏa thuận 7.788-8.751 tỷ (LPB 2.207 tỷ), tổng giá trị giao dịch 15.378-16.302 tỷ. Khối ngoại mua ròng khoảng 123-126 tỷ, tự doanh cả phiên chưa có số tổng.",
+      "key_findings": [
+        "VN-Index 1.659,18 điểm, giảm 2,84 điểm (-0,17%).",
+        "Thanh khoản khớp lệnh HOSE thấp hơn khoảng 21% so với TB20.",
+        "Khối ngoại mua ròng khoảng 123-126 tỷ đồng, nổi bật FPT +136 tỷ và HPG +74 tỷ.",
+        "Nhóm CNTT bị tự doanh bán ròng khoảng 151 tỷ đồng; tự doanh cả phiên chưa có số tổng.",
+        "Phiên 16/12 nghiêng kịch bản Cơ sở 1.650-1.670, rủi ro lệch xuống trước đáo hạn phái sinh 17/12 và cơ cấu ETF 18/12."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 16/12",
+          "items": [
+            "Cơ sở: VN-Index dao động 1.650-1.670.",
+            "Rủi ro: lệch xuống trước đáo hạn phái sinh 17/12 và cơ cấu ETF 18/12."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 123-126 tỷ (FPT +136 tỷ, HPG +74 tỷ).",
+            "Tự doanh: cả phiên chưa có số tổng; nhóm CNTT bán ròng khoảng 151 tỷ.",
+            "Thỏa thuận: 7.788-8.751 tỷ, LPB 2.207 tỷ."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "VHM bị hạ điểm theo dõi từ 4,5 xuống 4,0 do khối ngoại bán ròng chạm dấu hiệu dừng."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG được khối ngoại mua ròng khoảng 74 tỷ đồng; nằm trong nhóm dự bị với điểm 3,5."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT điểm 4,0, không có số liệu ngày 15/12; đã chạm dấu hiệu dừng ngày 14/12."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong nhóm dự bị với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0 (nâng từ 3,0); khối ngoại mua ròng khoảng 136 tỷ, nhóm CNTT bị tự doanh bán ròng khoảng 151 tỷ."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Điểm 4,0 (hạ từ 4,5); khối ngoại bán ròng chạm dấu hiệu dừng."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,0; không có số 15/12, đã chạm dấu hiệu dừng ngày 14/12."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Dự bị, điểm 3,5."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Dự bị, điểm 3,5; khối ngoại mua ròng khoảng 74 tỷ."
+        }
+      ],
+      "action_items": [
+        "Theo dõi FPT (nâng điểm), VHM và FRT (đã chạm dấu hiệu dừng).",
+        "Thận trọng trước đáo hạn phái sinh 17/12 và cơ cấu ETF 18/12.",
+        "Tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "Bản tin chứng khoán chiều (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-15",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
