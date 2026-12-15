@@ -10,7 +10,7 @@ stockPeek là trang web xem giá cổ phiếu Việt Nam theo thời gian thực
 - **Frontend**: HTML/CSS/JS thuần (`public/`) — không build step, không bundler, không framework (React/Vue...). `app.js` là 1 file JS duy nhất thao tác DOM trực tiếp.
 - **Lưu trữ dữ liệu**: **không có database** — mọi dữ liệu (nguồn tin, phân tích, tài khoản) là file JSON đọc/ghi qua GitHub Contents API vào 2 repo GitHub (xem [architecture.md](.claude/docs/architecture.md)).
 - **Hosting**: Render.com, gói Free, Python 3, không build command (`render.yaml`).
-- **Tự động hoá**: GitHub Actions (không phải Claude cloud routine — xem [architecture.md](.claude/docs/architecture.md)).
+- **Tự động hoá**: GitHub Actions (xem [architecture.md](.claude/docs/architecture.md)) và tác vụ định kỳ của Claude đăng bản tin, báo cáo tuần (xem [weekly_report.md](.claude/docs/weekly_report.md)).
 
 ## 3. Lệnh phát triển
 
