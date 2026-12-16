@@ -2,6 +2,99 @@
   "items": [
     {
       "date": "2026-12-16",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-16T13:03:44+07:00",
+      "title": "Bản tin trưa 16/12: VN-Index đi ngang 1.659,58, dòng tiền dịch sang cổ phiếu vừa và nhỏ",
+      "summary": "Phiên sáng 16/12 VN-Index đóng 1.659,58 (+0,02%) sau khi chạm vùng 1.648-1.650 đầu phiên rồi hồi về tham chiếu; HNX-Index +2,11% lên 231,12. GTGD sáng HOSE 4.579 tỷ, tăng 40% so phiên sáng qua. Dòng tiền dịch sang cổ phiếu vừa và nhỏ trong khi VN30 giảm 0,24%. Đây là bản nhanh: khối ngoại và tự doanh phiên sáng chưa có số, chưa quét dòng tiền theo mã (chỉ cập nhật chuỗi ngoại của FPT).",
+      "key_findings": [
+        "VN-Index 1.659,58 (+0,40 điểm; +0,02%), HNX-Index +2,11% lên 231,12.",
+        "GTGD sáng HOSE 4.579 tỷ (thỏa thuận 441,6 tỷ), khớp lệnh ước khoảng 4.137 tỷ (suy ra), tăng 40% so phiên sáng qua.",
+        "VN30 -0,24%; dòng tiền dịch sang cổ phiếu vừa và nhỏ (PNJ, KLB, nhiều mã tăng trần).",
+        "FPT: ngoại mua ròng 10 phiên liên tiếp (02-15/12), tổng khoảng +1.028 tỷ, đã xác minh theo từng phiên (CafeF).",
+        "Lịch: đáo hạn phái sinh 17/12, cơ cấu ETF 18/12."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 16/12",
+          "items": [
+            "Kịch bản chiều nghiêng về Cơ sở: vùng dao động 1.648-1.668.",
+            "Hỗ trợ 1.650; kháng cự 1.661-1.671.",
+            "Sự kiện cần chú ý: đáo hạn phái sinh 17/12, cơ cấu ETF 18/12."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: phiên sáng chưa có số; riêng FPT ngoại mua ròng 10 phiên (02-15/12) khoảng +1.028 tỷ.",
+            "Tự doanh: phiên sáng chưa có số.",
+            "Thỏa thuận: 441,6 tỷ trên HOSE phiên sáng.",
+            "Ngành hút/rút tiền: dòng tiền dịch sang cổ phiếu vừa và nhỏ, VN30 yếu hơn."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bán lẻ",
+          "view": "PNJ nằm trong nhóm cổ phiếu vừa và nhỏ hút dòng tiền phiên sáng; FRT nằm trong danh sách dự bị theo dõi (3,5 điểm)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM giảm 1,21% phiên sáng, ngoại đã bán ròng ngày 15/12; điểm theo dõi 4,0."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG nằm trong danh sách theo dõi với điểm 3,5."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong danh sách dự bị theo dõi với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0; ngoại mua ròng 10 phiên (02-15/12) tổng khoảng +1.028 tỷ, đã xác minh theo từng phiên."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Điểm 4,0; giảm 1,21% phiên sáng, ngoại đã bán ròng 15/12 nên cần theo dõi thêm."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,5, tiếp tục theo dõi."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị, điểm 3,5."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Dự bị, điểm 3,5."
+        },
+        {
+          "ticker": "PNJ",
+          "note": "Tăng trong nhóm cổ phiếu vừa và nhỏ hút tiền phiên sáng."
+        },
+        {
+          "ticker": "KLB",
+          "note": "Tăng trong nhóm cổ phiếu vừa và nhỏ hút tiền phiên sáng."
+        }
+      ],
+      "action_items": [
+        "Theo dõi vùng hỗ trợ 1.650 và kháng cự 1.661-1.671 trong phiên chiều.",
+        "Lưu ý biến động quanh đáo hạn phái sinh 17/12 và cơ cấu ETF 18/12.",
+        "Tiếp tục theo dõi FPT, VHM, HPG; dự bị FRT, VNM. Tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "CafeF",
+        "HOSE"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-16",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
