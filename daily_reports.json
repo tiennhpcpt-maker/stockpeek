@@ -1,6 +1,315 @@
 {
   "items": [
     {
+      "date": "2026-12-16",
+      "session": "morning",
+      "generated_at": "2026-12-16T08:30:19+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "VN-Index xác lập xu hướng mới nếu vượt 1680 điểm",
+          "link": "https://vneconomy.vn/vn-index-xac-lap-xu-huong-moi-neu-vuot-1680-diem.htm",
+          "pubDate": "Wed, 16 Dec 2026 00:17:16 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Blog chứng khoán: Tiền nhỏ sôi động",
+          "link": "https://vneconomy.vn/blog-chung-khoan-tien-nho-soi-dong.htm",
+          "pubDate": "Tue, 15 Dec 2026 09:27:24 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+          "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+          "pubDate": "Wed, 16 Dec 2026 01:27:24 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "CNBC Markets"
+          ]
+        },
+        {
+          "title": "Nuôi trồng dẫn dắt tăng trưởng, xuất khẩu thủy sản ước đạt 12,4 tỷ USD",
+          "link": "https://dantri.com.vn/kinh-doanh/nuoi-trong-dan-dat-tang-truong-xuat-khau-thuy-san-uoc-dat-124-ty-usd-20261216070939411.htm",
+          "pubDate": "Wed, 16 Dec 2026 08:05:52 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "Top cổ phiếu đáng chú ý đầu phiên 16/12",
+          "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1612-830-1524094.htm",
+          "pubDate": "Wed, 16 Dec 2026 08:00:00 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Vietstock"
+          ]
+        },
+        {
+          "title": "Giá dầu giảm về đáy 4 tháng",
+          "link": "https://dantri.com.vn/kinh-doanh/gia-dau-giam-ve-day-4-thang-20261216065819577.htm",
+          "pubDate": "Wed, 16 Dec 2026 07:59:20 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        },
+        {
+          "title": "Tesco plans grocery deliveries by drone",
+          "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 16 Dec 2026 00:16:03 GMT",
+          "sourceCount": 1,
+          "sources": [
+            "BBC Business"
+          ]
+        },
+        {
+          "title": "Thanh Hóa hỗ trợ tối đa 10 triệu đồng/hộ dân lắp điện mặt trời mái nhà",
+          "link": "https://dantri.com.vn/kinh-doanh/thanh-hoa-ho-tro-toi-da-10-trieu-dongho-dan-lap-dien-mat-troi-mai-nha-20261215212528866.htm",
+          "pubDate": "Wed, 16 Dec 2026 06:37:30 +0700",
+          "sourceCount": 1,
+          "sources": [
+            "Dân Trí Kinh doanh"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Bản tin sáng 16/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1659.18,
+            "change": -2.84,
+            "changePct": -0.17,
+            "tradingValue": 16302.22,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1769.14,
+            "change": 3.74,
+            "changePct": 0.21,
+            "tradingValue": 10155.66,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 226.35,
+            "change": -1.97,
+            "changePct": -0.86,
+            "tradingValue": 602.22,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 119.93,
+            "change": 0.45,
+            "changePct": 0.38,
+            "tradingValue": 287.22,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": 2.33,
+            "up": 4,
+            "down": 0,
+            "total": 4,
+            "leader": {
+              "ticker": "PNJ",
+              "changePct": 6.67
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": 0.51,
+            "up": 5,
+            "down": 2,
+            "total": 8,
+            "leader": {
+              "ticker": "BID",
+              "changePct": 2.06
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": 0.41,
+            "up": 2,
+            "down": 1,
+            "total": 3,
+            "leader": {
+              "ticker": "NKG",
+              "changePct": 1.46
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": 0.36,
+            "up": 3,
+            "down": 0,
+            "total": 6,
+            "leader": {
+              "ticker": "SSI",
+              "changePct": 1.37
+            }
+          },
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 0.33,
+            "up": 2,
+            "down": 0,
+            "total": 3,
+            "leader": {
+              "ticker": "SAB",
+              "changePct": 0.81
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": 0.23,
+            "up": 2,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "PVS",
+              "changePct": 1.14
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -0.16,
+            "up": 1,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "SZC",
+              "changePct": 0.27
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": -0.44,
+            "up": 2,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "DXG",
+              "changePct": 0.6
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "PNJ",
+              "last": 13600,
+              "changePct": 6.67,
+              "volume": 1069330
+            },
+            {
+              "ticker": "BID",
+              "last": 24800,
+              "changePct": 2.06,
+              "volume": 305740
+            },
+            {
+              "ticker": "DGW",
+              "last": 37900,
+              "changePct": 1.61,
+              "volume": 74340
+            },
+            {
+              "ticker": "NKG",
+              "last": 10450,
+              "changePct": 1.46,
+              "volume": 327150
+            },
+            {
+              "ticker": "SSI",
+              "last": 18500,
+              "changePct": 1.37,
+              "volume": 1089050
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "VIC",
+              "last": 241000,
+              "changePct": -1.63,
+              "volume": 91870
+            },
+            {
+              "ticker": "HSG",
+              "last": 9840,
+              "changePct": -1.5,
+              "volume": 454510
+            },
+            {
+              "ticker": "NVL",
+              "last": 9900,
+              "changePct": -1.0,
+              "volume": 459700
+            },
+            {
+              "ticker": "PDR",
+              "last": 10350,
+              "changePct": -0.96,
+              "volume": 636710
+            },
+            {
+              "ticker": "KBC",
+              "last": 26600,
+              "changePct": -0.75,
+              "volume": 130650
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "HPG",
+              "last": 20050,
+              "changePct": 1.26,
+              "volume": 1591310
+            },
+            {
+              "ticker": "VIX",
+              "last": 11900,
+              "changePct": 0.42,
+              "volume": 1487000
+            },
+            {
+              "ticker": "SSI",
+              "last": 18500,
+              "changePct": 1.37,
+              "volume": 1089050
+            },
+            {
+              "ticker": "PNJ",
+              "last": 13600,
+              "changePct": 6.67,
+              "volume": 1069330
+            },
+            {
+              "ticker": "VPB",
+              "last": 20200,
+              "changePct": 1.25,
+              "volume": 850670
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 2,84 điểm (-0,17%) phiên 15/12, đạt 1.659,18 điểm, giá trị giao dịch 16.302,22 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 2,33%, 4/4 mã tăng); yếu nhất: Bất động sản (-0,44%). Tăng mạnh: PNJ (+6,67%), BID (+2,06%), DGW (+1,61%). Giảm mạnh: VIC (-1,63%), HSG (-1,50%), NVL (-1,00%)."
+      },
+      "market_from": "2026-12-15",
+      "summary": "Phiên trước: VN-Index giảm 2,84 điểm (-0,17%) phiên 15/12, đạt 1.659,18 điểm, giá trị giao dịch 16.302,22 tỷ đồng. Nhóm ngành mạnh nhất: Bán lẻ (bình quân 2,33%, 4/4 mã tăng); yếu nhất: Bất động sản (-0,44%). Tăng mạnh: PNJ (+6,67%), BID (+2,06%), DGW (+1,61%). Giảm mạnh: VIC (-1,63%), HSG (-1,50%), NVL (-1,00%). Tin được nhiều nguồn đưa nhất: \"VN-Index xác lập xu hướng mới nếu vượt 1680 điểm\" (2 nguồn)."
+    },
+    {
       "date": "2026-12-15",
       "session": "afternoon",
       "generated_at": "2026-12-15T16:00:06+07:00",
