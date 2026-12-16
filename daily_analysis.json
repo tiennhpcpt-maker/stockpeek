@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "date": "2026-12-16",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-16T08:14:37+07:00",
+      "title": "Bản tin sáng 16/12: Mỹ giảm mạnh, kịch bản VN-Index lệch thấp 1.635-1.660",
+      "summary": "VN-Index phiên 15/12 đóng cửa 1.659,18 điểm (-2,84; -0,17%), thanh khoản khớp lệnh HOSE khoảng 7.550-7.590 tỷ, thấp hơn khoảng 21-25% so với trung bình 20/30 phiên. Khối ngoại mua ròng khoảng 123 tỷ, tự doanh bán ròng khoảng 201 tỷ. Đêm qua Mỹ giảm mạnh và Kospi, Nikkei mở cửa giảm hơn 2% nên đầu phiên 16/12 chịu rủi ro. Kịch bản nghiêng về Cơ sở lệch thấp 1.635-1.660.",
+      "key_findings": [
+        "VN-Index 15/12: 1.659,18 (-0,17%); tổng GTGD HOSE 16.302 tỷ, trong đó thỏa thuận khoảng 8.751 tỷ (LPB)",
+        "Khối ngoại mua ròng khoảng 123 tỷ (FPT +136 tỷ, HPG +73,5 tỷ)",
+        "Tự doanh bán ròng khoảng 201 tỷ (GMD -166 tỷ, chủ yếu thỏa thuận)",
+        "Mỹ giảm mạnh: Dow -1,62%, S&P 500 -1,30%, Nasdaq -0,87% do core PPI cao hơn kỳ vọng",
+        "Hỗ trợ 1.650 và 1.630-1.647"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 16/12",
+          "items": [
+            "Cơ sở: VN-Index dao động lệch thấp trong vùng 1.635-1.660",
+            "Hỗ trợ: 1.650 và 1.630-1.647",
+            "Rủi ro đầu phiên: Mỹ giảm mạnh, Kospi và Nikkei giảm hơn 2% lúc mở cửa"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ đêm qua: Dow -1,62%, S&P 500 -1,30%, Nasdaq -0,87%; core PPI cao hơn kỳ vọng",
+            "Châu Á: Kospi và Nikkei mở cửa giảm hơn 2%"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 123 tỷ (FPT +136, HPG +73,5)",
+            "Tự doanh: bán ròng khoảng 201 tỷ (GMD -166, chủ yếu thỏa thuận)",
+            "Trong nước (suy luận): ngoài tự doanh mua ròng khoảng 78 tỷ",
+            "Thỏa thuận: khoảng 8.751 tỷ (LPB)"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Thép",
+          "view": "HPG được khối ngoại mua ròng khoảng 73,5 tỷ phiên 15/12 và mới vào top 3 theo dõi với điểm 3,5."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM điểm 4,0 nhưng khối ngoại đã bán, chạm dấu hiệu dừng."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT là mã dự bị, bị hạ điểm từ 4,0 xuống 3,5."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM nằm trong danh sách dự bị với điểm 3,5."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0; khối ngoại mua ròng khoảng 136 tỷ phiên 15/12."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Điểm 4,0; ngoại đã bán, chạm dấu hiệu dừng."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,5, mới vào top 3; khối ngoại mua ròng khoảng 73,5 tỷ."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị, hạ từ 4,0 xuống 3,5."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Dự bị, điểm 3,5."
+        }
+      ],
+      "action_items": [
+        "Theo dõi FPT, VHM, HPG; dự bị FRT, VNM",
+        "Thận trọng đầu phiên do rủi ro từ thị trường Mỹ và châu Á; theo dõi hỗ trợ 1.650 và 1.630-1.647"
+      ],
+      "sources": [
+        "Bản tin chứng khoán sáng (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-15",
       "session": "afternoon",
       "kind": "bulletin",
