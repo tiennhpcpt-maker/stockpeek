@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "date": "2026-12-17",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-17T08:05:09+07:00",
+      "title": "Bản tin sáng 17/12: Khối ngoại và tự doanh bán ròng, kịch bản nghiêng về Cơ sở 1.645-1.668",
+      "summary": "VN-Index phiên 16/12 đóng cửa 1.657,60 (-1,58; -0,10%), HNX-Index tăng 1,98% lên 230,83. Thanh khoản khớp lệnh thấp hơn trung bình 20 phiên khoảng 9-14%. Khối ngoại và tự doanh cùng bán ròng, dòng tiền nội (suy luận) mua ròng và dồn vào cổ phiếu vừa và nhỏ. Kịch bản phiên 17/12 nghiêng về vùng Cơ sở 1.645-1.668; đây là phiên đáo hạn phái sinh và cơ cấu ETF quý IV.",
+      "key_findings": [
+        "VN-Index 1.657,60 (-0,10%), HNX-Index 230,83 (+1,98%).",
+        "GTGD HOSE khoảng 12.315 tỷ; khớp lệnh 8.107-8.463 tỷ (thấp hơn TB20 khoảng 9-14%), thỏa thuận 3.852 tỷ.",
+        "Khối ngoại bán ròng khoảng 573-588 tỷ; tự doanh bán ròng khoảng 162 tỷ, ngày thứ hai liên tiếp.",
+        "Ba mã nổi bật (thang 0-6): FRT 4,0; FPT 3,5; MBB 3,0. Dự bị: VHM 3,0 (đã chạm dấu hiệu dừng), VPB 3,0.",
+        "Phiên 17/12 là phiên đáo hạn phái sinh và cơ cấu ETF quý IV."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 17/12",
+          "items": [
+            "Kịch bản nghiêng về Cơ sở: VN-Index dao động vùng 1.645-1.668.",
+            "Lưu ý: phiên đáo hạn phái sinh, cơ cấu ETF quý IV có thể làm biến động mạnh hơn."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 573-588 tỷ.",
+            "Tự doanh: bán ròng khoảng 162 tỷ (ngày thứ hai liên tiếp).",
+            "Trong nước (suy luận): mua ròng khoảng 730-750 tỷ, dồn vào cổ phiếu vừa và nhỏ.",
+            "Thỏa thuận: 3.852 tỷ."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "MBB và VPB cùng nằm trong danh sách theo dõi với điểm 3,0/6 (VPB là mã dự bị)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM nằm trong danh sách dự bị với điểm 3,0/6 nhưng đã chạm dấu hiệu dừng."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT dẫn đầu danh sách nổi bật với điểm 4,0/6."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,0/6, cao nhất trong ba mã nổi bật."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5/6; là mã duy nhất xác minh được chuỗi dòng ngoại theo mã."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,0/6."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Mã dự bị, điểm 3,0/6, đã chạm dấu hiệu dừng."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Mã dự bị, điểm 3,0/6."
+        }
+      ],
+      "action_items": [
+        "Theo dõi vùng 1.645-1.668 của VN-Index trong phiên đáo hạn phái sinh.",
+        "Độ tin cậy danh sách mã thấp vì chỉ FPT xác minh được chuỗi ngoại theo mã; chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "TCBS",
+        "Vietstock",
+        "CafeF",
+        "24hMoney",
+        "VnEconomy"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-16",
       "session": "afternoon",
       "kind": "bulletin",
