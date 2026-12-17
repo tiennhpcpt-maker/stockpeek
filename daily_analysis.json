@@ -2,6 +2,92 @@
   "items": [
     {
       "date": "2026-12-17",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-17T13:04:09+07:00",
+      "title": "Bản tin trưa 17/12: VN-Index sát hỗ trợ 1.650, Vingroup gây áp lực",
+      "summary": "Phiên sáng 17/12 VN-Index đóng 1.650,1 điểm (-7,5; -0,45%), độ rộng 133 tăng/144 giảm, sát hỗ trợ 1.650 và dưới MA20 khoảng 1.667. GTGD sáng HOSE 4.231 tỷ (-7,6% so sáng qua). Chưa có số khối ngoại và tự doanh phiên sáng nên độ tin cậy danh sách mã thấp. Kịch bản chiều nghiêng về Cơ sở 1.643-1.662, phiên đáo hạn phái sinh.",
+      "key_findings": [
+        "VN-Index 1.650,1 (-0,45%), 133 mã tăng/144 mã giảm; HNX-Index +1,56% lên 234,44.",
+        "GTGD sáng HOSE 4.231 tỷ, trong đó thỏa thuận 1.068,8 tỷ, khớp lệnh suy ra khoảng 3.162 tỷ.",
+        "Nhóm Vingroup (VPL, VHM, VIC) lấy gần 6 điểm; ngân hàng, chứng khoán cũng chịu áp lực, cổ phiếu vừa và nhỏ vẫn nóng.",
+        "Phố Wall 16/12 hồi phục mạnh: S&P 500 +1,17%, Nasdaq +1,48%, Dow +0,43%.",
+        "Mất 1.643 điểm thì chuyển sang kịch bản Tiêu cực."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 17/12",
+          "items": [
+            "Cơ sở: VN-Index dao động 1.643-1.662.",
+            "Tiêu cực: mất 1.643 điểm.",
+            "Lưu ý: phiên đáo hạn phái sinh, biến động có thể tăng."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: chưa có số phiên sáng 17/12 (phiên 16/12 khoảng -588 tỷ).",
+            "Tự doanh: chưa có số phiên sáng (phiên 16/12 khoảng -162 tỷ).",
+            "Thỏa thuận: 1.068,8 tỷ trong phiên sáng."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Phố Wall 16/12 hồi phục mạnh: S&P 500 +1,17%, Nasdaq +1,48%, Dow +0,43%."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "Nhóm Vingroup (VPL, VHM, VIC) kéo VN-Index giảm gần 6 điểm; VHM giảm 2,3% phiên sáng, gần giá dừng 54,9."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "Ngân hàng chịu áp lực trong phiên sáng, góp phần kéo chỉ số xuống sát hỗ trợ 1.650; MBB và VPB nằm trong danh sách theo dõi."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nhóm chứng khoán chịu áp lực bán trong phiên sáng cùng nhóm ngân hàng và Vingroup."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,0/6, cao nhất danh sách, không đổi so bản sáng."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5/6, không đổi so bản sáng."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 3,0/6, không đổi so bản sáng."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Dự bị, điểm 3,0; sáng giảm 2,3%, gần giá dừng 54,9."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Dự bị, điểm 3,0."
+        }
+      ],
+      "action_items": [
+        "Theo dõi vùng hỗ trợ 1.650 và 1.643 của VN-Index trong phiên chiều.",
+        "Thận trọng do phiên đáo hạn phái sinh và độ tin cậy danh sách thấp vì thiếu số ngoại theo mã (bản nhanh, chưa quét dòng tiền theo mã)."
+      ],
+      "sources": [
+        "ĐTCK",
+        "TCBS Cơ hội đầu tư",
+        "HDBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-17",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
