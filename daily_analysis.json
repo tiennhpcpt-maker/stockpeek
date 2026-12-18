@@ -2,6 +2,120 @@
   "items": [
     {
       "date": "2026-12-18",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-18T13:03:40+07:00",
+      "title": "Bản tin trưa 18/12: VN-Index hồi kỹ thuật phiên sáng nhưng dòng tiền chưa xác nhận",
+      "summary": "VN-Index phiên sáng 18/12 khoảng 1.655,51 (+6,88; +0,42%) so với tham chiếu 1.648,63 (FireAnt, một nguồn), hồi sau 3 phiên giảm nhưng vẫn dưới MA5 (~1.657) và cụm MA 1.657-1.664. Dòng tiền phiên sáng chưa có số; bức tranh dùng số đóng cửa 17/12: ngoại -746,9 tỷ, tự doanh -293,1 tỷ. Rủi ro chiều là ETF ngoại cơ cấu danh mục theo giá đóng cửa 18/12 (hiệu lực 21/12). Khuyến nghị hạn chế giao dịch, không dùng đòn bẩy.",
+      "key_findings": [
+        "VN-Index sáng 18/12 ~1.655,51 (+0,42%), mới chỉ có nguồn FireAnt",
+        "Phiên 17/12: ngoại bán ròng 746,9 tỷ, tự doanh -293,1 tỷ, thanh khoản HOSE 12.697 tỷ",
+        "Ba mã nổi bật không đổi: FRT 3,5; FPT 3,5; VPB 3,0",
+        "HOSE phân loại Prime/Standard Board từ 28/12/2026",
+        "VN-Index từ đầu năm -7,61% (đến 17/12); Maybank: 88% cổ phiếu HSX dưới định giá trung bình dài hạn"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 18/12",
+          "items": [
+            "Tích cực: giữ trên 1.657-1.664 kèm khớp lệnh cải thiện, hướng 1.660-1.670; biên trên 1.689 theo TPS",
+            "Cơ sở: nghiêng về 1.640-1.660, giữ 1.642,96",
+            "Tiêu cực: mất 1.642,96 hướng 1.626-1.630; thủng 1.626 rủi ro 1.578-1.590 (TPS), 1.612 (VPBankS)"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: -746,9 tỷ phiên 17/12 (CafeF; các nguồn lệch tối đa khoảng 5,6%); phiên sáng 18/12 chưa có số",
+            "Tự doanh: -293,1 tỷ phiên 17/12 (khớp lệnh -117,8; thỏa thuận khoảng -175,3, suy luận); mua GEX +305,4, bán FRT, MWG",
+            "Trong nước (suy luận): khoảng +1.040 tỷ phiên 17/12",
+            "Thỏa thuận: khoảng 6.172 tỷ phiên 17/12 (suy ra); thanh khoản HOSE tổng 12.697, khớp lệnh 6.525",
+            "ETF: VNM ETF dự kiến mua mạnh VHM, NVL; bán toàn bộ DIG, FTS (dự kiến, chưa phải số thực hiện)"
+          ]
+        },
+        {
+          "title": "Dòng ngoại theo mã (kế thừa bản sáng)",
+          "items": [
+            "FPT chuỗi mua 1 phiên (+103,2 tỷ ngày 17/12), tổng 5 phiên +323,2, tổng 10 phiên +968,4, tín hiệu đảo chiều",
+            "SSI 4 phiên mua ròng +104,3 tỷ, đang hình thành",
+            "Bán ròng 17/12: TCB -93,6, VIC -79,2, ACB -74,7, VCB -69,1, VHM -58,8, HDB -49,7 (tỷ đồng)"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 16/12: S&P 500 +1,17%, Dow +0,43%, Nasdaq +1,48%; phiên Mỹ 17/12 chưa có số",
+            "ECB tăng lãi suất, BOE giữ nguyên (17/12)",
+            "Tỷ giá trung tâm 25.717"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Khối ngoại bán ròng 17/12 ở TCB (-93,6 tỷ), ACB (-74,7), VCB (-69,1), HDB (-49,7). VPB 3,0 điểm và MBB 2,0 điểm vẫn nằm trong danh sách theo dõi có điều kiện."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VIC bị ngoại bán ròng 79,2 tỷ, VHM -58,8 tỷ ngày 17/12; VHM 2,5 điểm là mã dự bị, VNM ETF dự kiến mua mạnh VHM."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI được ngoại mua ròng 4 phiên (+104,3 tỷ), điểm 2,0; ETF dự kiến bán toàn bộ DIG, FTS."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT dẫn đầu danh sách với 3,5 điểm nhưng tự doanh đang bán FRT, MWG; điều kiện theo dõi là tự doanh ngừng bán FRT."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG được TCBS khuyến nghị Nắm giữ; chưa có số dòng tiền theo mã."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "3,5 điểm (dt 0,5; kq 2,0; dg 1,0). Theo dõi khi tự doanh ngừng bán; dừng nếu VN-Index dưới 1.626."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5 điểm (dt 1,0; kq 1,5; dg 1,0). Ngoại mua ròng 103,2 tỷ ngày 17/12; 11 tháng LNTT 11.019 tỷ (+16,1%). Dừng nếu ngoại bán ròng 2 phiên liên tiếp."
+        },
+        {
+          "ticker": "VPB",
+          "note": "3,0 điểm (dt 0,5; kq 2,0; dg 0,5). Theo dõi có điều kiện, chờ số theo mã ở bản chiều."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Dự bị 2,5 điểm; giá 17/12: 55.700."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Dự bị 2,0 điểm; ngoại mua ròng 4 phiên; giá 17/12: 18.350."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Dự bị 2,0 điểm (kq 2,0)."
+        }
+      ],
+      "action_items": [
+        "Không mở vị thế mới nếu VN-Index chưa vượt và giữ trên 1.657-1.664 kèm khớp lệnh cải thiện; tránh đòn bẩy trước ATC",
+        "Theo dõi FPT (ngoại không bán ròng), FRT (tự doanh ngừng bán); cập nhật điểm VPB, MBB, VHM ở bản chiều",
+        "Rủi ro: mất 1.642,96 hướng 1.626-1.630; thủng 1.626 thì hạn chế giải ngân"
+      ],
+      "sources": [
+        "FireAnt",
+        "Vietstock",
+        "HDBS",
+        "VnEconomy",
+        "TCBS",
+        "Người Quan Sát"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-18",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
