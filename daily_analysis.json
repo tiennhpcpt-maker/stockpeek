@@ -1,6 +1,124 @@
 {
   "items": [
     {
+      "date": "2026-12-18",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-18T08:07:01+07:00",
+      "title": "Bản tin sáng 18/12: VN-Index giảm phiên thứ 3, dòng tiền đồng thuận tiêu cực, ngày ETF cơ cấu",
+      "summary": "VN-Index đóng cửa 17/12 tại 1.648,63 (-0,54%), phiên giảm thứ 3 liên tiếp, thấp nhất từ 8/12 và dưới cả MA5, MA10, MA20; độ rộng 127 tăng/158 giảm. Ngoại bán ròng khoảng 747 tỷ HOSE, tự doanh bán ròng 293,1 tỷ, khớp lệnh chỉ 6.525 tỷ (-19,4%); chỉ khối trong nước (suy luận) mua ròng khoảng 1.040 tỷ. Kịch bản 18/12 nghiêng về Cơ sở - Tiêu cực nhẹ trong vùng 1.626-1.660, biến động có thể mạnh do ETF cơ cấu danh mục.",
+      "key_findings": [
+        "VN-Index 1.648,63 (-8,97 điểm), mất mốc 1.650, thấp nhất kể từ 8/12; VN30 giảm 0,78% (5 tăng/22 giảm), VHM -2,28% kéo chỉ số -2,20 điểm, VIC +0,12% là trụ đỡ duy nhất.",
+        "Ngoại, tự doanh và khớp lệnh cùng tiêu cực: ngoại -746,9 tỷ (2 phiên -1.335 tỷ), tự doanh -293,1 tỷ (3 phiên -656,4 tỷ); thanh khoản đẹp nhờ thỏa thuận chiếm gần một nửa giá trị.",
+        "Đầu cơ vừa/nhỏ hạ nhiệt: 10 mã kịch trần nhưng nhóm tăng trên 1% chỉ chiếm 12,1% giá trị khớp lệnh (hôm trước gần 37%).",
+        "FPT là ngoại lệ: ngoại mua ròng +103,2 tỷ, 9/10 phiên mua, tổng 10 phiên +968,4 tỷ; KQKD 11 tháng LNTT 11.019 tỷ (+16,1%), đạt 94,4% kế hoạch.",
+        "Vĩ mô: Mỹ 16/12 hồi phục (S&P 500 +1,17%), ECB tăng lãi suất, BOE giữ nguyên, tỷ giá trung tâm 25.717 (kỷ lục), xăng dầu giảm giá từ 15h 17/12."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 18/12",
+          "items": [
+            "Tích cực: lấy lại cụm MA 1.657-1.664, hướng 1.660-1.670 (Yuanta), biên trên 1.689 (TPS); cần khớp lệnh cải thiện so với 6.525 tỷ của 17/12.",
+            "Cơ sở (nghiêng về): dao động 1.626-1.660, giữ vùng 1.630-1.645 (SHS, Yuanta, TPS).",
+            "Tiêu cực: dưới 1.642,96 (đáy 8/12) hướng 1.626-1.630; thủng 1.626 rủi ro 1.578-1.590 (TPS); VPBankS nêu 1.612."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: -746,9 tỷ HOSE (CafeF; các nguồn lệch tối đa 5,6%); 2 phiên 16-17/12 -1.335 tỷ; từ đầu T12 khoảng -6.600 tỷ. Bán ròng TCB, VIC, ACB, VCB, VHM, HDB; FPT mua ròng +103,2 tỷ.",
+            "Tự doanh: -293,1 tỷ (3 phiên -656,4 tỷ). Mua GEX +305,4 (thỏa thuận); bán MWG -202, FRT -188, TCB -91; loại GEX thì bán ròng gần 600 tỷ.",
+            "Trong nước (suy luận): khoảng +1.040 tỷ (= -(ngoại + tự doanh)), dồn vào cổ phiếu vừa/nhỏ đầu cơ và thỏa thuận nội-nội (STB 1.800,5 tỷ).",
+            "Thỏa thuận: khoảng 5.764-6.172 tỷ (lệch 7% giữa hai cách tính); tổng GTGD HOSE 12.697 tỷ (+3,1%), khớp lệnh 6.525 tỷ (-19,4%).",
+            "Ngành hút/rút tiền: tỷ trọng dòng tiền tăng ở ngân hàng, BĐS, thực phẩm, thép, hóa chất, hàng không; giảm ở chứng khoán, CNTT, bán lẻ, xây dựng, dầu khí. Margin chưa có số."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 16/12: S&P 500 +1,17% (6.974,08), Dow +0,43% (47.916,42), Nasdaq +1,48% (23.448,50). Phiên Mỹ 17/12 chưa có số.",
+            "ECB tăng lãi suất, BOE giữ nguyên; vàng thế giới giảm hơn 2% về đáy 2 tuần.",
+            "Trong nước: tỷ giá trung tâm 25.717 (+10); xăng E5RON92 giảm 586 xuống 17.342 đồng/lít, E10RON95-III giảm 689 xuống 18.044.",
+            "NHNN lấy ý kiến nâng trần dư nợ vay tiêu dùng tại công ty tài chính từ 100 lên 400 triệu đồng/khách hàng."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Ngành giảm 0,52% phiên 17/12; ngoại bán ròng TCB -93,6, ACB -74,7, VCB -69,1, HDB -49,7 tỷ. CTG thông qua chia cổ tức bằng cổ phiếu khoảng 18,2%, vốn điều lệ lên khoảng 91.790 tỷ. Yuanta lưu ý cần ngân hàng ổn định lại để chỉ số hồi."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Ngành giảm 0,29%; VHM -2,28% (55.700) kéo VN-Index -2,20 điểm, ngoại bán ròng VHM -58,8 và VIC -79,2 tỷ; tự doanh bán mạnh nhóm BĐS. VIC +0,12% là trụ đỡ duy nhất (+0,48 điểm)."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Ngành dịch vụ tài chính giảm 0,63%, bị rút tỷ trọng dòng tiền. SSI 18.350 (-0,81%), ngoại mua ròng 4 phiên +104,3 tỷ; KQKD Q3 LNTT khoảng 1.389 tỷ (-24%), 9 tháng 4.510 tỷ (+11%, 77% kế hoạch). HDS IPO khoảng 121,8 triệu cp giá 38.900."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG: TCBS khuyến nghị Nắm giữ; MoU cung cấp 660.000 tấn HRC cho POSCO Việt Nam giai đoạn 2027-2029; nhà máy ray và thép đặc biệt Dung Quất khoảng 70% tiến độ, ra sản phẩm quý I/2027."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Ngành giảm 0,50% và bị rút tỷ trọng dòng tiền; tự doanh bán ròng MWG -202 và FRT -188 tỷ. DMX: CDH Investments mua tối đa 10% cổ phần phát hành mới của EraBlue (Indonesia), dự kiến hoàn tất quý I/2027."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Nhóm thực phẩm-đồ uống giảm 1,39% về giá nhưng tăng tỷ trọng dòng tiền; VNM ETF bán ròng mạnh 7-14/12, ETF cơ cấu 18/12 có thể gây nhiễu."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,5 (trước 4,0): giá 152.500 đứng giá, tự doanh bán ròng khoảng 188 tỷ. Theo dõi VN-Index trên 1.642,96 và tự doanh ngừng bán; dừng nếu đóng cửa dưới 152.500 kèm tự doanh bán tiếp hoặc VN-Index dưới 1.626."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,5: giá 47.750, ngoại +103,2 tỷ, 9/10 phiên mua. Rủi ro chuỗi ngoại đã đứt một lần (16/12), LNTT +16,1% dưới ngưỡng 20%. Dừng nếu ngoại bán ròng 2 phiên liên tiếp hoặc VN-Index dưới 1.626."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 3,0 (kế thừa, không có số mới). Rủi ro ngân hàng -0,52%, ngoại bán TCB, ACB, VCB, HDB. Dừng nếu VN-Index dưới 1.626."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Dự bị, điểm 2,5: giá 55.700 (-2,28%, -5,6% so 2/12), ngoại bán ròng 58,8 tỷ, tự doanh bán."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,0 (mới chấm): giá 18.350, ngoại mua ròng 4 phiên +104,3 tỷ (chưa đạt 5 phiên); KQKD Q3 -24%, 9 tháng +11%."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 2,0 (trước 3,0): ngoại bán, giá -1,10%."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Giá 20.300 (-1,46%); ngoại bán ròng 49,7 tỷ, tự doanh nằm trong top mua ròng khớp lệnh."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá 243.800 (+0,12%), trụ đỡ chỉ số; ngoại bán ròng 79,2 tỷ, tự doanh trong nhóm bán."
+        }
+      ],
+      "action_items": [
+        "Phiên 18/12: không mở vị thế mới trước 11h30; chỉ xem xét khi VN-Index giữ trên 1.642,96 và ngoại không bán ròng vượt khoảng 500 tỷ HOSE; không dùng đòn bẩy (ETF cơ cấu danh mục).",
+        "Theo dõi FPT, FRT theo điều kiện dừng/theo dõi ở từng mã; cập nhật điểm VPB, MBB, VHM ở bản trưa khi có số ngoại và tự doanh theo mã.",
+        "Rủi ro: ngân hàng và Vingroup cùng giảm kéo chỉ số về 1.600-1.630 (Yuanta); thủng 1.626 thì hạn chế giải ngân, tham chiếu 1.578-1.590 (TPS)."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư 17/12",
+        "VnEconomy",
+        "Vietstock",
+        "CafeF",
+        "24hMoney"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-17",
       "session": "afternoon",
       "kind": "bulletin",
