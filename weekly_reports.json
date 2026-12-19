@@ -2,6 +2,225 @@
   "items": [
     {
       "schema_version": 1,
+      "week_id": "2026-W51",
+      "partial": true,
+      "period": {
+        "from": "2026-12-14",
+        "to": "2026-12-18",
+        "label": "14-18/12/2026"
+      },
+      "generated_at": "2026-12-19T11:30:00+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức, không phải khuyến nghị đầu tư.",
+      "summary": {
+        "headline": "VN-Index tuần 14-18/12 giảm 16,77 điểm (1,01%) xuống 1.643,33, giảm 4 phiên liên tiếp; HNX-Index tăng 5,70% lên 239,75; khối ngoại bán ròng khoảng 1.476 tỷ đồng.",
+        "vnindex_close": 1643.33,
+        "vnindex_week_change": -16.77,
+        "vnindex_week_pct": -1.01,
+        "prev_week_close": 1660.1,
+        "foreign_net_week_bn": {
+          "hose": -1503.8,
+          "all_markets": -1476
+        },
+        "support": "1.630-1.640 (SHS)",
+        "resistance": "1.650 (vừa mất); 1.680 (SHS)"
+      },
+      "days": [],
+      "sector_flows": [
+        {
+          "sector": "Bất động sản - Vingroup",
+          "status": "Bị rút tiền",
+          "signal": -1,
+          "tickers": [
+            "VIC",
+            "VHM"
+          ],
+          "evidence": "Nhóm bất động sản giảm trong tuần (SHS); VIC bị khối ngoại bán ròng khoảng 123 tỷ cả tuần, riêng phiên 18/12 là 141,7 tỷ, nhiều nhất thị trường; VHM được mua ròng khoảng 57 tỷ cả tuần.",
+          "outlook": "Áp lực bán ngoại ở VIC có thể còn nếu chưa đảo chiều; theo dõi mức đóng góp của Vingroup vào chỉ số."
+        },
+        {
+          "sector": "Ngân hàng",
+          "status": "Phân hóa, ngoại bán ròng",
+          "signal": -1,
+          "tickers": [
+            "HDB",
+            "TCB",
+            "VCB",
+            "MSB",
+            "STB",
+            "CTG",
+            "ACB",
+            "BID"
+          ],
+          "evidence": "Khối ngoại bán ròng HDB khoảng 751 tỷ, TCB 177 tỷ, VCB 152 tỷ, MSB 129 tỷ, STB 123 tỷ (tổng khoảng 1.332 tỷ); ngược lại CTG được mua ròng khoảng 119 tỷ, phiên 18/12 ACB 92,7 tỷ và BID 75,1 tỷ.",
+          "outlook": "Phân hóa: theo dõi HDB và nhóm bị bán ngoại mạnh; tín hiệu mua ngoại ở CTG, ACB, BID mới xuất hiện cuối tuần."
+        },
+        {
+          "sector": "Công nghệ",
+          "status": "Nhóm giảm, FPT được ngoại mua",
+          "signal": 0,
+          "tickers": [
+            "FPT"
+          ],
+          "evidence": "Nhóm công nghệ giảm trong tuần (SHS) và giảm mạnh phiên 18/12, nhưng FPT được khối ngoại mua ròng khoảng 292 tỷ, nhiều nhất thị trường.",
+          "outlook": "Tín hiệu trái chiều giữa giá nhóm và dòng vốn ngoại vào FPT."
+        },
+        {
+          "sector": "Dầu khí - Năng lượng",
+          "status": "Hút tiền",
+          "signal": 1,
+          "tickers": [
+            "PVT",
+            "PVP",
+            "PVD",
+            "BSR",
+            "PVS"
+          ],
+          "evidence": "Tuần: PVT +11,4%, PVP +9%; phiên 18/12 nhóm năng lượng +3,9%, BSR +5,52%, PVD +3,83%, PVS +2,26%; BSR có mặt trong nhóm khối ngoại mua ròng phiên 18/12.",
+          "outlook": "Đang lấy lại sau tuần trước bị rút tiền mạnh; cần thêm phiên xác nhận và theo dõi giá dầu."
+        },
+        {
+          "sector": "Bán lẻ",
+          "status": "Tăng mạnh, chốt lời cuối tuần",
+          "signal": 1,
+          "tickers": [
+            "PNJ"
+          ],
+          "evidence": "PNJ +19,7% cả tuần (SHS) nhưng giảm 3,38% phiên 18/12.",
+          "outlook": "Rủi ro chốt lời sau nhịp tăng nóng; chưa có dữ liệu cả nhóm."
+        },
+        {
+          "sector": "Thép",
+          "status": "Tín hiệu từ khối ngoại",
+          "signal": 0,
+          "tickers": [
+            "HPG"
+          ],
+          "evidence": "HPG được khối ngoại mua ròng khoảng 170 tỷ cả tuần (riêng 18/12 khoảng 76-81 tỷ, tùy nguồn). Chưa có dữ liệu giá cả nhóm.",
+          "outlook": "Chưa đủ dữ liệu cả nhóm để kết luận."
+        },
+        {
+          "sector": "Chứng khoán",
+          "status": "Phân hóa",
+          "signal": 0,
+          "tickers": [
+            "SSI",
+            "VIX",
+            "SHS"
+          ],
+          "evidence": "SSI được ngoại mua ròng khoảng 114 tỷ, VIX 50 tỷ; SHS bị bán ròng khoảng 78 tỷ; nhóm dịch vụ tài chính giảm mạnh phiên 18/12.",
+          "outlook": "Chưa có tín hiệu thống nhất."
+        },
+        {
+          "sector": "Vận tải - Cảng biển",
+          "status": "Tín hiệu đơn lẻ",
+          "signal": 0,
+          "tickers": [
+            "GMD"
+          ],
+          "evidence": "GMD được khối ngoại mua ròng khoảng 103 tỷ cả tuần; chưa có dữ liệu cả nhóm.",
+          "outlook": "Chưa đủ dữ liệu."
+        },
+        {
+          "sector": "Du lịch - Giải trí, Bảo hiểm",
+          "status": "Yếu",
+          "signal": -1,
+          "tickers": [],
+          "evidence": "SHS ghi nhóm du lịch và giải trí, bảo hiểm giảm trong tuần; bài không nêu mã cụ thể.",
+          "outlook": "Chưa đủ dữ liệu mã."
+        }
+      ],
+      "watchlist": [
+        {
+          "ticker": "FPT",
+          "sector": "Công nghệ",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng khoảng 292 tỷ đồng cả tuần dù nhóm công nghệ yếu. Rủi ro: dòng vốn ngoại có thể đảo chiều. Tín hiệu dòng tiền, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "HPG",
+          "sector": "Thép",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng khoảng 170 tỷ đồng cả tuần. Theo dõi việc duy trì mua ròng. Tín hiệu dòng tiền, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "CTG",
+          "sector": "Ngân hàng",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng khoảng 119 tỷ đồng cả tuần, ngược với xu hướng bán ròng của nhiều ngân hàng khác. Tín hiệu dòng tiền, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "PNJ",
+          "sector": "Bán lẻ",
+          "signal": "RỦI RO",
+          "reason": "Tăng 19,7% tuần nhưng giảm 3,38% phiên 18/12. Rủi ro chốt lời sau nhịp tăng nóng. Tín hiệu giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": 19.7
+        },
+        {
+          "ticker": "DAH",
+          "sector": "Khác",
+          "signal": "RỦI RO",
+          "reason": "Tăng 29,63% tuần, vượt vùng đỉnh cũ, chỉ báo quá mua theo Vietstock. Rủi ro điều chỉnh kỹ thuật. Tín hiệu giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": 29.63
+        },
+        {
+          "ticker": "HDB",
+          "sector": "Ngân hàng",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ròng khoảng 751 tỷ đồng cả tuần, nhiều nhất thị trường. Theo dõi đến khi áp lực bán hạ nhiệt.",
+          "week_pct": null
+        },
+        {
+          "ticker": "VIC",
+          "sector": "Bất động sản",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ròng khoảng 123 tỷ cả tuần, 141,7 tỷ riêng phiên 18/12. Rủi ro tập trung: VIC ảnh hưởng lớn tới chỉ số.",
+          "week_pct": null
+        },
+        {
+          "ticker": "NRC",
+          "sector": "Bất động sản",
+          "signal": "RỦI RO",
+          "reason": "Giảm 23,68% tuần, giảm 4/5 phiên và đang thử lại vùng đáy cũ theo Vietstock.",
+          "week_pct": -23.68
+        }
+      ],
+      "outlook": {
+        "base_case": "VN-Index đã mất mốc 1.650 và đóng cửa sát hỗ trợ 1.640, nên xu hướng ngắn hạn vẫn yếu; SHS ghi chỉ số trong xu hướng giảm từ tháng 9/2026 và có thể kiểm định 1.630.",
+        "risks": [
+          "Hỗ trợ 1.630-1.640, kháng cự gần 1.680 (SHS); kháng cự 1.650 vừa bị mất.",
+          "Khối ngoại bán ròng khoảng 1.476 tỷ cả tuần, tập trung ở ngân hàng và Vingroup, dù phiên 18/12 mua ròng khoảng 143 tỷ.",
+          "Thanh khoản HOSE giảm 7,3% so với tuần trước; tuần có đáo hạn phái sinh (17/12) và cơ cấu danh mục quỹ ETF."
+        ],
+        "actions": [
+          "Theo dõi vùng 1.630-1.640: giữ được thì tích lũy tiếp, mất thì rủi ro hướng về vùng thấp hơn.",
+          "Theo dõi diễn biến khối ngoại ở HDB, VIC và nhóm ngân hàng; kiểm tra xem tín hiệu mua ngoại ở CTG, ACB, BID có kéo dài không.",
+          "Thận trọng với mã đã tăng rất nóng trong tuần như DAH, PNJ."
+        ]
+      },
+      "data_quality": [
+        "Không có số liệu khối ngoại từng phiên 14-16/12 nên để days rỗng.",
+        "Khối ngoại toàn thị trường -1.476 tỷ (Doanh nhân và Pháp luật, CafeF); HOSE -1.503,8 tỷ (Nhân Dân); một nguồn ghi phần mô tả hơn 2.200 tỷ, không khớp nội dung nên không dùng.",
+        "Thanh khoản HOSE phiên 18/12 lệch giữa các nguồn: 13.510,8 tỷ và 12.697 tỷ.",
+        "Mua ròng HPG phiên 18/12: 76,2 tỷ hoặc khoảng 81 tỷ tùy nguồn.",
+        "Tuần trước đóng cửa 1.660,10 tính từ 1.643,33 + 16,77.",
+        "Danh sách theo dõi là tín hiệu dòng tiền và giá, chưa phải khuyến nghị của công ty chứng khoán."
+      ],
+      "sources": [
+        "Vietstock",
+        "Nhân Dân",
+        "Dân Việt",
+        "Doanh nhân và Pháp luật",
+        "CafeF",
+        "MoneyF",
+        "Thời báo Tài chính Việt Nam",
+        "VTV"
+      ]
+    },
+    {
+      "schema_version": 1,
       "week_id": "2026-W50",
       "partial": true,
       "period": {
