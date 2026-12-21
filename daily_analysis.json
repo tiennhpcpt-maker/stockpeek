@@ -2,6 +2,55 @@
   "items": [
     {
       "date": "2026-12-21",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-21T13:04:19+07:00",
+      "title": "Bản tin trưa 21/12: VN-Index chốt sáng dưới mốc 1.630, khối ngoại bán ròng mạnh",
+      "summary": "VN-Index chốt phiên sáng 21/12 ở 1.629,92 điểm (-0,82%), dưới mốc 1.630. Thanh khoản HOSE đạt 5.363 tỷ đồng (+22% so với sáng 18/12), trong đó thỏa thuận hơn 1.600 tỷ. Khối ngoại bán ròng khoảng 660 tỷ, riêng VJC hơn 550 tỷ. Đây là bản rút gọn, mail chỉ nêu tóm tắt và ba mã nổi bật tạm tính.",
+      "key_findings": [
+        "VN-Index chốt sáng 1.629,92 điểm (-0,82%), dưới mốc 1.630",
+        "GTGD HOSE 5.363 tỷ đồng, tăng 22% so với sáng 18/12",
+        "Giao dịch thỏa thuận hơn 1.600 tỷ đồng",
+        "Khối ngoại bán ròng khoảng 660 tỷ, riêng VJC hơn 550 tỷ",
+        "Ba mã nổi bật (tạm tính): PVT 4,5; FPT 4,0; BID 3,0"
+      ],
+      "sections": [
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 660 tỷ, riêng VJC hơn 550 tỷ",
+            "Thỏa thuận: hơn 1.600 tỷ đồng"
+          ]
+        }
+      ],
+      "sectors": [],
+      "tickers": [
+        {
+          "ticker": "PVT",
+          "note": "Điểm tạm tính 4,5 trong nhóm ba mã nổi bật"
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm tạm tính 4,0 trong nhóm ba mã nổi bật"
+        },
+        {
+          "ticker": "BID",
+          "note": "Điểm tạm tính 3,0 trong nhóm ba mã nổi bật"
+        },
+        {
+          "ticker": "VJC",
+          "note": "Bị khối ngoại bán ròng hơn 550 tỷ trong phiên sáng"
+        }
+      ],
+      "action_items": [],
+      "sources": [
+        "Bản tin chứng khoán trưa (email)"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-21",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
