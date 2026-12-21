@@ -1,6 +1,145 @@
 {
   "items": [
     {
+      "date": "2026-12-21",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-21T08:05:47+07:00",
+      "title": "Bản tin sáng 21/12: VN-Index giảm 4 phiên liên tiếp, chưa có tín hiệu đảo chiều",
+      "summary": "VN-Index đóng cửa 18/12 tại 1.643,33 (-0,32%), giảm 4 phiên liên tiếp, tuần -1,01% và nằm dưới MA5, MA10, MA20, MA50. Dòng tiền tích cực hơn bề mặt giá nhưng chất lượng thấp: tự doanh mua ròng khoảng 948 tỷ nhờ thỏa thuận (khớp lệnh bán ròng khoảng 76 tỷ), ngoại mua ròng nhẹ 107,9 tỷ trùng phiên cơ cấu ETF. Ba mã nổi bật: PVT 5,0; FPT 3,5; BID 3,5 (thang 6). Kết luận: chưa có tín hiệu đảo chiều, ưu tiên quan sát vùng 1.630-1.643.",
+      "key_findings": [
+        "Thanh khoản 18/12: tổng 13.510,8 tỷ (+6,4% so 17/12), khớp lệnh 9.424,4 tỷ, thỏa thuận 4.086,4 tỷ (30,2% tổng).",
+        "Ngoại đảo chiều mua ròng 107,9 tỷ sau 2 phiên bán; 5 phiên 14-18/12 vẫn bán ròng khoảng 1.479 tỷ (TBTC), lũy kế năm -139.668 tỷ (TCBS).",
+        "Tự doanh +948 tỷ nhưng tập trung thỏa thuận (STB +576,6; MCH +479,8); độ rộng yếu (127 tăng/199 giảm) nên dòng tiền chưa bền vững.",
+        "Dầu khí +3,77% hút tiền; BĐS, chứng khoán, trụ Vingroup bị bán; ngân hàng nhỏ (KLB, BAB, NVB) khỏe.",
+        "Sự kiện 28/12: HOSE áp dụng bảng Prime/Standard."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 21/12",
+          "items": [
+            "Tích cực: giữ trên 1.643, khớp lệnh tự nhiên không giảm mạnh, ngoại tiếp tục mua ròng; hồi 1.654-1.665, xác nhận khi đóng cửa trên 1.680.",
+            "Cơ sở (nghiêng về kịch bản này): giằng co, thanh khoản co lại sau phiên ETF; vùng 1.630-1.662.",
+            "Tiêu cực: đóng cửa dưới 1.630, trụ Vingroup và ngân hàng lớn giảm tiếp; 1.626, sau đó 1.600 và 1.578-1.590.",
+            "Đa số CTCK (Vietstock 20/12) chưa thấy dấu hiệu đảo chiều; Pinetree (TBTC 20/12) trung lập, biên 1.600-1.700."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: +107,9 tỷ phiên 18/12 (FireAnt +105,3); 5 phiên bán ròng 1.479 tỷ (TBTC); đảo chiều sau 2 phiên bán.",
+            "Tự doanh: +948 tỷ (Vietstock +946); thỏa thuận +1.023, khớp lệnh -76; 4 phiên có số (15-18/12) cộng khoảng +291,6 tỷ (tự tính).",
+            "Trong nước (suy luận): khoảng -1.056 tỷ (= -ngoại - tự doanh), gồm cá nhân và tổ chức trong nước; chưa có số cả tuần.",
+            "Thỏa thuận: 4.086,4 tỷ, gồm STB khoảng 588 tỷ.",
+            "Ngành hút/rút tiền: dầu khí hút tiền; BĐS, chứng khoán, trụ Vingroup bị bán; nhóm vừa, nhỏ và ngân hàng nhỏ khỏe."
+          ]
+        },
+        {
+          "title": "Điểm nhấn",
+          "items": [
+            "Ngoại mua ACB 92,7; VHM 84; HPG 76,2; BID 75,1; FPT 66,3 tỷ. Bán VIC 141,7; MBB 82,9; TCB 72,1; SHB 51,3 tỷ (CafeF).",
+            "HDB: ngoại bán ròng 748,2 tỷ trong tuần, riêng 14/12 khoảng 696,3 tỷ, gắn với thỏa thuận 783 tỷ.",
+            "Tự doanh cả tuần mua GEE khoảng 745, STB 604, MCH 476, GEX 305; bán FRT 285, MWG 177, VHM 86 tỷ (TBTC).",
+            "Các nguồn lệch số liệu ngoại (VIC, MBB, tổng thị trường) do khác phạm vi sàn hoặc khớp lệnh/thỏa thuận (suy luận)."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 18/12: S&P 500 7.301,33 (+1,46%); Dow 49.574,63 (+1,23%); Nasdaq 24.888,18 (+1,92%); WTI 81,07 (+0,20%).",
+            "17/12: Brent 89,66 (+4,04%); ECB nâng lãi suất tiền gửi lên 2,75%. 18/12: BOJ nâng lên 1,5%.",
+            "USD Index khoảng 106,4, tăng tuần thứ 8 (TBTC). Tỷ giá trung tâm 18/12: 25.725 (TCBS)."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "CTG: TCBS khuyến nghị Nắm giữ (18/12), cổ tức cổ phiếu khoảng 18,2%.",
+            "IDC tạm ứng cổ tức 20% (chốt 06/01/2027); GEE 5% (chốt 30/12); HUT mua 100% Cốc Cốc.",
+            "POM bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản (Vietstock 21/12)."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Dầu khí",
+          "view": "Dầu khí tăng 3,77% phiên 18/12 và hút tiền; Brent tăng mạnh 17/12 (89,66; +4,04%). PVT ngoại mua 4 phiên đến 17/12 (+12,5 tỷ), khối lượng 3,26 lần trung bình."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa: ngoại mua BID +75,1, ACB +92,7 tỷ; bán MBB -82,9, TCB -72,1, SHB -51,3 tỷ. Ngân hàng nhỏ (KLB, BAB, NVB) khỏe hơn nhóm lớn; HDB bị ngoại bán ròng 748,2 tỷ trong tuần."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Bị bán cùng trụ Vingroup: ngoại bán VIC 141,7 tỷ phiên 18/12 (VIC -1,82% tuần), VHM được ngoại mua lại 84 tỷ nhưng tự doanh bán 86 tỷ trong tuần."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Ngành yếu; SSI giá 18,10 sát đáy 52 tuần 17,60 (-9,50% tháng) dù ngoại mua 4 phiên đến 17/12 (+104,3 tỷ)."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG được ngoại mua ròng 76,2 tỷ phiên 18/12; số liệu tuần lệch giữa các nguồn (CafeF mua khoảng 170 tỷ, nguồn khác xếp nhóm bán mạnh)."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT bị ngoại và tự doanh cùng bán (tự doanh -109,1 tỷ phiên 18/12; tự doanh cả tuần bán FRT 285, MWG 177 tỷ), điểm giảm từ 3,5 xuống 3,0."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN ngoại bán ròng khoảng 114 tỷ trong tuần 14-18/12 (CafeF), khối lượng khoảng 0,95 lần trung bình tháng."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "PVT",
+          "note": "5,0/6 (dòng tiền 1,5; KQKD 1,5; đà giá 2,0). Ngoại mua 4 phiên (+12,5 tỷ), 9T LNST 1.582 tỷ (+61%), giá 19,5, P/E 6,6. Rủi ro: đã tăng nhanh, phụ thuộc giá dầu/cước. Dừng: giá dưới 17,5 hoặc ngoại đảo sang bán."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5/6. Ngoại 18/12 +66,3 tỷ, tuần +292 tỷ; giá 47,05. Theo dõi giữ trên 46,80 và VN-Index trên 1.630; dừng nếu ngoại bán ròng 2 phiên hoặc thủng 46,80."
+        },
+        {
+          "ticker": "BID",
+          "note": "3,5/6. Ngoại +75,1 tỷ, 9T LNTT 28.483 tỷ (+20,5%), giá 24,85. Rủi ro: nợ xấu tăng. Dừng: thủng đáy 52 tuần 24,3 hoặc ngoại bán lại 2 phiên."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Dự bị 3,0/6. Ngoại mua lại 84 tỷ phiên 18/12, giá 55,4 (-8,88% tháng)."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị 3,0/6, giảm từ 3,5 do tự doanh và ngoại cùng bán."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Giá 20,30; ngoại bán ròng 748,2 tỷ trong tuần, gắn với thỏa thuận 783 tỷ."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Giá 18,10, sát đáy 52 tuần 17,60; điểm 1,0/6."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá 243,0; ngoại bán 2 phiên (-141,7 tỷ phiên 18/12); P/E 43,9."
+        }
+      ],
+      "action_items": [
+        "Chưa tăng tỷ trọng và hạn chế đòn bẩy khi VN-Index chưa đóng cửa trên 1.654-1.665 với khớp lệnh đạt ít nhất trung bình 30 phiên. Nếu mất 1.630: ưu tiên giảm rủi ro.",
+        "PVT, FPT, BID: chỉ xem xét khi các điều kiện theo dõi/dừng còn giữ; tránh mua đuổi PVT sau nhịp tăng nhanh.",
+        "Kiểm tra trong phiên: khớp lệnh sau ETF, ngoại tại VIC và ngân hàng lớn, tự doanh có còn mua khi loại thỏa thuận."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF",
+        "Vietstock",
+        "Thời báo Tài chính Việt Nam",
+        "Kinh tế Chứng khoán"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-18",
       "session": "afternoon",
       "kind": "bulletin",
