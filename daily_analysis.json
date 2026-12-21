@@ -2,6 +2,149 @@
   "items": [
     {
       "date": "2026-12-21",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-21T16:04:18+07:00",
+      "title": "Bản tin chiều 21/12: VN-Index giảm phiên thứ 5, thủng 1.630, ngoại bán ròng gần 800 tỷ",
+      "summary": "VN-Index đóng cửa 1.618,66 (-24,67; -1,50%), giảm phiên thứ 5 liên tiếp (tổng -43,36 điểm), thủng mốc 1.630; HOSE có 270 mã giảm/63 mã tăng. Thanh khoản tăng khoảng 6–9% so phiên 18/12 trong khi giá giảm sâu, khối ngoại bán ròng 765–792 tỷ, phần lớn tại VJC. Áp lực bán lan rộng, chưa có tín hiệu tạo đáy; ưu tiên phòng thủ. Tự doanh, khớp lệnh/thỏa thuận chốt phiên chưa có số.",
+      "key_findings": [
+        "VN-Index 1.618,66 (-1,50%), VN30 1.709,03 (-1,54%), HNX-Index -0,45%.",
+        "Khối ngoại bán ròng 765–792 tỷ; loại VJC còn khoảng -237 đến -240 tỷ (suy luận).",
+        "Trụ kéo giảm: VHM -3,38 điểm, VCB -2,41, VPB -1,75, TCB -1,64; VIC, VJC, VNM đỡ chỉ số.",
+        "Bất động sản vừa và nhỏ bị bán mạnh: DXG, TCH, DIG, IDC giảm hơn 4%; PNJ giảm sàn.",
+        "Ba mã nổi bật tương đối: PVT 4,0; FPT 3,5; VHM 3,0 (thang 6)."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 22/12",
+          "items": [
+            "Tích cực: lấy lại 1.630, độ rộng cân bằng, ngoại giảm bán; vùng 1.630–1.643.",
+            "Cơ sở: hồi kỹ thuật yếu hoặc giằng co, chưa vượt 1.630; vùng 1.600–1.630.",
+            "Tiêu cực: đóng cửa dưới 1.600, ngân hàng và bất động sản giảm tiếp; vùng 1.585–1.590. Nghiêng giữa Cơ sở và Tiêu cực, thiên về Tiêu cực."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: -765 tỷ (CafeF, ĐTTC), -792,2 tỷ (index.vn: mua 1.583,4, bán 2.375,6); đảo sang bán.",
+            "Tự doanh: chưa có số 21/12 (18/12 +948 tỷ, chủ yếu thỏa thuận).",
+            "Trong nước (suy luận): khoảng +765 đến +792 tỷ, đối ứng ngoại; là bên hấp thụ nhưng giá vẫn giảm.",
+            "Thỏa thuận: chưa có số chốt tin cậy (phiên sáng hơn 1.600 tỷ: VJC 533, MSB 222, MCH 165).",
+            "Ngành hút/rút tiền: tài nguyên–năng lượng -2,88%; ngân hàng -2,55%; hóa chất -2,39%; viễn thông -2,25%; công nghiệp -2,19%; chỉ truyền thông tăng +0,11%.",
+            "Thanh khoản HOSE: 14.259 tỷ (ĐTTC) – 14.722 tỷ (index.vn), cao hơn 5,5–9,0% so 18/12 (13.510,8)."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 18/12: S&P 500 7.301,33 (+1,46%), Dow 49.574,63 (+1,23%), Nasdaq 24.888,18 (+1,92%).",
+            "Brent đóng cửa tuần 90,01 USD; WTI 81,25; DXY 106,44; tỷ giá trung tâm 25.725."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "BSR: Vin Oil & Gas xác nhận không mua cổ phần.",
+            "MWG bảo lãnh khoản vay khoảng 9.200 tỷ cho Bách Hóa Xanh.",
+            "NVL hoàn tất hoán đổi trái phiếu thành cổ phiếu.",
+            "POM bị yêu cầu mở thủ tục phá sản."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Ngành giảm 2,55%, VCB, VPB, TCB kéo chỉ số mạnh; ngoại bán HDB -101,4 tỷ, TCB -100,4, VCB -81,4, BID -60,8 tỷ. BID đã chạm ngưỡng dừng 24,3."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VHM giảm 3,61% về 53,4, là lực kéo lớn nhất dù ngoại mua +34,6 tỷ; VIC giữ sắc xanh (243,5; +0,21%). Nhóm vừa và nhỏ DXG, TCH, DIG giảm hơn 4%."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI ngoại mua +48,3 tỷ, giá 18,20 (13h01), gần đáy 52 tuần 17,60; điểm chấm còn thấp (1,0)."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG ngoại mua +76,2 tỷ phiên 18/12, 5 phiên đến 18/12 +170,2 tỷ; chưa có số ngoại 21/12."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "PNJ giảm sàn; MWG bảo lãnh khoản vay khoảng 9.200 tỷ cho Bách Hóa Xanh; FRT nằm trong danh sách dự bị (3,0)."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "IDC giảm hơn 4% trong phiên bán mạnh nhóm bất động sản vừa và nhỏ."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Nhóm tài nguyên–năng lượng giảm 2,88%, dầu khí mất vai trò hút tiền; PVT nổi bật nhưng chưa có giá đóng cửa và ngoại chốt phiên; BSR được Vin Oil & Gas xác nhận không mua cổ phần."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "VNM ngoại mua +100 tỷ, giá +3,27%, đỡ chỉ số; đáng theo dõi nhưng chưa chấm điểm do chưa tra KQKD."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "PVT",
+          "note": "4,0 điểm (dt 0,5 · kq 1,5 · dg 2,0), giảm từ 4,5. 9T LNST 1.582 tỷ (+61%); giá 19,35 (13h01). Rủi ro: ngành năng lượng giảm mạnh, chưa có giá chốt. Theo dõi VN-Index giữ 1.600; dừng nếu giá dưới 17,5 hoặc ngoại bán tiếp."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5 điểm (1,0·1,5·1,0), giảm từ 4,0. Ngoại mua dẫn đầu +113,6 tỷ, chuỗi 3 phiên +283,1. Giữ trên 46,80; dừng nếu ngoại bán ròng 2 phiên hoặc thủng 46,80."
+        },
+        {
+          "ticker": "VHM",
+          "note": "3,0 điểm (0,5·2,0·0,5), tăng từ 2,5. Ngoại mua 2 phiên +118,6 tỷ nhưng giá 53,4 (-3,61%), 1 tháng -11,59%. Chỉ theo dõi; dừng nếu thủng 53,4 hoặc ngoại bán lại."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị 3,0 điểm; dữ liệu dòng tiền và đà giá kế thừa, chưa cập nhật."
+        },
+        {
+          "ticker": "BID",
+          "note": "Rời top 3, 1,5 điểm; ngoại bán -60,8 tỷ, giá giảm hơn 3% xuống dưới khoảng 24,1 (suy ra), đã chạm ngưỡng dừng 24,3."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,0 điểm; giá 18,20 (13h01), ngoại mua +48,3 tỷ, gần đáy 52 tuần 17,60."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Giá 20,15 (13h01); ngoại bán -101,4 tỷ."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá 243,5 (+0,21%); ngoại mua khoảng +35 tỷ; P/E 43,9, P/B 9,8."
+        },
+        {
+          "ticker": "VJC",
+          "note": "Giá tăng 3,62% dù ngoại bán khoảng 525–556 tỷ, là điểm bất thường trong phiên."
+        },
+        {
+          "ticker": "VNM",
+          "note": "Ngoại mua +100 tỷ, giá +3,27%; đáng theo dõi nhưng chưa chấm điểm."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới, hạn chế đòn bẩy khi VN-Index chưa đóng cửa lại trên 1.630 kèm độ rộng cải thiện.",
+        "Nếu mất 1.600: rà soát và giảm vị thế yếu, trước hết mã đã chạm ngưỡng dừng (BID).",
+        "Bản sáng 22/12: kiểm tra tự doanh, khớp lệnh/thỏa thuận và giá đóng cửa FPT, PVT trước khi áp dụng ngưỡng theo dõi."
+      ],
+      "sources": [
+        "index.vn",
+        "ĐTTC",
+        "CafeF",
+        "Người Quan Sát",
+        "Vietstock",
+        "The Star"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-21",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
