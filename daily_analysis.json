@@ -2,6 +2,82 @@
   "items": [
     {
       "date": "2026-12-22",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-22T13:02:52+07:00",
+      "title": "Bản tin trưa 22/12: Chưa có số phiên sáng, theo dõi hỗ trợ 1.600 và 1.585",
+      "summary": "Bản tin lập lúc 13h05 ngày 22/12 chưa có số liệu phiên sáng 22/12; các số dưới đây là của phiên đóng cửa 21/12, kế thừa bản sáng. VN-Index đóng cửa 1.618,66 điểm (-24,67; -1,50%), giảm 5 phiên liên tiếp. Khối ngoại bán ròng 765,1 tỷ đồng trên HOSE, tự doanh mua ròng khoảng 29 tỷ. Không quét lại dòng ngoại theo mã.",
+      "key_findings": [
+        "Chưa có số liệu phiên sáng 22/12; phiên tham chiếu là đóng cửa 21/12",
+        "VN-Index 1.618,66 (-24,67; -1,50%), giảm 5 phiên liên tiếp",
+        "Khối ngoại bán ròng 765,1 tỷ đồng trên HOSE; tự doanh mua ròng khoảng 29 tỷ",
+        "Hỗ trợ 1.600 và 1.585 điểm; kháng cự 1.645 và 1.659 điểm",
+        "Điểm 3 mã nổi bật giữ nguyên: PVT 4,0; FPT 4,0; FRT 3,5"
+      ],
+      "sections": [
+        {
+          "title": "Mốc theo dõi phiên 22/12",
+          "items": [
+            "Hỗ trợ: 1.600 và 1.585 điểm",
+            "Kháng cự: 1.645 và 1.659 điểm"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại (phiên 21/12): bán ròng 765,1 tỷ đồng trên HOSE",
+            "Tự doanh (phiên 21/12): mua ròng khoảng 29 tỷ đồng"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "HDB và TCB nằm trong các mã bị khối ngoại bán ròng lớn phiên 21/12 (theo VnEconomy)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VIC nằm trong các mã bị khối ngoại bán ròng lớn phiên 21/12 (theo VnEconomy)."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "PVT",
+          "note": "Điểm 4,0, giữ nguyên so với bản sáng"
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0, giữ nguyên so với bản sáng"
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,5, giữ nguyên so với bản sáng"
+        },
+        {
+          "ticker": "VIC",
+          "note": "Trong nhóm bị khối ngoại bán ròng lớn phiên 21/12"
+        },
+        {
+          "ticker": "HDB",
+          "note": "Trong nhóm bị khối ngoại bán ròng lớn phiên 21/12"
+        },
+        {
+          "ticker": "TCB",
+          "note": "Trong nhóm bị khối ngoại bán ròng lớn phiên 21/12"
+        }
+      ],
+      "action_items": [
+        "Theo dõi phản ứng tại hỗ trợ 1.600 và 1.585 điểm; thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư"
+      ],
+      "sources": [
+        "CafeF",
+        "VnEconomy"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-22",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
