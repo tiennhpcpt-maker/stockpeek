@@ -1,6 +1,126 @@
 {
   "items": [
     {
+      "date": "2026-12-22",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-22T08:04:19+07:00",
+      "title": "Bản tin sáng 22/12: VN-Index giảm phiên thứ 5 về 1.618,66, kịch bản cơ sở thận trọng",
+      "summary": "VN-Index đóng cửa phiên 21/12 tại 1.618,66 (-24,67; -1,50%), giảm 5 phiên liên tiếp nhưng giữ được ngưỡng tâm lý 1.600. Khối ngoại bán ròng 765,1 tỷ trên HOSE (chủ yếu VJC), tự doanh mua ròng nhẹ khoảng 29 tỷ. Khớp lệnh đạt 9.568 tỷ, cao hơn 1,8% so TB30, trong khi thỏa thuận chiếm 35% tổng giá trị. Kịch bản phiên 22/12 nghiêng về cơ sở thận trọng, rủi ro tiêu cực nếu thủng 1.600.",
+      "key_findings": [
+        "VN-Index đóng cửa thấp nhất kể từ 24/03, là phiên thứ 40 liên tiếp dưới MA50 (khoảng 1.700)",
+        "Khối ngoại bán ròng 765,1 tỷ (HOSE): bán VJC, HDB, TCB, VCB, BID; mua FPT, VNM, SSI, GEX, VHM, VIC",
+        "Tự doanh mua ròng khoảng 29 tỷ: khớp lệnh +190 tỷ, thỏa thuận -162 tỷ",
+        "Ba mã nổi bật theo chấm điểm: PVT 4,0; FPT 4,0; FRT 3,5 (dự bị VHM, MBB)",
+        "Hỗ trợ 1.600 và 1.585; kháng cự 1.645–1.659"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 22/12",
+          "items": [
+            "Tích cực: giữ 1.600, ngoại giảm bán ròng, cầu bắt đáy bluechips lan sang ngân hàng/bất động sản; hồi về 1.645–1.659",
+            "Cơ sở (nghiêng về): dao động hẹp 1.600–1.645, thanh khoản quanh trung bình, thỏa thuận chi phối",
+            "Tiêu cực: ngoại tiếp tục bán ròng mạnh ở VJC/ngân hàng, mất 1.600; thử 1.585 hoặc thấp hơn"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: -765,1 tỷ trên HOSE (TCBS/Vietcap); -761,3 tỷ ba sàn (CafeF); lũy kế năm -140.433,5 tỷ",
+            "Tự doanh: +29 tỷ; mua BWE +300 tỷ (thỏa thuận), MCH +189 tỷ; bán GMD -191 tỷ, EIB -146 tỷ",
+            "Trong nước (suy luận): khoảng +736 tỷ mua ròng, tính từ cân bằng dòng ròng HOSE, nguồn không công bố riêng",
+            "Thỏa thuận: 5.154,3 tỷ (35% tổng giá trị 14.722,4 tỷ), không phản ánh lực cầu khớp lệnh",
+            "Ngành hút/rút tiền: hút vào hàng không (VJC +3,62%), tiêu dùng (VNM +3,27%); rút khỏi ngân hàng, bất động sản, BĐS khu công nghiệp, xây dựng–vật liệu, vận tải–cảng biển, hóa chất–phân bón, chứng khoán"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ phiên 18/12: Dow +1,23%, S&P 500 +1,46%, Nasdaq +1,92%; phiên 21/12 chưa có số",
+            "20/12: Thượng viện Mỹ thông qua dự luật siết xuất khẩu chip AI sang Trung Quốc và một số nước, chuyển Hạ viện",
+            "Dầu 18/12: Brent +0,40% lên 90,02 USD; WTI -0,32% xuống 81,25 USD",
+            "Xuất nhập khẩu 2026 ước khoảng 1.255 tỷ USD; tỷ giá trung tâm 21/12 là 25.720; vàng SJC chiều 21/12: 131,5–135,5 triệu/lượng"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Chịu áp lực rút tiền trong phiên 21/12: VPB -4,3%, TCB -3,71%, BID -3,02%, VCB -3%. Khối ngoại bán ròng HDB khoảng 101 tỷ, TCB khoảng 100 tỷ, VCB khoảng 81 tỷ."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Ngành bị rút tiền: VHM -3,61%, DIG -5,51%, riêng VIC +0,21%. Khối ngoại mua ròng VHM và VIC, mỗi mã khoảng 35 tỷ."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Ngành giảm trong phiên 21/12 (SSI -1,1%). Ngoại mua ròng SSI 48,3 tỷ nhưng giá chưa xác nhận."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "Thuộc nhóm ngành bị rút tiền trong phiên 21/12."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "TCBS ra báo cáo ngành trước KQKD Q4/2026. Tự doanh mua ròng FRT khoảng 5,5 tỷ nhưng bán ròng MWG khoảng 58 tỷ."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Nhóm tiêu dùng hút tiền trong phiên giảm: VNM +3,27% và được ngoại mua ròng 100 tỷ. Tự doanh mua ròng MCH 189 tỷ."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "PVT",
+          "note": "Điểm 4,0; TCBS “Nắm giữ”. Ước LNTT 2026 đạt 3.000 tỷ (+81%), P/E forward khoảng 5,4x. Theo dõi VN-Index giữ 1.600 và ngoại quay lại mua; dừng nếu thủng 1.600 kèm ngoại bán ròng PVT."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0 (từ 3,5). Ngoại mua ròng 3 phiên khoảng 283 tỷ, riêng 21/12 là 113,6 tỷ. Theo dõi chuỗi mua và VN-Index vượt 1.645; dừng nếu ngoại đảo chiều."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,5 (từ 3,0). Tự doanh mua ròng khoảng 5,5 tỷ. Theo dõi giá giữ nền; dừng nếu bán lẻ bị ngoại bán ròng."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Dự bị, điểm 2,5 (từ 3,0). Ngoại mua ròng khoảng 35 tỷ nhưng giá -3,61%."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Dự bị, điểm 2,5 (từ 2,0). Tự doanh mua ròng 9,5 tỷ; giá -2,25%."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 1,5. Dòng ngoại tích cực (+48,3 tỷ) nhưng giá chưa xác nhận."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán ròng 101,4 tỷ ngày 21/12, áp lực bán còn liên tục."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Ngoại mua ròng khoảng 35 tỷ, tự doanh +10,6 tỷ, giá +0,21%, giữ giá tốt hơn VHM."
+        },
+        {
+          "ticker": "VCB",
+          "note": "UBCKNN nhận đủ hồ sơ chào bán riêng lẻ khoảng 357,7 triệu cổ phiếu, giá 49.815 đồng (khoảng 17.800 tỷ)."
+        }
+      ],
+      "action_items": [
+        "Quan sát hỗ trợ 1.600 và kháng cự 1.645–1.659; chưa mở vị thế mới khi chưa lấy lại MA5 khoảng 1.645 và ngoại còn bán ròng",
+        "PVT, FPT, FRT: chỉ cân nhắc khi VN-Index giữ 1.600 và dòng ngoại/tự doanh từng mã tiếp tục dương; dừng nếu thủng 1.600 kèm ngoại bán ròng mở rộng",
+        "Lưu ý ngoại bán ròng VJC và ngân hàng; sự kiện chốt cổ tức SHB (30/12), BCM (31/12), chào bán riêng lẻ của VCB; thỏa thuận lớn làm sai lệch thanh khoản",
+        "Tham khảo, không phải khuyến nghị đầu tư"
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-21",
       "session": "afternoon",
       "kind": "bulletin",
