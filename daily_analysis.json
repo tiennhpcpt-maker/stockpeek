@@ -2,6 +2,129 @@
   "items": [
     {
       "date": "2026-12-22",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-22T16:05:55+07:00",
+      "title": "Bản tin chiều 22/12: VN-Index dứt chuỗi 5 phiên giảm, khối ngoại mua ròng trở lại",
+      "summary": "VN-Index đóng cửa 1.619,59 (+0,93; +0,06%), chấm dứt chuỗi 5 phiên giảm sau khi có lúc xuống 1.593,94. Khối ngoại đảo chiều mua ròng khoảng 360 tỷ trên HOSE, nhưng thanh khoản khớp lệnh thấp hơn phiên trước và độ rộng vẫn lệch bán. Kịch bản phiên 23/12 nghiêng về Cơ sở: giằng co 1.600–1.625. Tự doanh chưa có số.",
+      "key_findings": [
+        "VN-Index 1.619,59 (+0,06%), hồi gần 26 điểm từ đáy ngày 1.593,94; độ rộng HOSE 142 tăng / 164 giảm / 64 đứng giá",
+        "Khối ngoại mua ròng khoảng 360 tỷ HOSE (phiên 21/12 bán ròng 765,1 tỷ), dẫn đầu là FPT, VPB, ACB, SSI",
+        "Tổng GTGD HOSE 13.849,2 tỷ, khớp lệnh 8.925,2 tỷ (-6,7% so phiên trước); một số nguồn ghi tổng 14.559 tỷ",
+        "Chứng khoán, công nghệ, bán lẻ hút tiền; dầu khí và hàng không bị rút",
+        "VN-Index vẫn dưới MA20 (~1.659) và MA50 (~1.700) theo số TCBS ngày 21/12"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 23/12",
+          "items": [
+            "Tích cực: giữ trên 1.600, ngoại tiếp tục mua ròng, thanh khoản cải thiện thì hồi lên 1.625–1.645",
+            "Cơ sở (nghiêng về): bắt đáy chưa đủ xác nhận, giằng co 1.600–1.625",
+            "Tiêu cực: thủng lại 1.600 và đáy 1.593, ngoại bán ròng trở lại thì test 1.580–1.585"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: +360 tỷ HOSE (+385 tỷ toàn thị trường); mua FPT +91,2 tỷ, VPB +80,8 tỷ, ACB +58 tỷ, SSI +53,2 tỷ; bán VIC -50,6 tỷ, CTG -21,8 tỷ, BSR -21,2 tỷ, VCI -18,5 tỷ",
+            "Tự doanh: chưa có số phiên 22/12",
+            "Trong nước (suy luận): bán ròng đối ứng khoảng 360 tỷ HOSE, gộp cả tự doanh",
+            "Thỏa thuận: khoảng 4.924 tỷ (các nguồn khác ghi 5.239 và 5.763 tỷ, không rõ phạm vi)",
+            "Ngành hút tiền: chứng khoán, công nghệ, bán lẻ; ngành rút tiền: dầu khí, hàng không"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Phố Wall phiên 18/12: Dow +1,23%, S&P 500 +1,46%, Nasdaq +1,92%; dầu Brent 90,02 USD",
+            "Thượng viện Mỹ thông qua dự luật siết xuất khẩu chip AI sang Trung Quốc (20/12)",
+            "Tỷ giá trung tâm 25.720 (21/12); vàng SJC 131,5–135,5 triệu đồng/lượng (21/12)",
+            "Xuất nhập khẩu 2026 ước 1.255 tỷ USD, nhập siêu khoảng 7 tỷ USD"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa: MBB +0,86%, VPB +0,79% trong khi BID -1,87%, LPB -1,67%. Khối ngoại mua VPB +80,8 tỷ, ACB +58 tỷ nhưng bán CTG -21,8 tỷ."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VIC, VHM về tham chiếu; khối ngoại bán ròng VIC 50,6 tỷ, đứng đầu chiều bán."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nhóm dẫn nhịp: BSI, FTS, TVS tăng trần, CTS +5,53%, VIX +1,74%, SSI +1,68%."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Hút tiền: PNJ +3,01%, FRT +0,82%, DMX và MWG tăng."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Bị rút tiền: BSR -3,99%, PVT -3,63%, cùng PVP, PLX giảm; cần chờ lực bán dừng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Khối ngoại mua ròng VNM khoảng 29 tỷ; MSN được mua ròng trở lại trong phiên 22/12 sau 5 phiên bị bán (tính đến 17/12)."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "Điểm 4,0. Ngoại mua ròng 91,2 tỷ (cao nhất), 9/10 phiên dương đến 17/12. Theo dõi VN-Index giữ 1.600; dừng nếu ngoại bán ròng liên tiếp hoặc thủng 1.585."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,5. KQKD tốt, nhóm bán lẻ hút tiền; rủi ro ngoại đang bán ròng. Dừng nếu giá mất hỗ trợ cùng nhóm."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 3,0 (giảm từ 4,0). LNTT 2026 ước 3.000 tỷ (+81%), P/E forward ~5,4x, TCBS khuyến nghị Nắm giữ; giá -3,63% cùng nhóm dầu khí."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 3,0 (dự bị). Ngoại mua ròng 80,8 tỷ, giá +0,79%; chưa có chuỗi mua ròng để xác nhận."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,5 (dự bị). Ngoại mua ròng 53,2 tỷ, giá +1,68%; theo dõi thêm tự doanh và ngoại."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán ròng mạnh: -338,0 tỷ trong 10 phiên đến 17/12, ngày 21/12 tiếp tục bán lớn."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Ngoại bán ròng 50,6 tỷ ngày 22/12, giá về tham chiếu."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Giá về tham chiếu; khối ngoại lẫn lộn, tổng 10 phiên đến 17/12 là -75,6 tỷ."
+        }
+      ],
+      "action_items": [
+        "Phiên 23/12 theo dõi ngưỡng 1.600: nếu giữ được kèm ngoại mua ròng thì xem xét FPT, FRT trong danh sách theo dõi; nếu thủng 1.593 thì tạm dừng mở vị thế mới, chờ 1.580–1.585",
+        "Chờ số tự doanh phiên 22/12 và chuỗi ngoại 18–22/12 theo mã để xác nhận FPT, SSI, VPB trước khi tăng tỷ trọng theo dõi",
+        "Lưu ý rủi ro: thanh khoản thấp, độ rộng lệch bán, VN-Index dưới MA20/MA50; dầu khí và hàng không chịu áp lực bán"
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư 21/12",
+        "SGGP",
+        "Dân Việt",
+        "VnBusiness",
+        "TNCK",
+        "CafeF",
+        "Tuổi Trẻ",
+        "VnEconomy",
+        "HDBS",
+        "Vietstock"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-22",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
