@@ -2,6 +2,134 @@
   "items": [
     {
       "date": "2026-12-23",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-23T16:06:14+07:00",
+      "title": "Bản tin chiều 23/12: VN-Index giảm 0,86% về 1.605,59, khối ngoại quay lại bán ròng",
+      "summary": "VN-Index đóng cửa 1.605,59 (-14,00; -0,86%), có lúc thủng 1.600 rồi thu hẹp đà giảm nhờ lực bắt đáy cuối phiên; HoSE có 87 mã tăng, 209 mã giảm, 63 đứng giá. Khối ngoại quay lại bán ròng khoảng 230 tỷ trên HoSE, khớp lệnh khoảng 7.050 tỷ, thấp hơn khoảng 24,6% so với bình quân 30 phiên; chưa có số tự doanh. Kịch bản phiên 24/12: cơ sở nghiêng tiêu cực nhẹ, vùng 1.594-1.600 là điểm quyết định.",
+      "key_findings": [
+        "Vùng đáy 1.594-1.600 bị thử thách phiên thứ hai liên tiếp (đáy phiên 22/12 là 1.593,94).",
+        "Khối ngoại bán tập trung vào HDB (-159 tỷ, khoảng 69% giá trị bán ròng HoSE), mua chọn lọc MBB, SHB, VRE, NVL, GAS.",
+        "Khớp lệnh khoảng 7.050 tỷ, giảm 19,9% so với phiên 22/12; thỏa thuận (suy luận) giảm 34%.",
+        "Bất động sản phân hóa: VHM -3,18%, BCM -2,66%, SZC -3,04% giảm sâu, trong khi VRE +3,62% và một số mã hồi cuối phiên.",
+        "23/12 là phiên cuối của 299 cổ phiếu trên HNX; các mã này tạm ngừng giao dịch 24-25/12 và giao dịch trên HoSE từ 28/12."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 24/12",
+          "items": [
+            "Tích cực: giữ trên 1.600 và hồi về 1.615-1.625 khi ngoại ngừng bán, khớp lệnh cải thiện.",
+            "Cơ sở (nghiêng tiêu cực nhẹ): rung lắc 1.594-1.615 với thanh khoản thấp trước Giáng sinh; chỉ số vẫn dưới MA5, MA10, MA20 và MA50 (số MA kế thừa ngày 22/12).",
+            "Tiêu cực: thủng 1.594 và thử thách vùng 1.578-1.586."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng khoảng 230 tỷ trên HoSE, 245 tỷ trên 3 sàn; 4 phiên có số gần nhất (17, 21, 22, 23/12) bán ròng tổng 1.382,1 tỷ.",
+            "Tự doanh: chưa có số phiên 23/12; phiên 22/12 mua ròng 114 tỷ.",
+            "Trong nước (suy luận): mua ròng khoảng 230 tỷ, gồm cả tự doanh.",
+            "Thỏa thuận: khoảng 3.800 tỷ (suy luận = tổng giá trị trừ khớp lệnh), phiên 22/12 là 5.758,2 tỷ.",
+            "Ngành hút/rút tiền: rút ở bất động sản trụ, ngân hàng, chứng khoán, dầu khí, thép; giữ/hút ở tiêu dùng và một số mã bất động sản được bắt đáy."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Phố Wall phiên 21/12: Dow Jones +0,45%, S&P 500 +0,66%, Nasdaq +0,52%; lợi suất trái phiếu Mỹ 10 năm 5,01%.",
+            "Phiên 21/12: dầu Brent 90,61 USD/thùng (+0,66%), vàng COMEX giảm 1,1% xuống 3.635,9 USD/ounce.",
+            "Tỷ giá trung tâm ngày 22/12 là 25.722 đồng/USD.",
+            "NHNN: tín dụng 2026 tăng 15,62%, định hướng giảm lãi suất và kiểm soát lạm phát 2027.",
+            "World Bank phê duyệt 2 khoản vay tổng 683,5 triệu USD (21/12)."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Nhóm bị bán trong phiên: EIB -2,36%, BID -2,11%, ACB -2,07%; ngoại bán mạnh HDB (159 tỷ) nhưng mua MBB (41 tỷ) và SHB (37 tỷ)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Phân hóa: VHM -3,18%, VIC -1,36% gây áp lực, trong khi VRE +3,62% và DXG, NVL hồi cuối phiên."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "BCM -2,66% và SZC -3,04%, giảm sâu trong phiên."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nhóm yếu: SSI -2,2%, TCX -2,91%, VPX -2,6%; cá biệt TVS +5,38%."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Nhóm giảm mạnh: BSR -3,42%, PVS -3,07%, PLX -2,62%, PVD -2,24%."
+        },
+        {
+          "name": "Thép",
+          "view": "Nhóm bị rút tiền, HPG giảm 2,82%."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Phân hóa: MWG, DGW hoàn thành kế hoạch doanh thu 2026 sau 11 tháng, FPT Retail lãi 9 tháng tăng hơn 111%, còn PNJ chịu áp lực thua lỗ."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Nhóm tiêu dùng giữ được tiền trong phiên giảm: SAB +3,31%, VNM +1,11%."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "4,0/6 điểm (không đổi). Lợi nhuận 9 tháng tăng hơn 111%; tự doanh mua ròng 22/12, chưa có số ngoại và giá 23/12. Dừng theo dõi nếu VN-Index đóng cửa dưới 1.594 hoặc có tin kết quả kinh doanh xấu."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5/6 điểm (giảm từ 4,0) do ngoại rời top 5 mua. Theo dõi ngoại mua ròng trở lại khi VN-Index giữ trên 1.600; dừng nếu ngoại bán ròng và VN-Index dưới 1.594."
+        },
+        {
+          "ticker": "MBB",
+          "note": "3,0/6 điểm (tăng từ 2,5), ngoại mua ròng khoảng 41 tỷ, cao nhất HoSE. Một phiên chưa thành chuỗi; dừng nếu ngoại đảo chiều bán ròng hoặc VN-Index dưới 1.594."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Dự bị, 3,0/6 điểm; nhóm dầu khí đang giảm."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Dự bị, 3,0/6 điểm; chưa có số ngoại phiên 23/12."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0/6 điểm, giá -3,18%; hoàn tất phát hành 9.000 tỷ trái phiếu 24 tháng, lãi 11,5%/năm."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,5/6 điểm (từ 2,5), giá -2,2% cùng nhóm chứng khoán yếu."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán ròng khoảng 159 tỷ, mạnh nhất HoSE (không chấm điểm)."
+        }
+      ],
+      "action_items": [
+        "Đầu phiên 24/12 theo dõi vùng 1.594-1.600: nếu thủng 1.594 và ngoại tiếp tục bán ròng thì tạm dừng mở vị thế mới, quan sát 1.578-1.586.",
+        "Nếu giữ trên 1.600 và ngoại chuyển sang mua ròng thì theo dõi nhịp hồi 1.615-1.625.",
+        "Danh sách theo dõi FRT, FPT, MBB: chỉ xem xét khi số cả phiên 24/12 xác nhận; không đuổi giá khi thanh khoản thấp. Tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "CafeF",
+        "Markettimes",
+        "Vietstock",
+        "Investing.com",
+        "TCBS",
+        "24HMoney"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-23",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
