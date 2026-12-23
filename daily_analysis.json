@@ -1,6 +1,130 @@
 {
   "items": [
     {
+      "date": "2026-12-23",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-23T08:06:13+07:00",
+      "title": "Bản tin sáng 23/12: VN-Index dứt chuỗi giảm, kịch bản cơ sở giằng co 1.600-1.640",
+      "summary": "VN-Index đóng cửa phiên 22/12 ở 1.619,59 (+0,93; +0,06%), chấm dứt chuỗi 5 phiên giảm sau khi có lúc thủng 1.600 (đáy 1.593,94). Khối ngoại mua ròng khoảng 360 tỷ trên HOSE và tự doanh mua ròng hơn 114 tỷ, nhưng khớp lệnh 8.800,8 tỷ thấp hơn 5,9% so với bình quân 30 phiên. Ba mã nổi bật: FPT 4,0; FRT 4,0; PVT 3,0. Kịch bản cơ sở phiên 23/12 là giằng co 1.600-1.640; dầu Brent tăng 3,6% lên 93,9 USD/thùng là yếu tố trái chiều.",
+      "key_findings": [
+        "Bắt đáy cuối phiên: VN-Index từ đáy 1.593,94 hồi lên 1.619,59 nhưng vẫn dưới MA5, MA10, MA20 và MA50 (phiên thứ 41 liên tiếp dưới MA50)",
+        "Khối ngoại đảo chiều mua ròng khoảng 360 tỷ HOSE (phiên trước bán ròng 765,1 tỷ), mới 1 phiên",
+        "Tự doanh mua ròng hơn 114 tỷ, phiên thứ 3 liên tiếp; mua mạnh HCM 363 tỷ, FRT 273,5 tỷ, MWG 147 tỷ; bán STB 636 tỷ",
+        "Tổng GTGD HOSE 14.559,0 tỷ (một số nguồn ghi 13.849,2 tỷ), trong đó thỏa thuận 5.758,2 tỷ, chiếm khoảng 39,5%",
+        "Brent tăng 3,6% lên 93,9 USD/thùng và lợi suất trái phiếu Mỹ 10 năm 5,01% (21/12) tạo áp lực vĩ mô"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 23/12",
+          "items": [
+            "Tích cực: giữ trên 1.600-1.610, ngoại và tự doanh tiếp tục mua ròng, khớp lệnh vượt bình quân 30 phiên (~9.350 tỷ) thì hồi lên 1.635-1.655",
+            "Cơ sở (nghiêng về): nến rút chân chưa đủ xác nhận đáy, độ rộng lệch bán, giằng co 1.600-1.640",
+            "Tiêu cực: thủng lại 1.600 và 1.594, ngoại quay lại bán ròng thì test 1.586 rồi 1.580-1.585",
+            "Hỗ trợ: 1.600; 1.594; 1.580-1.586. Kháng cự: 1.638-1.655; 1.660"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: +360,0 tỷ HOSE ngày 22/12 (21/12: -765,1 tỷ); mua FPT 91,2 tỷ, VPB 80,8 tỷ, ACB 58 tỷ, SSI 53,2 tỷ; bán VIC 50,6 tỷ, CTG 21,8 tỷ, BSR 21,2 tỷ",
+            "Tự doanh: +114 tỷ (21/12: +29 tỷ); mua HCM, FRT, MWG, TCB; bán STB 636 tỷ, VPX 216 tỷ",
+            "Trong nước (suy luận): khoảng -474 tỷ, là phần đối ứng của khối ngoại và tự doanh, sai số có thể lớn",
+            "Thỏa thuận: 5.758,2 tỷ (21/12: 5.154,3 tỷ); tăng trong khi khớp lệnh giảm, chất lượng thanh khoản thấp hơn",
+            "Ngành hút/rút tiền: hút vào chứng khoán, công nghệ, bán lẻ; rút khỏi dầu khí, hàng không, thép",
+            "Đánh giá: đồng thuận một phần, ngoại lũy kế 5 phiên gần nhất vẫn âm"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ phiên 21/12: Dow Jones +0,45% lên 49.799,83; S&P 500 +0,66% lên 7.349,16; Nasdaq +0,52% lên 25.017,28. Chưa có số phiên 22/12",
+            "Brent +3,6% lên 93,9 USD/thùng do căng thẳng Trung Đông; vàng thế giới 3.600,5 USD/ounce; vàng miếng SJC bán ra 134,5 triệu/lượng",
+            "Tỷ giá trung tâm 25.722 (+2); USD Vietcombank 25.900-26.280",
+            "WB phê duyệt hai khoản vay 683,5 triệu USD, trong đó 500 triệu USD hỗ trợ cải cách",
+            "Gần 300 doanh nghiệp tạm ngừng giao dịch 24-25/12 và giao dịch trên HoSE từ 28/12 (theo tóm tắt CafeF), có thể ảnh hưởng thanh khoản"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa: MBB +0,86%, VPB +0,79% trong khi BID -1,87%. Khối ngoại mua VPB 80,8 tỷ, ACB 58 tỷ; tự doanh bán STB 636 tỷ."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VIC, VHM về tham chiếu; khối ngoại bán ròng VIC 50,6 tỷ. VHM phát hành xong 9.000 tỷ trái phiếu riêng lẻ."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nhóm hút tiền và dẫn nhịp: CTS +5,53%, VIX +1,74%, SSI +1,68%; BSI, FTS, TVS tăng trần. Tự doanh mua HCM 363 tỷ."
+        },
+        {
+          "name": "Thép",
+          "view": "Nằm trong nhóm bị rút tiền phiên 22/12; dòng ngoại ở HPG lẫn lộn, lũy kế 10 phiên đến 17/12 vẫn dương 226,9 tỷ."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Hút tiền: PNJ +3,01%, MWG +1,04%, FRT +0,82%; tự doanh mua ròng FRT 273,5 tỷ và MWG 147 tỷ."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Bị bán mạnh ngày 22/12 (BSR -3,99%, PVT -3,63%); Brent tăng 3,6% sáng 23/12 có thể hỗ trợ tâm lý."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "4,0 điểm: ngoại mua 91,2 tỷ (22/12) và 114 tỷ (21/12), giá 47.800 (+1,59%), tin SBI Holdings muốn hợp tác bán dẫn và trung tâm dữ liệu. Dừng theo dõi nếu ngoại bán ròng liên tiếp hoặc VN-Index thủng 1.585."
+        },
+        {
+          "ticker": "FRT",
+          "note": "4,0 điểm (tăng từ 3,5): tự doanh mua ròng 273,5 tỷ, kết quả kinh doanh tốt. Rủi ro: ngoại bán ròng nhẹ, mới 1 phiên, giá 148.000 sát vùng cao."
+        },
+        {
+          "ticker": "PVT",
+          "note": "3,0 điểm: lợi nhuận trước thuế 2026 ước khoảng 3.000 tỷ (+81%), P/E forward khoảng 5,4x. Giá -3,63%; theo dõi ngoại mua trở lại theo giá dầu."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Dự bị 3,0 điểm: ngoại mua 80,8 tỷ, giá 19.050 (+0,79%); chưa có chuỗi mua của khối ngoại."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Dự bị 2,5 điểm: ngoại mua 53,2 tỷ, giá +1,68%, nhóm chứng khoán hút tiền."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Dự bị 2,5 điểm: giá +0,86%, tự doanh mua 9,5 tỷ (21/12); chưa có số khối ngoại."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Ngoại bán ròng 50,6 tỷ ngày 22/12; giá 243.500 đứng tham chiếu."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán ròng 102 tỷ ngày 21/12; giá 20.200 (-0,25%); HoSE nhận hồ sơ niêm yết công ty con Chứng khoán HD."
+        }
+      ],
+      "action_items": [
+        "Theo dõi ngưỡng 1.600-1.610 đầu phiên; nếu giữ được, ngoại và tự doanh tiếp tục mua ròng, khớp lệnh vượt ~9.350 tỷ thì cân nhắc đưa FPT, FRT vào diện theo dõi tích cực",
+        "Nếu thủng 1.594, tạm dừng mở vị thế mới và chờ vùng 1.580-1.586",
+        "Đối chiếu số còn thiếu ở bản trưa; chưa nên tăng tỷ trọng theo dõi dựa trên số một phiên",
+        "Canh rủi ro: giá dầu, lợi suất Mỹ, khớp lệnh thấp, VN-Index dưới MA20/MA50, dầu khí và hàng không biến động mạnh"
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF",
+        "Vietstock",
+        "SGGP",
+        "VnBusiness",
+        "Tin nhanh Chứng khoán",
+        "HTV/Kafi"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-22",
       "session": "afternoon",
       "kind": "bulletin",
