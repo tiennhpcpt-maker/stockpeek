@@ -2,6 +2,110 @@
   "items": [
     {
       "date": "2026-12-23",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-23T13:03:04+07:00",
+      "title": "Bản tin trưa 23/12: VN-Index chốt sáng 1.607,08 điểm, ngoại quay lại bán ròng",
+      "summary": "Chốt phiên sáng 23/12, VN-Index đạt 1.607,08 điểm (-12,51; -0,77%), HOSE có 76 mã tăng và 221 mã giảm. Khối ngoại bán ròng khoảng 138,6 tỷ tính đến 10h30, sau phiên mua ròng khoảng 360 tỷ hôm qua; thanh khoản giảm 22-25% so với sáng hôm trước. Kịch bản chiều nghiêng về giằng co, có rủi ro test lại vùng 1.594-1.600. Phiên sáng không quét lại dòng tiền ngoại theo chuỗi và chưa có số tự doanh.",
+      "key_findings": [
+        "VN-Index lùi dưới 1.610, cách đáy 22/12 (1.593,94) khoảng 13 điểm",
+        "Ngoại bán ròng khoảng 138,6 tỷ tính đến 10h30, làm gián đoạn tín hiệu đảo chiều của hôm qua",
+        "Thanh khoản sáng giảm 22-25%; tổng giá trị giao dịch 3.295,3 tỷ, trong đó thỏa thuận 1.090,7 tỷ",
+        "Phân hóa: HNX-Index +1,68% (248,34), UPCoM +0,70%",
+        "Điểm mã nổi bật giữ nguyên bản sáng: FPT 4,0; FRT 4,0; PVT 3,0"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 23/12",
+          "items": [
+            "Tích cực: giữ trên 1.600 và hồi về 1.615-1.620 khi ngoại ngừng bán",
+            "Cơ sở (nghiêng về): dao động 1.595-1.612",
+            "Tiêu cực: thủng 1.594 và test 1.580-1.586"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 138,63 tỷ lúc 10h30; bán VCB, PNJ, HPG, BSR, VHM; mua SHB 26,82 tỷ",
+            "Tự doanh: chưa có số phiên sáng",
+            "Thỏa thuận: 1.090,7 tỷ (42 triệu cổ phiếu)",
+            "Khớp lệnh (suy luận): khoảng 2.204,6 tỷ, nếu tổng 3.295,3 tỷ đã gồm thỏa thuận; không so thẳng với trung bình cả ngày",
+            "Ngành hút/rút tiền: ngân hàng, bất động sản, thực phẩm - đồ uống dẫn đầu thanh khoản lúc 10h30"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Nằm trong nhóm dẫn thanh khoản nhưng gây áp lực: BID -1,9%, CTG -1,4%, VCB -1%. Khối ngoại bán VCB, mua SHB 26,82 tỷ."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Dẫn thanh khoản cùng ngân hàng; VRE -1,8%, VHM -1,3%, VIC -0,8%."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Chưa có diễn biến chung của ngành; TCX giảm 1,7% trong rổ VN30, SSI giữ điểm 2,5 ở danh sách dự bị."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "GAS giảm 2% và BSR bị khối ngoại bán; PVT vẫn thuộc nhóm mã nổi bật với 3,0 điểm."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG nằm trong nhóm bị khối ngoại bán ròng tính đến 10h30."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT giữ 4,0 điểm; PNJ nằm trong nhóm bị khối ngoại bán ròng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Thuộc nhóm dẫn thanh khoản lúc 10h30; bản tin chưa có số liệu giá riêng của ngành."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "4,0 điểm, mã nổi bật; giữ nguyên so với bản sáng do chưa có số mới."
+        },
+        {
+          "ticker": "FRT",
+          "note": "4,0 điểm, mã nổi bật; giữ nguyên so với bản sáng."
+        },
+        {
+          "ticker": "PVT",
+          "note": "3,0 điểm, mã nổi bật; giữ nguyên so với bản sáng."
+        },
+        {
+          "ticker": "VPB",
+          "note": "3,0 điểm, dự bị."
+        },
+        {
+          "ticker": "SSI",
+          "note": "2,5 điểm, dự bị."
+        },
+        {
+          "ticker": "MBB",
+          "note": "2,5 điểm, dự bị."
+        }
+      ],
+      "action_items": [
+        "Theo dõi vùng 1.594-1.600 đầu phiên chiều; thủng 1.594 thì tạm dừng mở vị thế mới",
+        "Ghi nhận ngoại bán ròng sáng nay làm gián đoạn tín hiệu đảo chiều; chờ 2-3 phiên xác nhận",
+        "Đối chiếu số cả phiên ở bản chiều (ngoại, tự doanh, khớp lệnh/thỏa thuận)"
+      ],
+      "sources": [
+        "Tin nhanh chứng khoán (TNCK)",
+        "Vietstock",
+        "Investing",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-23",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
