@@ -10,9 +10,9 @@ Quy trình này có nhiều bước con người dễ quên hoặc làm sai th�
 ## Bối cảnh cần biết trước khi chạy
 
 - **Render KHÔNG tự deploy khi có commit mới.** Repo kết nối kiểu "Public Git Repository" (không phải GitHub App tích hợp), nên push code xong vẫn phải tự vào dashboard bấm Manual Deploy. Đừng báo "đã deploy xong" chỉ vì đã push — phải thực sự bấm nút và đợi build.
-- **Remote hay có commit mới không phải do bạn tạo ra.** Repo này có 2 GitHub Actions chạy nền: cập nhật `market_overview.json` 2 lần/ngày (workflow tự commit), và ping keep-alive mỗi 10 phút (không commit). Vì vậy trước khi push luôn phải fetch + rebase, nếu không sẽ bị `remote rejected`.
+- **Remote hay có commit mới không phải do bạn tạo ra.** Server và các tác vụ cloud tự commit bản tin, báo cáo ngày, báo cáo tuần nhiều lần mỗi ngày. Vì vậy trước khi push luôn phải fetch + rebase, nếu không sẽ bị `remote rejected`.
 - **Không tự nhập mật khẩu Render/GitHub hộ người dùng.** Nếu tab trình duyệt bị đăng xuất, dừng lại và nhờ người dùng tự đăng nhập rồi báo lại — đây là giới hạn an toàn, không phải lỗi cần khắc phục bằng cách khác.
-- **`.github/workflows/*.yml` không push được bằng git thường** — PAT lưu trên Render thiếu quyền `workflow`. Nếu thay đổi có đụng đến file trong thư mục này, phải tạo/sửa qua giao diện web GitHub (xem `.claude/docs/architecture.md` nếu cần thêm chi tiết).
+- **`.github/workflows/*.yml` không push được bằng git thường** — GitHub App không có quyền `workflow`. Nếu thay đổi có đụng đến file trong thư mục này, phải tạo/sửa qua giao diện web GitHub (xem `.claude/docs/architecture.md` nếu cần thêm chi tiết).
 
 ## Các bước
 
@@ -34,7 +34,7 @@ Xem lại diff, viết commit message tiếng Việt ngắn gọn nêu rõ "vì 
 git fetch origin && git log origin/main --oneline -3
 ```
 
-Nếu `origin/main` có commit mới không nằm trong lịch sử local (thường là "Tu dong cap nhat nhan dinh thi truong ..."):
+Nếu `origin/main` có commit mới không nằm trong lịch sử local (thường là "Bản tin từ routine cloud ...", "Báo cáo hàng ngày ..."):
 
 ```bash
 git pull --rebase origin main
@@ -60,17 +60,11 @@ Không dùng `--force` trong quy trình này — nếu push bị reject vì lý 
 
 ### 6. Đợi build xong
 
-Build thường mất 60-90 giây. Dùng `ScheduleWakeup` (khoảng 90 giây) thay vì tự chờ block trong turn — kèm prompt mô tả rõ cần kiểm tra gì khi tỉnh dậy (deploy đã Live chưa, cần verify gì trên production).
-
-Khi tỉnh dậy, vào lại trang service, xác nhận trạng thái chuyển thành **Live** với đúng commit hash vừa push. Nếu vẫn "Building" quá lâu (>3 phút), kiểm tra log build xem có lỗi không trước khi báo người dùng.
+Build thường mất 60-90 giây. Đợi khoảng 90 giây rồi vào lại trang service, xác nhận trạng thái chuyển thành **Live** với đúng commit hash vừa push. Nếu vẫn "Building" quá lâu (>3 phút), kiểm tra log build xem có lỗi không trước khi báo người dùng.
 
 ### 7. Xác nhận trên production thật
 
-```
-mcp__Claude_Browser__navigate → https://stockpeek.onrender.com, force: true
-```
-
-**Luôn force reload** — trình duyệt hay cache bản HTML/JS cũ, khiến trang trông như "chưa deploy" dù thực ra đã lên rồi. Kiểm tra đúng phần vừa thay đổi (chụp ảnh hoặc đọc DOM/console tuỳ loại thay đổi), không chỉ nhìn trang load được là đủ.
+Mở `https://stockpeek.onrender.com` bằng công cụ trình duyệt đang có và **luôn force reload** — trình duyệt hay cache bản HTML/JS cũ, khiến trang trông như "chưa deploy" dù thực ra đã lên rồi. Kiểm tra đúng phần vừa thay đổi (chụp ảnh hoặc đọc DOM/console tuỳ loại thay đổi), không chỉ nhìn trang load được là đủ.
 
 ### 8. Báo kết quả
 

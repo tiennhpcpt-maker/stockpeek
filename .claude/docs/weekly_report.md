@@ -7,10 +7,10 @@
 
 ## Quy trình đăng một tuần mới (đọc trước khi trả lời "sao web chưa có")
 **Tự động hoàn toàn** (không ai thả file):
-1. Routine cloud "Cập nhật dòng tiền ngành + Excel tuần" (thứ Bảy 8:06) cập nhật file Drive `BaoCao_ChungKhoan_TheoDoi.xlsx` (id trong SKILL.md của tác vụ, không ghi ở đây vì repo công khai).
-2. Tác vụ launchd `stockpeek-phan-tich-ngay` (`~/Claude/Scheduled/`, `run.sh`; T2–T6 14:20, 17:20, 19:20 và thứ Bảy 10:30) chạy bước 6 của SKILL.md: hỏi `modifiedTime` của file Drive, mới hơn tuần đã đăng thì đọc sheet, dựng báo cáo tuần mới (khôi phục dấu tiếng Việt, `partial: true`) rồi chạy `scripts/publish_weekly_report.py`.
+1. Tác vụ cloud "Dòng tiền ngành + Excel + đăng tab Tuần stockPeek" (thứ Bảy 11:00, từ 14/12/2026) cập nhật Google Sheet theo dõi trên Drive (id nằm trong tác vụ, không ghi ở đây vì repo công khai), dựng báo cáo tuần rồi tự chạy `scripts/publish_weekly_report.py`.
+2. Đường cũ trên máy Mac: tác vụ launchd `stockpeek-phan-tich-ngay` (`~/Claude/Scheduled/`, `run.sh`; T2–T6 14:20, 17:20, 19:20 và thứ Bảy 10:30) chạy bước 6 của SKILL.md: hỏi `modifiedTime` của file Drive, mới hơn tuần đã đăng thì đọc sheet, dựng báo cáo tuần mới (khôi phục dấu tiếng Việt, `partial: true`) rồi chạy `scripts/publish_weekly_report.py`. Tuần đã có trong `weekly_reports.json` thì không đăng lại.
 3. Script kiểm tra schema → commit chỉ `weekly_reports.json` → push → hỏi API trang thật tới khi thấy tuần mới. In "ĐÃ LÊN WEB" mới tính là xong; báo lỗi thì đọc thông báo, đừng báo "đã đăng".
-4. Log: `~/Library/Logs/stockpeek-baocao.log`.
+4. Log của đường Mac: `~/Library/Logs/stockpeek-baocao.log`.
 
 **Thủ công khi cần** (báo cáo tuần đầy đủ có số liệu từng ngày như W45): lưu `weekly_report_YYYY-Www.json` vào `~/Claude/Inbox/` (tự được đăng ở lần chạy kế, `run.sh` chạy `publish_weekly_report.py --scan` không dùng token) hoặc nói Claude "đăng báo cáo tuần" để chạy `python3 scripts/publish_weekly_report.py <file>`.
 
@@ -25,7 +25,7 @@ Quy tắc chung để khỏi nhầm "đã push" với "đã lên web":
 - Tab **📋 Báo cáo** có 2 chế độ: "Hàng ngày" và "📅 Tuần" (`setReportMode`, nhớ lựa chọn trong localStorage). Dựng trong `renderWeekly()` ở `public/app.js`; mọi chuỗi đều qua `escapeHtml`.
 
 ## Đọc lại trong tác vụ "dòng tiền ngành + Excel"
-Tác vụ này là skill `phan-tich-tin-chung-khoan` (ghi `BaoCao_ChungKhoan_TheoDoi`: Bao_Cao_Ngay, Co_Phieu_KN, Dong_Tien_Nganh). Skill do Anthropic quản lý nên không sửa SKILL.md; thay vào đó có bộ đổi định dạng:
+Tác vụ này dùng skill `phan-tich-tin-chung-khoan` (ghi `BaoCao_ChungKhoan_TheoDoi`: Bao_Cao_Ngay, Co_Phieu_KN, Dong_Tien_Nganh). Khi cần đưa một tuần đã có trong repo vào sheet, dùng bộ đổi định dạng:
 
 ```bash
 python3 scripts/weekly_to_sheet.py            # tuần mới nhất, từ file trong repo
