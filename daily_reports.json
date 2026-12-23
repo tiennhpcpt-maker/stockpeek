@@ -2,6 +2,319 @@
   "items": [
     {
       "date": "2026-12-23",
+      "session": "afternoon",
+      "generated_at": "2026-12-23T16:00:00+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
+      "hot_news": [
+        {
+          "title": "Blog chứng khoán: Lực cản nặng dần",
+          "link": "https://vneconomy.vn/blog-chung-khoan-luc-can-nang-dan.htm",
+          "pubDate": "Tue, 22 Dec 2026 09:20:48 GMT",
+          "sourceCount": 4,
+          "sources": [
+            "VnEconomy"
+          ]
+        },
+        {
+          "title": "Chủ tịch Nam Long muốn mua thêm 1 triệu cổ phiếu",
+          "link": "http://vietstock.vn/2026/12/chu-tich-nam-long-muon-mua-them-1-trieu-co-phieu-739-1526620.htm",
+          "pubDate": "Wed, 23 Dec 2026 14:22:21 +0700",
+          "sourceCount": 3,
+          "sources": [
+            "Vietstock",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
+          "link": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
+          "pubDate": "Wed, 23 Dec 2026 15:25:03 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
+          "link": "https://stockbiz.vn/tin-tuc/chung-khoan-ruc-lua-phien-2312-vn-index-mat-14-diem-thanh-khoan-xuong-day/43269413",
+          "pubDate": "Wed, 23 Dec 2026 08:20:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "MarketTimes Chứng khoán",
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "Gần 300 cổ phiếu “chuyển nhà” sang HOSE, mở ra cơ hội đón dòng vốn quỹ",
+          "link": "https://stockbiz.vn/tin-tuc/gan-300-co-phieu-chuyen-nha-sang-hose-mo-ra-co-hoi-don-dong-von-quy/43263071",
+          "pubDate": "Wed, 23 Dec 2026 06:10:00 GMT",
+          "sourceCount": 2,
+          "sources": [
+            "Stockbiz Thị trường"
+          ]
+        },
+        {
+          "title": "FLC đứng đầu danh sách 134 đơn vị nợ thuế hơn 2.000 tỷ đồng tại Quảng Trị",
+          "link": "https://dantri.com.vn/kinh-doanh/flc-dung-dau-danh-sach-134-don-vi-no-thue-hon-2000-ty-dong-tai-quang-tri-20261223092038457.htm",
+          "pubDate": "Wed, 23 Dec 2026 12:49:24 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Dân Trí Kinh doanh",
+            "VnExpress Kinh doanh"
+          ]
+        },
+        {
+          "title": "Toàn bộ cổ phiếu trên HNX giao dịch ngày cuối cùng vào 23.12 trước khi sang HOSE",
+          "link": "https://thanhnien.vn/toan-bo-co-phieu-tren-hnx-giao-dich-ngay-cuoi-cung-vao-2312-truoc-khi-sang-hose-185261204163439353.htm",
+          "pubDate": "Wed, 23 Dec 26 11:45:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Thanh Niên Chứng khoán"
+          ]
+        },
+        {
+          "title": "Không chỉ cổ phiếu: Tài khoản Chứng khoán Shinhan còn đầu tư được những gì?",
+          "link": "https://thanhnien.vn/khong-chi-co-phieu-tai-khoan-chung-khoan-shinhan-con-dau-tu-duoc-nhung-gi-185261222150330831.htm",
+          "pubDate": "Wed, 23 Dec 26 08:00:00 +0700",
+          "sourceCount": 2,
+          "sources": [
+            "Thanh Niên Chứng khoán",
+            "Tuổi Trẻ Chứng khoán"
+          ]
+        }
+      ],
+      "mentioned_tickers": [],
+      "title": "Báo cáo cuối phiên 23/12",
+      "market": {
+        "indices": [
+          {
+            "name": "VN-INDEX",
+            "value": 1605.59,
+            "change": -14.0,
+            "changePct": -0.86,
+            "tradingValue": 10845.82,
+            "foreignNet": null
+          },
+          {
+            "name": "VN30-INDEX",
+            "value": 1700.28,
+            "change": -11.79,
+            "changePct": -0.69,
+            "tradingValue": 6024.53,
+            "foreignNet": null
+          },
+          {
+            "name": "HNX-INDEX",
+            "value": 245.72,
+            "change": 1.48,
+            "changePct": 0.61,
+            "tradingValue": 606.9,
+            "foreignNet": null
+          },
+          {
+            "name": "UPCOM",
+            "value": 120.21,
+            "change": 0.82,
+            "changePct": 0.69,
+            "tradingValue": 804.19,
+            "foreignNet": null
+          }
+        ],
+        "sectors": [
+          {
+            "name": "Thực phẩm - Đồ uống",
+            "avgChangePct": 1.47,
+            "up": 2,
+            "down": 0,
+            "total": 3,
+            "leader": {
+              "ticker": "SAB",
+              "changePct": 3.31
+            }
+          },
+          {
+            "name": "Bất động sản",
+            "avgChangePct": 0.25,
+            "up": 3,
+            "down": 3,
+            "total": 6,
+            "leader": {
+              "ticker": "VRE",
+              "changePct": 3.62
+            }
+          },
+          {
+            "name": "Ngân hàng",
+            "avgChangePct": -0.98,
+            "up": 1,
+            "down": 7,
+            "total": 8,
+            "leader": {
+              "ticker": "MBB",
+              "changePct": 0.57
+            }
+          },
+          {
+            "name": "Bất động sản khu công nghiệp",
+            "avgChangePct": -1.43,
+            "up": 0,
+            "down": 2,
+            "total": 4,
+            "leader": {
+              "ticker": "IDC",
+              "changePct": 0.0
+            }
+          },
+          {
+            "name": "Chứng khoán",
+            "avgChangePct": -1.55,
+            "up": 1,
+            "down": 5,
+            "total": 6,
+            "leader": {
+              "ticker": "HCM",
+              "changePct": 0.23
+            }
+          },
+          {
+            "name": "Dầu khí",
+            "avgChangePct": -1.6,
+            "up": 1,
+            "down": 3,
+            "total": 4,
+            "leader": {
+              "ticker": "GAS",
+              "changePct": 1.41
+            }
+          },
+          {
+            "name": "Thép",
+            "avgChangePct": -1.82,
+            "up": 0,
+            "down": 3,
+            "total": 3,
+            "leader": {
+              "ticker": "HSG",
+              "changePct": -1.3
+            }
+          },
+          {
+            "name": "Bán lẻ",
+            "avgChangePct": -2.34,
+            "up": 0,
+            "down": 4,
+            "total": 4,
+            "leader": {
+              "ticker": "MWG",
+              "changePct": -0.74
+            }
+          }
+        ],
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "VRE",
+              "last": 22900,
+              "changePct": 3.62,
+              "volume": 423960
+            },
+            {
+              "ticker": "SAB",
+              "last": 45300,
+              "changePct": 3.31,
+              "volume": 143370
+            },
+            {
+              "ticker": "DXG",
+              "last": 9660,
+              "changePct": 1.9,
+              "volume": 1357970
+            },
+            {
+              "ticker": "GAS",
+              "last": 71700,
+              "changePct": 1.41,
+              "volume": 83900
+            },
+            {
+              "ticker": "VNM",
+              "last": 54500,
+              "changePct": 1.11,
+              "volume": 247080
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "PNJ",
+              "last": 12750,
+              "changePct": -6.93,
+              "volume": 748100
+            },
+            {
+              "ticker": "VHM",
+              "last": 51700,
+              "changePct": -3.18,
+              "volume": 467620
+            },
+            {
+              "ticker": "PVS",
+              "last": 25300,
+              "changePct": -3.07,
+              "volume": 283500
+            },
+            {
+              "ticker": "SZC",
+              "last": 17550,
+              "changePct": -3.04,
+              "volume": 27680
+            },
+            {
+              "ticker": "MBS",
+              "last": 14100,
+              "changePct": -2.76,
+              "volume": 146360
+            }
+          ],
+          "volume": [
+            {
+              "ticker": "HPG",
+              "last": 18900,
+              "changePct": -1.82,
+              "volume": 1556820
+            },
+            {
+              "ticker": "DXG",
+              "last": 9660,
+              "changePct": 1.9,
+              "volume": 1357970
+            },
+            {
+              "ticker": "VIX",
+              "last": 11450,
+              "changePct": -2.14,
+              "volume": 1229040
+            },
+            {
+              "ticker": "VPB",
+              "last": 18900,
+              "changePct": -0.79,
+              "volume": 962610
+            },
+            {
+              "ticker": "SSI",
+              "last": 17800,
+              "changePct": -2.2,
+              "volume": 904520
+            }
+          ]
+        },
+        "summary": "VN-Index giảm 14,00 điểm (-0,86%) phiên 23/12, đạt 1.605,59 điểm, giá trị giao dịch 10.845,82 tỷ đồng. Nhóm ngành mạnh nhất: Thực phẩm - Đồ uống (bình quân 1,47%, 2/3 mã tăng); yếu nhất: Bán lẻ (-2,34%). Tăng mạnh: VRE (+3,62%), SAB (+3,31%), DXG (+1,90%). Giảm mạnh: PNJ (-6,93%), VHM (-3,18%), PVS (-3,07%)."
+      },
+      "summary": "VN-Index giảm 14,00 điểm (-0,86%) phiên 23/12, đạt 1.605,59 điểm, giá trị giao dịch 10.845,82 tỷ đồng. Nhóm ngành mạnh nhất: Thực phẩm - Đồ uống (bình quân 1,47%, 2/3 mã tăng); yếu nhất: Bán lẻ (-2,34%). Tăng mạnh: VRE (+3,62%), SAB (+3,31%), DXG (+1,90%). Giảm mạnh: PNJ (-6,93%), VHM (-3,18%), PVS (-3,07%). Tin được nhiều nguồn đưa nhất: \"Blog chứng khoán: Lực cản nặng dần\" (4 nguồn)."
+    },
+    {
+      "date": "2026-12-23",
       "session": "morning",
       "generated_at": "2026-12-23T08:30:06+07:00",
       "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
@@ -18433,324 +18746,6 @@
       },
       "market_from": "2026-11-11",
       "summary": "Phiên trước: VN-Index tăng 3,83 điểm (0,22%) phiên 11/11, đạt 1.746,90 điểm, giá trị giao dịch 13.844,23 tỷ đồng. Nhóm ngành mạnh nhất: Thép (bình quân 1,17%, 3/3 mã tăng); yếu nhất: Thực phẩm - Đồ uống (-0,56%). Tăng mạnh: GAS (+1,78%), NKG (+1,65%), HSG (+1,38%). Giảm mạnh: NVL (-2,76%), PVD (-2,10%), STB (-1,72%). Tin được nhiều nguồn đưa nhất: \"7 cổ phiếu Việt được thêm vào rổ MSCI Frontier Markets Small Cap Index\" (4 nguồn)."
-    },
-    {
-      "date": "2026-11-11",
-      "session": "afternoon",
-      "generated_at": "2026-11-11T16:00:31+07:00",
-      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức và báo cáo phân tích thị trường, không phải khuyến nghị đầu tư. Nhà đầu tư cần tự nghiên cứu thêm và cân nhắc kỹ trước khi ra quyết định.",
-      "hot_news": [
-        {
-          "title": "Quỹ ETF ngoại xả ròng mạnh sau 2 tuần im tiếng",
-          "link": "https://24hmoney.vn/news/quy-etf-ngoai-xa-rong-manh-sau-2-tuan-im-tieng-c1a2857222.html",
-          "pubDate": "Wed, 11 Nov 2026 15:53:33 +0700",
-          "sourceCount": 2,
-          "sources": [
-            "24hMoney",
-            "Vietstock"
-          ]
-        },
-        {
-          "title": "Chứng khoán Việt Nam sẽ nghỉ giao dịch một ngày trong tháng 11",
-          "link": "https://stockbiz.vn/tin-tuc/chung-khoan-viet-nam-se-nghi-giao-dich-mot-ngay-trong-thang-11/42738587",
-          "pubDate": "Wed, 11 Nov 2026 08:35:00 GMT",
-          "sourceCount": 2,
-          "sources": [
-            "MarketTimes Chứng khoán",
-            "Stockbiz Thị trường"
-          ]
-        },
-        {
-          "title": "CEO Novaland bán lượng cổ phiếu bằng 72% số có từ ESOP, ước thu trăm tỷ đồng",
-          "link": "https://24hmoney.vn/news/ceo-novaland-ban-luong-co-phieu-bang-72-so-co-tu-esop-uoc-thu-tram-ty-dong-c1a2857134.html",
-          "pubDate": "Wed, 11 Nov 2026 14:56:09 +0700",
-          "sourceCount": 2,
-          "sources": [
-            "24hMoney",
-            "Vietstock"
-          ]
-        },
-        {
-          "title": "Biến động sở hữu cổ đông lớn, PIT tăng trần liên tiếp",
-          "link": "http://vietstock.vn/2026/11/bien-dong-so-huu-co-dong-lon-pit-tang-tran-lien-tiep-830-1513730.htm",
-          "pubDate": "Wed, 11 Nov 2026 14:27:11 +0700",
-          "sourceCount": 2,
-          "sources": [
-            "Vietstock"
-          ]
-        },
-        {
-          "title": "Nhóm quỹ Dragon Capital mua 5 triệu cổ phiếu, trở lại ghế cổ đông lớn DXG",
-          "link": "http://vietstock.vn/2026/11/nhom-quy-dragon-capital-mua-5-trieu-co-phieu-tro-lai-ghe-co-dong-lon-dxg-739-1513705.htm",
-          "pubDate": "Wed, 11 Nov 2026 14:06:06 +0700",
-          "sourceCount": 2,
-          "sources": [
-            "Vietstock"
-          ]
-        },
-        {
-          "title": "Lãi suất trái phiếu bất động sản tối thiểu lên 12 - 12,5%/năm, doanh nghiệp địa ốc đang khát vốn?",
-          "link": "https://stockbiz.vn/tin-tuc/lai-suat-trai-phieu-bat-dong-san-toi-thieu-len-12---125nam-doanh-nghiep-dia-oc-dang-khat-von/42733487",
-          "pubDate": "Wed, 11 Nov 2026 06:08:00 GMT",
-          "sourceCount": 2,
-          "sources": [
-            "MarketTimes Chứng khoán",
-            "Stockbiz Thị trường"
-          ]
-        },
-        {
-          "title": "Doanh thu 9 tháng tăng hơn 1.200%, Anthropic nhắm mức định giá 1.400 tỷ USD khi IPO",
-          "link": "https://dantri.com.vn/kinh-doanh/doanh-thu-9-thang-tang-hon-1200-anthropic-nham-muc-dinh-gia-1400-ty-usd-khi-ipo-20261111075918488.htm",
-          "pubDate": "Wed, 11 Nov 2026 13:05:00 +0700",
-          "sourceCount": 2,
-          "sources": [
-            "Dân Trí Kinh doanh",
-            "VnExpress Kinh doanh"
-          ]
-        },
-        {
-          "title": "Blog chứng khoán: Cầu chờ giá quá thấp",
-          "link": "https://vneconomy.vn/blog-chung-khoan-cau-cho-gia-qua-thap.htm",
-          "pubDate": "Tue, 10 Nov 2026 09:24:09 GMT",
-          "sourceCount": 2,
-          "sources": [
-            "VnEconomy"
-          ]
-        }
-      ],
-      "mentioned_tickers": [
-        {
-          "ticker": "DXG",
-          "count": 1
-        }
-      ],
-      "title": "Báo cáo cuối phiên 11/11",
-      "market": {
-        "indices": [
-          {
-            "name": "VN-INDEX",
-            "value": 1746.9,
-            "change": 3.83,
-            "changePct": 0.22,
-            "tradingValue": 13844.23,
-            "foreignNet": null
-          },
-          {
-            "name": "VN30-INDEX",
-            "value": 1855.27,
-            "change": -5.66,
-            "changePct": -0.3,
-            "tradingValue": 7077.36,
-            "foreignNet": null
-          },
-          {
-            "name": "HNX-INDEX",
-            "value": 255.73,
-            "change": -0.53,
-            "changePct": -0.21,
-            "tradingValue": 612.12,
-            "foreignNet": null
-          },
-          {
-            "name": "UPCOM",
-            "value": 121.57,
-            "change": 0.16,
-            "changePct": 0.13,
-            "tradingValue": 620.57,
-            "foreignNet": null
-          }
-        ],
-        "sectors": [
-          {
-            "name": "Thép",
-            "avgChangePct": 1.17,
-            "up": 3,
-            "down": 0,
-            "total": 3,
-            "leader": {
-              "ticker": "NKG",
-              "changePct": 1.65
-            }
-          },
-          {
-            "name": "Bất động sản khu công nghiệp",
-            "avgChangePct": 0.23,
-            "up": 2,
-            "down": 1,
-            "total": 4,
-            "leader": {
-              "ticker": "SZC",
-              "changePct": 1.23
-            }
-          },
-          {
-            "name": "Dầu khí",
-            "avgChangePct": 0.13,
-            "up": 3,
-            "down": 1,
-            "total": 4,
-            "leader": {
-              "ticker": "GAS",
-              "changePct": 1.78
-            }
-          },
-          {
-            "name": "Bán lẻ",
-            "avgChangePct": -0.3,
-            "up": 1,
-            "down": 3,
-            "total": 4,
-            "leader": {
-              "ticker": "FRT",
-              "changePct": 1.09
-            }
-          },
-          {
-            "name": "Chứng khoán",
-            "avgChangePct": -0.32,
-            "up": 1,
-            "down": 4,
-            "total": 6,
-            "leader": {
-              "ticker": "VCI",
-              "changePct": 1.0
-            }
-          },
-          {
-            "name": "Ngân hàng",
-            "avgChangePct": -0.35,
-            "up": 2,
-            "down": 5,
-            "total": 8,
-            "leader": {
-              "ticker": "BID",
-              "changePct": 0.78
-            }
-          },
-          {
-            "name": "Bất động sản",
-            "avgChangePct": -0.39,
-            "up": 2,
-            "down": 3,
-            "total": 6,
-            "leader": {
-              "ticker": "VIC",
-              "changePct": 1.32
-            }
-          },
-          {
-            "name": "Thực phẩm - Đồ uống",
-            "avgChangePct": -0.56,
-            "up": 1,
-            "down": 2,
-            "total": 3,
-            "leader": {
-              "ticker": "SAB",
-              "changePct": 1.05
-            }
-          }
-        ],
-        "movers": {
-          "gainers": [
-            {
-              "ticker": "GAS",
-              "last": 74400,
-              "changePct": 1.78,
-              "volume": 79820
-            },
-            {
-              "ticker": "NKG",
-              "last": 12300,
-              "changePct": 1.65,
-              "volume": 720520
-            },
-            {
-              "ticker": "HSG",
-              "last": 11050,
-              "changePct": 1.38,
-              "volume": 300490
-            },
-            {
-              "ticker": "VIC",
-              "last": 245200,
-              "changePct": 1.32,
-              "volume": 174910
-            },
-            {
-              "ticker": "SZC",
-              "last": 20600,
-              "changePct": 1.23,
-              "volume": 130020
-            }
-          ],
-          "losers": [
-            {
-              "ticker": "NVL",
-              "last": 10550,
-              "changePct": -2.76,
-              "volume": 1273570
-            },
-            {
-              "ticker": "PVD",
-              "last": 16350,
-              "changePct": -2.1,
-              "volume": 487140
-            },
-            {
-              "ticker": "STB",
-              "last": 68500,
-              "changePct": -1.72,
-              "volume": 97410
-            },
-            {
-              "ticker": "VNM",
-              "last": 54500,
-              "changePct": -1.62,
-              "volume": 331000
-            },
-            {
-              "ticker": "VPB",
-              "last": 22300,
-              "changePct": -1.11,
-              "volume": 931150
-            }
-          ],
-          "volume": [
-            {
-              "ticker": "VIX",
-              "last": 13300,
-              "changePct": -0.75,
-              "volume": 2388420
-            },
-            {
-              "ticker": "NVL",
-              "last": 10550,
-              "changePct": -2.76,
-              "volume": 1273570
-            },
-            {
-              "ticker": "SSI",
-              "last": 20550,
-              "changePct": -0.48,
-              "volume": 1246070
-            },
-            {
-              "ticker": "HPG",
-              "last": 21350,
-              "changePct": 0.47,
-              "volume": 1015230
-            },
-            {
-              "ticker": "VND",
-              "last": 14900,
-              "changePct": 0.0,
-              "volume": 956280
-            }
-          ]
-        },
-        "summary": "VN-Index tăng 3,83 điểm (0,22%) phiên 11/11, đạt 1.746,90 điểm, giá trị giao dịch 13.844,23 tỷ đồng. Nhóm ngành mạnh nhất: Thép (bình quân 1,17%, 3/3 mã tăng); yếu nhất: Thực phẩm - Đồ uống (-0,56%). Tăng mạnh: GAS (+1,78%), NKG (+1,65%), HSG (+1,38%). Giảm mạnh: NVL (-2,76%), PVD (-2,10%), STB (-1,72%)."
-      },
-      "summary": "VN-Index tăng 3,83 điểm (0,22%) phiên 11/11, đạt 1.746,90 điểm, giá trị giao dịch 13.844,23 tỷ đồng. Nhóm ngành mạnh nhất: Thép (bình quân 1,17%, 3/3 mã tăng); yếu nhất: Thực phẩm - Đồ uống (-0,56%). Tăng mạnh: GAS (+1,78%), NKG (+1,65%), HSG (+1,38%). Giảm mạnh: NVL (-2,76%), PVD (-2,10%), STB (-1,72%). Tin được nhiều nguồn đưa nhất: \"Quỹ ETF ngoại xả ròng mạnh sau 2 tuần im tiếng\" (2 nguồn)."
     }
   ]
 }
