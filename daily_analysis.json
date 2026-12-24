@@ -2,6 +2,136 @@
   "items": [
     {
       "date": "2026-12-24",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-24T13:03:45+07:00",
+      "title": "Bản tin trưa 24/12: VN-Index giảm 1,40% về 1.583,04, thủng đáy 22/12",
+      "summary": "Chốt phiên sáng 24/12, VN-Index còn 1.583,04 điểm (-22,55; -1,40%), thủng mốc 1.594 và phá kịch bản cơ sở của bản sáng (1.590-1.627). Thanh khoản sáng đạt 4.443 tỷ, cao hơn khoảng 35% so với sáng 23/12, với 253 mã giảm và 43 mã tăng, cho thấy áp lực bán chủ động hơn (nhận định). Khối ngoại bán ròng 71,2 tỷ; chưa có số tự doanh. Phiên chiều nghiêng về giằng co yếu quanh 1.578-1.594.",
+      "key_findings": [
+        "VN-Index thủng 1.594 (đáy 22/12), diễn biến đang theo kịch bản tiêu cực của bản sáng",
+        "VIC và VHM kéo chỉ số giảm gần 7 điểm; 10 mã giảm mạnh nhất lấy đi hơn 14 điểm (số sau khoảng 90 phút giao dịch)",
+        "Chỉ số, độ rộng và khối ngoại đồng thuận tiêu cực; thanh khoản tăng trong phiên giảm không phải tín hiệu tích cực",
+        "Lệch pha với quốc tế: S&P 500 tăng 0,82% đêm 23/12 nhưng VN-Index vẫn giảm sâu",
+        "FRT 4,0; FPT 3,5; MBB 3,0 giữ nguyên điểm do chưa có số mới theo mã, nhưng điều kiện dừng theo VN-Index đã bị chạm trong phiên"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 24/12",
+          "items": [
+            "Tích cực: lấy lại 1.594, lực bán ở VIC và VHM giảm; hồi về 1.594-1.605",
+            "Cơ sở (nghiêng về): cầu bắt đáy yếu, độ rộng chưa cải thiện; dao động 1.578-1.594",
+            "Tiêu cực: thủng 1.578 (cận dưới vùng đáy tháng 11/2025 theo Vietstock); chưa có mốc hỗ trợ thấp hơn từ nguồn"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: bán ròng 71,2 tỷ trên HoSE (mua 476,8; bán 548,0) tính đến 13h01; phiên 23/12 bán ròng 229,7 tỷ",
+            "Tự doanh: chưa có số phiên sáng; 23/12 mua ròng 597 tỷ, chủ yếu qua thỏa thuận (khoảng 554 tỷ)",
+            "Trong nước, gồm tự doanh (suy luận): khoảng +71,2 tỷ, đối ứng với khối ngoại; không tách được cá nhân và tổ chức",
+            "Thanh khoản HoSE: 4.443,4 tỷ, khoảng +34,8% so với sáng 23/12; nguồn chưa nói rõ đã gồm thỏa thuận hay chưa",
+            "Ngành hút/rút tiền: yếu ở bất động sản, dầu khí, tiêu dùng không thiết yếu, viễn thông, ô tô, năng lượng; ngân hàng phân hóa (đầu phiên đến 10h40)"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ đóng cửa 23/12: Dow 50.106,46 (+0,65%); S&P 500 7.378,44 (+0,82%); Nasdaq 25.028,96 (+1,14%)",
+            "Dầu Brent giảm khoảng 3,5% còn 90,65 USD",
+            "Tín dụng đến 21/12 tăng 15,5%; NHNN hoán đổi 1 tỷ USD kỳ hạn 14 ngày",
+            "OCBS: trạng thái quá bán có thể tạo nhịp hồi kỹ thuật, chưa đủ xác nhận đáy; vùng 1.580-1.600 quyết định khả năng giữ nhịp",
+            "299 mã chuyển từ HNX tạm ngừng giao dịch 24-25/12, lên HoSE từ 28/12"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa lúc 10h40: STB, BID, VCB tăng; ACB, HDB, TCB, VPB, MBB, SHB, CTG giảm. Phiên 23/12, khối ngoại bán HDB khoảng 159 tỷ, mua MBB 41 tỷ; tự doanh mua ròng TCB 141,4 tỷ."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Thuộc nhóm yếu; riêng VIC và VHM kéo chỉ số giảm gần 7 điểm sau khoảng 90 phút giao dịch."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI giảm lúc 10h40, giữ 1,5 điểm; chưa có số dòng tiền phiên sáng cho SSI, VND, VIX."
+        },
+        {
+          "name": "Thép",
+          "view": "Chưa có số phiên sáng; tự doanh mua ròng HPG 16,4 tỷ phiên 23/12."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT giữ 4,0 điểm nhờ lợi nhuận 9 tháng tăng 111% và tự doanh mua ròng 22/12; nhóm tiêu dùng không thiết yếu yếu trong phiên sáng."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Thuộc nhóm yếu phiên sáng; dầu Brent giảm khoảng 3,5% còn 90,65 USD là rủi ro cho PVT (3,0 điểm, dự bị)."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FRT",
+          "note": "4,0 điểm (không đổi). Tự doanh mua ròng 22/12, lợi nhuận 9 tháng +111%. VN-Index đang dưới 1.594, chờ giá đóng cửa để xác nhận điều kiện dừng."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5 điểm (không đổi). Ngoại mua 9/10 phiên đến 17/12, chưa xác minh sau đó. Điều kiện dừng theo VN-Index đã chạm; ngưỡng giá tham chiếu 47.000."
+        },
+        {
+          "ticker": "MBB",
+          "note": "3,0 điểm (không đổi). Ngoại mua 41 tỷ phiên 23/12, lợi nhuận tăng; giá giảm trong phiên sáng, đã chạm điều kiện dừng."
+        },
+        {
+          "ticker": "PVT",
+          "note": "3,0 điểm, dự bị. Rủi ro từ giá dầu Brent giảm; chưa có số phiên sáng."
+        },
+        {
+          "ticker": "VPB",
+          "note": "2,5 điểm (không đổi); giá giảm lúc 10h40, tự doanh bán ròng 7,5 tỷ phiên 23/12."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0 điểm (không đổi); giảm, gây áp lực lớn lên chỉ số."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Chưa chấm điểm; giảm, gây áp lực lớn lên chỉ số."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,5 điểm (không đổi); giảm lúc 10h40."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chưa chấm điểm; giảm lúc 10h40, khối ngoại bán ròng khoảng 159 tỷ phiên 23/12."
+        },
+        {
+          "ticker": "DCL",
+          "note": "Giảm sàn phiên thứ ba, còn 9.040 đồng."
+        }
+      ],
+      "action_items": [
+        "Nếu VN-Index không lấy lại 1.594 trước ATC: tạm dừng mở vị thế mới, rà soát vị thế đang dùng margin",
+        "Nếu thủng 1.578: coi vùng đáy tháng 11/2025 bị phá, ưu tiên quản trị rủi ro, không bình quân giá xuống",
+        "Bản chiều cần đối chiếu khớp lệnh/thỏa thuận, tự doanh, khối ngoại theo mã và giá đóng cửa FRT, FPT, MBB trước khi đánh giá lại điểm"
+      ],
+      "sources": [
+        "FireAnt",
+        "Báo Nghệ An",
+        "Tin nhanh chứng khoán (TNCK)",
+        "Vietstock",
+        "Investing",
+        "CafeF",
+        "VnEconomy",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-24",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
