@@ -5,6 +5,8 @@
 - Thêm/cập nhật 1 tuần: `python3 scripts/add_weekly_report.py <file.json>` (kiểm tra schema, thay bản cùng `week_id`, chặn từ khoá cá nhân như link Drive/email/token vì file công khai), rồi `git commit` + `git push`. **Không cần deploy Render** — server đọc file từ GitHub (cache 20s), có dự phòng RAM → file đi kèm bản deploy như `daily_analysis.json`.
 - Số liệu lấy từ báo chí nên có chỗ lệch giữa các nguồn: ghi rõ trong `data_quality`, số suy ra từ phiên khác đánh `derived: true` (web hiện dấu `*`).
 
+- **Từ 28/12/2026 số liệu HOSE gồm cả các mã chuyển từ HNX sang.** Khi so tuần từ mốc này với tuần trước đó, không kết luận thanh khoản/khối ngoại HOSE tăng giảm mà không nêu thay đổi phạm vi. Tab Tuần tự hiện ghi chú khi danh sách có cả tuần trước và sau mốc (`HNX_TO_HOSE_DATE` trong `public/app.js`).
+
 ## Quy trình đăng một tuần mới (đọc trước khi trả lời "sao web chưa có")
 **Tự động hoàn toàn** (không ai thả file):
 1. Tác vụ cloud "Dòng tiền ngành + Excel + đăng tab Tuần stockPeek" (thứ Bảy 11:00, từ 14/12/2026) cập nhật Google Sheet theo dõi trên Drive (id nằm trong tác vụ, không ghi ở đây vì repo công khai), dựng báo cáo tuần rồi tự chạy `scripts/publish_weekly_report.py`.

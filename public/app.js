@@ -1386,11 +1386,16 @@ function wkShortLabel(week) {
   return m ? m[1].replace(/\s+/g, "") : (week.week_id || "").replace(/^\d{4}-/, "");
 }
 
+// Từ ngày này cổ phiếu niêm yết HNX giao dịch trên HOSE, nên số HOSE trước và sau khác phạm vi.
+const HNX_TO_HOSE_DATE = "2026-12-28";
+
 function wkHistoryCard(activeId) {
   const weeks = [...weeklyData.weeks].reverse(); // cũ -> mới
   if (weeks.length < 2) return "";
   const foreign = (s) => { const f = (s && s.foreign_net_week_bn) || {}; return f.hose != null ? f.hose : f.all_markets; };
   const mixed = weeks.some((x) => ((x.summary || {}).foreign_net_week_bn || {}).hose == null);
+  const ends = weeks.map((x) => (x.period && x.period.to) || "").filter(Boolean);
+  const scopeChanged = ends.some((d) => d < HNX_TO_HOSE_DATE) && ends.some((d) => d >= HNX_TO_HOSE_DATE);
   const line = wkLineChart(weeks.map((x) => ({ key: x.week_id, label: wkShortLabel(x), value: (x.summary || {}).vnindex_close, active: x.week_id === activeId })),
     { clickKey: true, digits: 0, title: "VN-Index đóng cửa cuối tuần" });
   const bars = wkBarChart(weeks.map((x) => ({ key: x.week_id, label: wkShortLabel(x), value: foreign(x.summary), active: x.week_id === activeId })),
@@ -1398,6 +1403,7 @@ function wkHistoryCard(activeId) {
   return `<div class="report-card"><h3>Diễn biến qua các tuần</h3>
     <div class="wk-ch-title">VN-Index đóng cửa cuối tuần</div>${line}
     <div class="wk-ch-title">Khối ngoại ròng cả tuần (tỷ đồng)</div>${bars}
+    ${scopeChanged ? '<div class="wk-dim"><b>Lưu ý:</b> từ 28/12/2026 số liệu HOSE và VN-Index gồm cả các mã chuyển từ HNX sang, nên không so sánh trực tiếp khối ngoại, thanh khoản HOSE với các tuần trước đó.</div>' : ""}
     <div class="wk-dim">Bấm vào 1 tuần trên biểu đồ để xem chi tiết.${mixed ? " Khối ngoại: tuần có số HOSE thì dùng HOSE, tuần không có thì dùng số toàn thị trường, nên chỉ so sánh tương đối." : ""} Cột có dấu ⇣ quá lớn nên bị cắt ngọn.</div></div>`;
 }
 
