@@ -26,6 +26,8 @@ Nếu working tree sạch VÀ không có commit nào ở local chưa push (`git 
 
 ### 2. Commit thay đổi đang chờ (nếu có)
 
+Nếu có sửa `server.py`: chạy `python3 -m unittest discover -s tests`, có kiểm thử nào hỏng thì dừng lại sửa trước, không đưa lên.
+
 Xem lại diff, viết commit message tiếng Việt ngắn gọn nêu rõ "vì sao" đổi (theo đúng phong cách các commit trước đó trong repo — `git log --oneline -10` để tham khảo giọng văn). Add từng file liên quan, không dùng `git add -A` tràn lan.
 
 ### 3. Đồng bộ với remote trước khi push

@@ -41,11 +41,6 @@
     "lang": "en"
   },
   {
-    "name": "WSJ Markets",
-    "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
-    "lang": "en"
-  },
-  {
     "name": "CNBC Markets",
     "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
     "lang": "en"
@@ -58,11 +53,6 @@
   {
     "name": "Genk",
     "url": "https://genk.vn/rss/home.rss",
-    "category": "tech"
-  },
-  {
-    "name": "Vietnamnet Công nghệ",
-    "url": "https://vietnamnet.vn/cong-nghe.rss",
     "category": "tech"
   },
   {

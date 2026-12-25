@@ -25,7 +25,7 @@ import xml.etree.ElementTree as ET
 from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs, urlencode, quote
@@ -140,8 +140,19 @@ def _github_request(method, url, body=None, raw=False):
         headers["Authorization"] = f"Bearer {_get_installation_token()}"
     data = json.dumps(body).encode("utf-8") if body is not None else None
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    with urllib.request.urlopen(req, timeout=20 if raw else 10) as resp:
-        payload = resp.read()
+    # Đường truyền tới GitHub thỉnh thoảng đứt giữa chừng (IncompleteRead với file ~800 KB, 25/12/2026).
+    # Chỉ thử lại lệnh ĐỌC: lệnh ghi có thể đã thành công dù mất phản hồi.
+    attempts = 2 if method == "GET" else 1
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=20 if raw else 10) as resp:
+                payload = resp.read()
+            break
+        except (http.client.HTTPException, OSError) as e:
+            permanent = isinstance(e, urllib.error.HTTPError) and e.code < 500
+            if permanent or attempt == attempts:
+                raise
+            time.sleep(0.5)
     return payload.decode("utf-8") if raw else json.loads(payload)
 
 
@@ -1863,6 +1874,22 @@ def _pub_ts(pub_date):
         return 0
 
 
+def _normalize_pub_date(raw):
+    """Đưa pubDate của mọi báo về đúng RFC 2822 để server và trình duyệt đọc giống nhau.
+    Hai kiểu sai chuẩn đang gặp: Genk ghi múi giờ "+07" (Python hiểu thành 7 PHÚT, tin bị đẩy
+    lên sớm ~7 tiếng); Tuổi Trẻ ghi "12/25/2026 7:14:00 AM" theo giờ VN. Không đọc được thì trả ""."""
+    text = re.sub(r"\s+", " ", raw or "").strip()
+    text = re.sub(r"(:\d{2} [+-]\d{2})$", r"\g<1>00", text)
+    try:
+        return format_datetime(parsedate_to_datetime(text))
+    except Exception:
+        pass
+    try:
+        return format_datetime(datetime.strptime(text, "%m/%d/%Y %I:%M:%S %p").replace(tzinfo=VN_TZ))
+    except ValueError:
+        return ""
+
+
 def _normalize_title(title):
     t = title.lower()
     t = re.sub(r"[^\w\s]", " ", t, flags=re.UNICODE)
@@ -1935,10 +1962,14 @@ def _fetch_source_items(src, user_source=False):
         for item in root.findall(".//item")[:limit]:
             title = html.unescape((item.findtext("title") or "").strip())
             link = (item.findtext("link") or "").strip()
-            pub = (item.findtext("pubDate") or "").strip()
+            pub = _normalize_pub_date(item.findtext("pubDate"))
             desc = strip_html(item.findtext("description") or "")[:220]
             if title:
                 parsed.append({"source": source, "title": title, "link": link, "pubDate": pub, "summary": desc})
+
+        if not parsed:
+            # 24hMoney trả RSS hợp lệ nhưng rỗng (25/12/2026) mà không ai biết — báo ra như nguồn lỗi.
+            return items, {"source": source, "error": "Nguồn không trả về bài nào"}
 
         if is_foreign and parsed:
             # Dịch title+summary của tất cả bài song song thay vì tuần tự -
@@ -2005,6 +2036,9 @@ def get_news(sources=None, category="stock", user_source=False):
         return _fetch_news(key, sources, user_source)
 
 
+_news_failed_sources = {}  # category -> {tên nguồn: lỗi} của lượt tải nguồn mặc định gần nhất
+
+
 def _fetch_news(key, sources, user_source):
     """Tải + gộp tin rồi ghi cache. Nơi gọi phải đang giữ khoá của key."""
     items = []
@@ -2016,6 +2050,12 @@ def _fetch_news(key, sources, user_source):
                 items.extend(src_items)
                 if err:
                     errors.append(err)
+
+    # Chỉ ghi nhật ký khi danh sách nguồn lỗi thay đổi, tránh lặp lại mỗi phút.
+    failed = {e["source"]: e["error"] for e in errors}
+    if not user_source and failed != _news_failed_sources.get(key[0], {}):
+        print(f"[news] Nguồn lỗi ({key[0]}): {failed or 'đã hết'}", flush=True)
+        _news_failed_sources[key[0]] = failed
 
     merged = cluster_news_items(items)
     data = {"items": merged, "errors": errors}

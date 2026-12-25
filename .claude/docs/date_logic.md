@@ -37,6 +37,7 @@ Comment bên cạnh mỗi dòng cron **là quy đổi giờ VN**, viết tay —
 
 RSS `<pubDate>` dùng định dạng kiểu `"Sat, 25 Jul 2026 22:00:01 +0700"` — **không** dùng `datetime.fromisoformat()` cho chuỗi này, sẽ lỗi.
 
+- Lúc nhận tin, `_normalize_pub_date()` đưa giờ đăng của mọi báo về đúng RFC 2822, kể cả hai kiểu sai chuẩn đang gặp: Genk (`+07` thay vì `+0700`) và Tuổi Trẻ (`12/25/2026 7:14:00 AM`, giờ VN). Gặp báo mới có kiểu khác thì sửa ở hàm này và thêm ca vào `tests/`.
 - Phía server: `_pub_ts(pub_date)` trong `server.py` dùng `email.utils.parsedate_to_datetime(...).timestamp()`, có try/except trả về `0` nếu parse lỗi (tin lỗi bị đẩy xuống cuối khi sort theo thời gian, không crash).
 - Phía client: `_pubTs(pubDate)` trong `app.js` dùng `new Date(pubDate).getTime()` — JS engine tự nhận diện được định dạng RFC 2822 này. Có check `isNaN` trả về `0` tương tự.
 
