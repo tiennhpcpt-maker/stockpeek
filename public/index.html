@@ -36,7 +36,7 @@
 
   <div id="installModalBackdrop" class="auth-modal-backdrop" hidden>
     <div class="auth-modal install-modal">
-      <button id="installModalClose" class="auth-modal-close">✕</button>
+      <button id="installModalClose" class="auth-modal-close" aria-label="Đóng">✕</button>
       <h3 class="admin-modal-title">📲 Cài stockPeek lên điện thoại</h3>
       <div id="installModalBody"></div>
     </div>
@@ -44,7 +44,7 @@
 
   <div id="authModalBackdrop" class="auth-modal-backdrop" hidden>
     <div class="auth-modal">
-      <button id="authModalClose" class="auth-modal-close">✕</button>
+      <button id="authModalClose" class="auth-modal-close" aria-label="Đóng">✕</button>
       <div class="auth-tabs">
         <button id="authTabLogin" class="auth-tab active">Đăng nhập</button>
         <button id="authTabRegister" class="auth-tab">Đăng ký</button>
@@ -56,15 +56,15 @@
       <div class="auth-divider"><span>hoặc</span></div>
 
       <form id="loginForm" class="auth-form">
-        <input id="loginEmail" type="email" placeholder="Email" required />
-        <input id="loginPassword" type="password" placeholder="Mật khẩu" required />
+        <input id="loginEmail" aria-label="Email" autocomplete="username" type="email" placeholder="Email" required />
+        <input id="loginPassword" aria-label="Mật khẩu" autocomplete="current-password" type="password" placeholder="Mật khẩu" required />
         <button type="submit">Đăng nhập</button>
       </form>
 
       <form id="registerForm" class="auth-form" hidden>
-        <input id="registerName" type="text" placeholder="Tên hiển thị" />
-        <input id="registerEmail" type="email" placeholder="Email" required />
-        <input id="registerPassword" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)" minlength="8" maxlength="256" required />
+        <input id="registerName" aria-label="Tên hiển thị" autocomplete="name" type="text" placeholder="Tên hiển thị" />
+        <input id="registerEmail" aria-label="Email" autocomplete="username" type="email" placeholder="Email" required />
+        <input id="registerPassword" aria-label="Mật khẩu, ít nhất 8 ký tự" autocomplete="new-password" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)" minlength="8" maxlength="256" required />
         <button type="submit">Tạo tài khoản</button>
       </form>
 
@@ -74,7 +74,7 @@
 
   <div id="adminModalBackdrop" class="auth-modal-backdrop" hidden>
     <div class="auth-modal admin-modal">
-      <button id="adminModalClose" class="auth-modal-close">✕</button>
+      <button id="adminModalClose" class="auth-modal-close" aria-label="Đóng">✕</button>
       <h3 class="admin-modal-title">Quản trị</h3>
 
       <div class="auth-tabs admin-tabs">
@@ -83,7 +83,7 @@
       </div>
 
       <div id="adminUsersPanel">
-        <input id="adminSearchInput" class="admin-search" type="text" placeholder="Tìm theo tên hoặc email..." />
+        <input id="adminSearchInput" aria-label="Tìm tài khoản theo tên hoặc email" class="admin-search" type="text" placeholder="Tìm theo tên hoặc email..." />
         <div id="adminError" class="auth-error"></div>
         <div class="admin-table-wrap">
           <table class="admin-table">
@@ -101,12 +101,12 @@
       </div>
 
       <div id="adminSourcesPanel" hidden>
-        <input id="adminSourceSearchInput" class="admin-search" type="text" placeholder="Tìm theo tên hoặc URL..." />
+        <input id="adminSourceSearchInput" aria-label="Tìm nguồn tin theo tên hoặc URL" class="admin-search" type="text" placeholder="Tìm theo tên hoặc URL..." />
         <div id="adminSourceError" class="auth-error"></div>
         <div id="adminSourcesList" class="sources-list admin-sources-list"></div>
         <div class="addbox source-addbox">
-          <input id="adminSourceNameInput" type="text" placeholder="Tên nguồn, vd: CafeF" />
-          <input id="adminSourceUrlInput" type="text" placeholder="URL RSS, vd: https://vidu.vn/rss/chung-khoan.rss" />
+          <input id="adminSourceNameInput" aria-label="Tên nguồn tin" type="text" placeholder="Tên nguồn, vd: CafeF" />
+          <input id="adminSourceUrlInput" aria-label="URL RSS của nguồn tin" type="text" placeholder="URL RSS, vd: https://vidu.vn/rss/chung-khoan.rss" />
           <button id="adminAddSourceBtn">+ Thêm nguồn</button>
         </div>
         <div class="source-category-check">
@@ -201,7 +201,7 @@
         <span class="updated" id="quotesUpdated">—</span>
       </div>
       <div class="addbox watchlist-addbox">
-        <input id="tickerInput" type="text" placeholder="Thêm mã CK, vd: HPG, MWG..." autocapitalize="characters" />
+        <input id="tickerInput" aria-label="Mã chứng khoán cần thêm" type="text" placeholder="Thêm mã CK, vd: HPG, MWG..." autocapitalize="characters" />
         <button id="addBtn">+ Thêm</button>
       </div>
       <div id="watchlistGrid" class="watchlist-grid"></div>
@@ -268,8 +268,8 @@
         <div id="sourcesList" class="sources-list"></div>
         <div id="sourceGuestNote" class="empty">Đăng nhập để thêm/xoá nguồn tin theo ý mình — danh sách trên là nguồn mặc định dùng chung.</div>
         <div class="addbox source-addbox source-edit-only" hidden>
-          <input id="sourceNameInput" type="text" placeholder="Tên nguồn, vd: CafeF" />
-          <input id="sourceUrlInput" type="text" placeholder="URL RSS, vd: https://vidu.vn/rss/chung-khoan.rss" />
+          <input id="sourceNameInput" aria-label="Tên nguồn tin" type="text" placeholder="Tên nguồn, vd: CafeF" />
+          <input id="sourceUrlInput" aria-label="URL RSS của nguồn tin" type="text" placeholder="URL RSS, vd: https://vidu.vn/rss/chung-khoan.rss" />
           <button id="addSourceBtn">+ Thêm nguồn</button>
         </div>
         <div class="source-category-check source-edit-only" hidden>

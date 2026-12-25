@@ -418,7 +418,10 @@ main {
 .section-head-actions {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* Màn hình hẹp: tiêu đề dài + "Cập nhật ..." cùng xuống 2 dòng khiến
@@ -910,6 +913,8 @@ body[data-view="account"] main > [data-view]:not([data-view="account"]) {
 .account-email { font-size: 12.5px; color: var(--text-dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .account-note { font-size: 13px; color: var(--text-dim); line-height: 1.55; margin: 12px 0; }
 .account-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.password-form { margin-top: 14px; max-width: 360px; }
+.password-form[hidden] { display: none; }
 
 /* Thanh tab - máy tính: hàng tab ngang dưới header */
 .bottom-nav {

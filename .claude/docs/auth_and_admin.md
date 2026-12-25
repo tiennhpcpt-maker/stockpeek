@@ -52,6 +52,9 @@ Cookie phiên ký HMAC mang `sv` = `session_version` của tài khoản trong us
 - Gắn Google vào tài khoản đăng ký thường cũng tăng `session_version`.
 - Phiên tạo trước khi có `sv` coi là 0, nên deploy không đăng xuất ai.
 
+## Đổi mật khẩu (từ 25/12/2026)
+`POST /api/auth/password` `{current, new}`, chỉ tài khoản `provider = "local"`. Kiểm mật khẩu hiện tại trên bản ghi mới nhất, tăng `session_version` (thiết bị khác bị đăng xuất) rồi cấp cookie mới cho thiết bị đang dùng. Tối đa `PASSWORD_CHANGE_LIMIT` (5) lần / 15 phút / tài khoản. Form nằm trong tab Tài khoản. **Chưa có "quên mật khẩu"**: cần dịch vụ gửi email; tạm thời chủ email có thể đăng nhập Google bằng đúng email đó (tài khoản được liên kết, danh mục và nguồn tin về mặc định).
+
 ## Lỗi trả về trình duyệt
 Lỗi nội bộ (GitHub API, VPS, mạng) đi qua `Handler._send_server_error`: chi tiết ghi log Render (`[lỗi] ...`), trình duyệt chỉ nhận "Máy chủ đang gặp lỗi". Xem lỗi thật trong Logs của Render.
 

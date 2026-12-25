@@ -9,8 +9,7 @@ public/
   app.js                # toàn bộ JS frontend, thao tác DOM trực tiếp
   style.css
 sources.json            # nguồn RSS mặc định — mirror của bản trên GitHub repo public
-sector_analysis.json    # NGỪNG DÙNG (11/2026) — server không đọc nữa, giữ lại làm lịch sử
-market_overview.json    # NGỪNG DÙNG (11/2026) — server không đọc nữa, giữ lại làm lịch sử
+sector_analysis.json    # bản cũ (ngừng cập nhật 11/2026), chỉ còn là dự phòng cuối của tab Ngành (_legacy_sector_snapshot)
 daily_reports.json      # báo cáo hàng ngày — server tự ghi 8:30 + 16:00 (luồng nền, không AI)
 daily_analysis.json     # bài phân tích do Claude viết — scheduled task máy cá nhân push bằng git
 scripts/add_daily_analysis.py  # gộp 1 bài phân tích vào daily_analysis.json

@@ -132,6 +132,39 @@ class HolidayTest(unittest.TestCase):
         server._ensure_new_session(report("2026-11-23", 1697.14), prev)  # tạo lại báo cáo cùng ngày
 
 
+class ChangePasswordTest(unittest.TestCase):
+    def setUp(self):
+        salt, pwd = server.hash_password("mat-khau-cu")
+        self.users = [{"id": "u1", "provider": "local", "salt": salt, "password_hash": pwd, "watchlist": ["FPT"]},
+                      {"id": "g1", "provider": "google", "salt": None, "password_hash": None}]
+
+        def fake_update(path, default, mutate, message, **kw):
+            self.users = mutate({"users": self.users})["users"]
+        patcher = mock.patch.object(server, "update_github_file", side_effect=fake_update)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def fails(self, code, *args, sv=0):
+        before = [dict(u) for u in self.users]
+        with self.assertRaises(ValueError) as cm:
+            server.change_password(*args, expected_sv=sv)
+        self.assertEqual(str(cm.exception), code)
+        self.assertEqual(self.users, before)
+
+    def test_doi_thanh_cong_va_thu_hoi_phien_cu(self):
+        u = server.change_password("u1", "mat-khau-cu", "mat-khau-moi", expected_sv=0)
+        self.assertTrue(server.verify_password("mat-khau-moi", u["salt"], u["password_hash"]))
+        self.assertFalse(server.verify_password("mat-khau-cu", u["salt"], u["password_hash"]))
+        self.assertEqual((u["session_version"], u["watchlist"]), (1, ["FPT"]))
+
+    def test_tu_choi(self):
+        self.fails("WRONG_PASSWORD", "u1", "sai", "mat-khau-moi")
+        self.fails("WRONG_PASSWORD", "u1", None, "mat-khau-moi")
+        self.fails("WEAK_PASSWORD", "u1", "mat-khau-cu", "ngan")
+        self.fails("NO_PASSWORD", "g1", "x", "mat-khau-moi")
+        self.fails("SESSION_REVOKED", "u1", "mat-khau-cu", "mat-khau-moi", sv=5)
+
+
 class GithubReadTest(unittest.TestCase):
     def call(self, method, *results):
         with mock.patch.object(server.urllib.request, "urlopen", side_effect=results) as m, \

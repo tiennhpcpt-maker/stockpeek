@@ -55,6 +55,8 @@ MAX_WATCHLIST = 50          # mã trong danh mục theo dõi của 1 tài khoả
 MAX_JSON_BODY = 64 * 1024   # byte; body JSON lớn hơn bị từ chối
 MAX_SOURCE_NAME_LEN = 80     # ký tự; tên nguồn tin (khớp giới hạn tên ở /api/auth/register)
 MAX_SOURCE_URL_LEN = 2048    # ký tự; URL nguồn RSS
+PASSWORD_CHANGE_LIMIT = 5         # lần thử đổi mật khẩu mỗi tài khoản trong 1 cửa sổ
+PASSWORD_CHANGE_WINDOW = 15 * 60  # giây
 ACCOUNT_WRITE_RATE_LIMIT = 60     # lần ghi users.json mỗi tài khoản trong 1 cửa sổ
 ACCOUNT_WRITE_RATE_WINDOW = 60 * 60  # giây
 INGEST_FAIL_LIMIT = 20       # lần sai mã /api/ingest/analysis mỗi IP trong 1 cửa sổ
@@ -675,6 +677,26 @@ def update_user_data(user_id, mutate_user_fn, expected_sv=None):
 
     update_github_file(USERS_PATH, {"users": []}, mutate, "Cap nhat du lieu nguoi dung", repo=GITHUB_USERS_REPO)
     return result["user"]
+
+
+def change_password(user_id, current, new, expected_sv):
+    """Đổi mật khẩu tài khoản đăng ký thường và thu hồi mọi phiên cũ (tăng session_version)."""
+    if not isinstance(new, str) or not (MIN_PASSWORD_LEN <= len(new) <= MAX_PASSWORD_LEN):
+        raise ValueError("WEAK_PASSWORD")
+    if not isinstance(current, str) or len(current) > MAX_PASSWORD_LEN:
+        raise ValueError("WRONG_PASSWORD")
+
+    def mutate(user):
+        # Kiểm tra trên bản ghi MỚI NHẤT, không phải bản cache của request.
+        if user.get("provider") != "local" or not user.get("salt"):
+            raise ValueError("NO_PASSWORD")
+        if not verify_password(current, user["salt"], user["password_hash"]):
+            raise ValueError("WRONG_PASSWORD")
+        salt_hex, pwd_hash = hash_password(new)
+        return {**user, "salt": salt_hex, "password_hash": pwd_hash,
+                "session_version": int(user.get("session_version") or 0) + 1}
+
+    return update_user_data(user_id, mutate, expected_sv=expected_sv)
 
 
 def list_all_users():
@@ -2475,7 +2497,7 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         # /api/ingest/analysis là máy gọi máy (có mã Bearer), không đi qua trình duyệt.
         if parsed.path != "/api/ingest/analysis" and self._reject_cross_site(
-                require_json=parsed.path in ("/api/auth/login", "/api/auth/register")):
+                require_json=parsed.path in ("/api/auth/login", "/api/auth/register", "/api/auth/password")):
             return
 
         if parsed.path == "/api/sources":
@@ -2763,6 +2785,42 @@ class Handler(BaseHTTPRequestHandler):
                     {"ok": True, "data": _public_user(user)},
                     set_cookie=self._session_cookie_header(token),
                 )
+            except Exception as e:
+                self._send_server_error(e)
+            return
+
+        if parsed.path == "/api/auth/password":
+            user = self._current_user()
+            if not user:
+                self._send_json({"ok": False, "error": "Cần đăng nhập để đổi mật khẩu"}, 401)
+                return
+            try:
+                body = self._read_json_body()
+            except Exception:
+                self._send_json({"ok": False, "error": "Dữ liệu gửi lên không hợp lệ"}, 400)
+                return
+            # Chặn kẻ cầm phiên đánh cắp dò mật khẩu hiện tại.
+            if not _check_rate_limit("password", user["id"], PASSWORD_CHANGE_LIMIT, PASSWORD_CHANGE_WINDOW):
+                self._send_json({"ok": False, "error": "Thử quá nhiều lần, vui lòng thử lại sau 15 phút"}, 429)
+                return
+            if not _account_write_allowed(user):
+                self._send_json({"ok": False, "error": "Bạn thao tác quá nhiều, vui lòng thử lại sau"}, 429)
+                return
+            try:
+                updated = change_password(user["id"], body.get("current"), body.get("new"),
+                                          expected_sv=int(user.get("session_version") or 0))
+                # Phiên cũ đã bị thu hồi: cấp phiên mới cho riêng thiết bị này.
+                self._send_json({"ok": True}, set_cookie=self._session_cookie_header(create_session_token(updated)))
+            except ValueError as e:
+                messages = {
+                    "WEAK_PASSWORD": f"Mật khẩu mới cần từ {MIN_PASSWORD_LEN} đến {MAX_PASSWORD_LEN} ký tự",
+                    "WRONG_PASSWORD": "Mật khẩu hiện tại không đúng",
+                    "NO_PASSWORD": "Tài khoản này đăng nhập bằng Google, không có mật khẩu riêng",
+                }
+                if str(e) in messages:
+                    self._send_json({"ok": False, "error": messages[str(e)]}, 400)
+                else:
+                    self._send_server_error(e)
             except Exception as e:
                 self._send_server_error(e)
             return
