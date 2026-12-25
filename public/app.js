@@ -964,6 +964,7 @@ function renderAccountInfo() {
         <span class="admin-role-badge${isAdmin ? " admin" : ""}">${isAdmin ? "Quản trị viên" : "Thành viên"}</span>
       </div>
       <p class="account-note">Danh mục theo dõi và nguồn tin của bạn được lưu theo tài khoản, dùng chung trên mọi thiết bị.</p>
+      ${currentUser.provider === "google" ? `<p class="account-note">Bạn đăng nhập bằng Google, mật khẩu được quản lý trong tài khoản Google.</p>` : ""}
       <div class="account-actions">
         ${isAdmin ? `<button class="auth-btn" data-account-action="admin">⚙️ Quản trị</button>` : ""}
         ${currentUser.provider === "local" ? `<button class="auth-btn" data-account-action="password">🔑 Đổi mật khẩu</button>` : ""}
