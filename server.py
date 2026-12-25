@@ -1030,7 +1030,11 @@ def _fetch_quotes_vps(tickers):
 
         change = last - ref
         change_pct = (change / ref * 100) if ref else 0
-        if ceil_ > 0 and last >= ceil_:
+        if last <= 0:
+            # Chưa khớp lệnh (trước giờ mở cửa hoặc mã tạm ngừng giao dịch): VPS trả
+            # lastPrice = 0, không phải giảm 100%. Giữ last = 0 để tab Ngành/báo cáo lọc bỏ.
+            change, change_pct, status = 0, 0, "ref"
+        elif ceil_ > 0 and last >= ceil_:
             status = "ceil"
         elif floor_ > 0 and last <= floor_:
             status = "floor"
