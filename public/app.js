@@ -966,8 +966,17 @@ function renderAccountInfo() {
       <p class="account-note">Danh mục theo dõi và nguồn tin của bạn được lưu theo tài khoản, dùng chung trên mọi thiết bị.</p>
       <div class="account-actions">
         ${isAdmin ? `<button class="auth-btn" data-account-action="admin">⚙️ Quản trị</button>` : ""}
+        ${currentUser.provider === "local" ? `<button class="auth-btn" data-account-action="password">🔑 Đổi mật khẩu</button>` : ""}
         <button class="auth-btn" data-account-action="logout">Đăng xuất</button>
-      </div>`;
+      </div>
+      <form id="passwordForm" class="auth-form password-form" hidden>
+        <input id="currentPassword" type="password" aria-label="Mật khẩu hiện tại" placeholder="Mật khẩu hiện tại" autocomplete="current-password" maxlength="256" required />
+        <input id="newPassword" type="password" aria-label="Mật khẩu mới" placeholder="Mật khẩu mới (ít nhất 8 ký tự)" autocomplete="new-password" minlength="8" maxlength="256" required />
+        <input id="newPasswordAgain" type="password" aria-label="Nhập lại mật khẩu mới" placeholder="Nhập lại mật khẩu mới" autocomplete="new-password" maxlength="256" required />
+        <button type="submit">Lưu mật khẩu mới</button>
+      </form>
+      <div id="passwordMessage" class="account-note" role="status"></div>`;
+    document.getElementById("passwordForm").addEventListener("submit", changePassword);
   } else {
     box.innerHTML = `
       <p class="account-note">Bạn đang xem với tư cách khách. Danh mục theo dõi chỉ lưu trên máy này. Đăng nhập để lưu danh mục và nguồn tin riêng, dùng trên mọi thiết bị.</p>
@@ -980,9 +989,48 @@ function renderAccountInfo() {
       const act = btn.dataset.accountAction;
       if (act === "admin") openAdminModal();
       else if (act === "logout") logout();
+      else if (act === "password") togglePasswordForm();
       else openAuthModal();
     });
   });
+}
+
+function togglePasswordForm() {
+  const form = document.getElementById("passwordForm");
+  form.hidden = !form.hidden;
+  form.reset();
+  document.getElementById("passwordMessage").textContent = "";
+  if (!form.hidden) document.getElementById("currentPassword").focus();
+}
+
+async function changePassword(e) {
+  e.preventDefault();
+  const form = e.target;
+  const msg = document.getElementById("passwordMessage");
+  const next = document.getElementById("newPassword").value;
+  if (next !== document.getElementById("newPasswordAgain").value) {
+    msg.textContent = "Hai lần nhập mật khẩu mới không giống nhau.";
+    return;
+  }
+  const btn = form.querySelector("button[type=submit]");
+  btn.disabled = true;
+  msg.textContent = "Đang lưu...";
+  try {
+    const res = await fetch("/api/auth/password", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ current: document.getElementById("currentPassword").value, new: next }),
+    });
+    const json = await res.json();
+    if (!json.ok) throw new Error(json.error || "Không đổi được mật khẩu");
+    form.reset();
+    form.hidden = true;
+    msg.textContent = "Đã đổi mật khẩu. Các thiết bị khác đã bị đăng xuất.";
+  } catch (err) {
+    msg.textContent = err.message;
+  } finally {
+    btn.disabled = false;
+  }
 }
 
 // ===================== Quản trị tài khoản (admin) =====================
