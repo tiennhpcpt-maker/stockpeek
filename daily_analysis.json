@@ -1,6 +1,139 @@
 {
   "items": [
     {
+      "date": "2026-12-25",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-25T08:04:03+07:00",
+      "title": "Bản tin sáng 25/12: VN-Index về 1.571,11, nghiêng thận trọng, theo dõi mốc 1.550",
+      "summary": "VN-Index đóng cửa 24/12 tại 1.571,11 điểm (-34,48; -2,15%), khớp lệnh tăng mạnh và độ rộng rất yếu. Dòng tiền mâu thuẫn: tự doanh mua ròng khoảng 334 tỷ (bỏ STB thì bán ròng), khối ngoại mua ròng khoảng 168 tỷ, trong nước còn lại bán ròng khoảng 502 tỷ (suy luận). Phiên 25/12 nghiêng thận trọng: kiểm định vùng 1.550, có thể hồi kỹ thuật do quá bán.",
+      "key_findings": [
+        "Ba mã đứng đầu: HPG 3,5; FPT 3,5; MBB 3,0 điểm, đều ở mức trung bình (dự bị FRT 2,5 và PVT 2,5).",
+        "Khớp lệnh HoSE 10.426,4 tỷ (+55,8%), cao nhất từ 8/12; tổng GTGD 13.076,5 tỷ (+20,6%). Khớp lệnh tăng trong phiên giảm sâu cho thấy bán chủ động (nhận định).",
+        "Độ rộng rất yếu: 46 mã tăng / 288 mã giảm (Tin nhanh Chứng khoán).",
+        "Chỉ số dưới MA5, MA10, MA20, MA50; phiên thứ 43 liên tiếp dưới MA50. RSI khoảng 24, vùng quá bán.",
+        "Trụ giảm mạnh: TCX -6,6%, BSR -5,6%, GAS -5,2%, GVR -5,1%, MWG -4,9%, SSI -4,5%; DIG, DXG giảm sàn."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 25/12",
+          "items": [
+            "Tích cực: giữ 1.550, khớp lệnh duy trì, ngoại tiếp tục mua; hồi về 1.580-1.600.",
+            "Cơ sở (nghiêng về): giằng co, rung lắc, lực bán chưa dứt; vùng 1.550-1.580.",
+            "Tiêu cực (rủi ro còn cao): thủng 1.550 kèm khớp lệnh cao, ngoại đảo chiều; về 1.530, sau đó 1.500."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: HoSE +168 tỷ (CafeF; TCBS ghi 157,6, Vietstock khoảng 146); mua HPG, FPT, MSN, VIC, bán TCX, VIB, SHB, VPB, HDB. Lũy kế năm -140.146 tỷ.",
+            "Tự doanh: +334 tỷ (thỏa thuận khoảng 181, khớp lệnh khoảng 152), tập trung ở STB khoảng 430 tỷ; loại STB thì bán ròng hơn 90 tỷ. Bán GMD hơn 247 tỷ.",
+            "Trong nước (suy luận): khoảng -502 tỷ, bên bán chủ đạo; không tách được cá nhân và tổ chức.",
+            "Thỏa thuận: 2.650,1 tỷ (-36,2%); đáng chú ý STB khoảng 6,9 triệu cp, GMD 5 triệu cp.",
+            "Ngành hút/rút tiền: rút ở viễn thông -4,9%, năng lượng -4,2%, thép và chứng khoán khoảng -3%, ngân hàng -1,75% (theo biến động giá; giá trị tiền theo ngành chưa có số). Mã đỡ: VJC +2,1%, MCH +1,9%."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 24/12: Dow +0,86%, S&P 500 +0,71%, Nasdaq +0,63% (một nguồn, chưa đối chiếu); Mỹ nghỉ 25/12.",
+            "Mỹ: PCE lõi tháng 11 tăng 3,4%, lợi suất 10 năm trên 5%; gia hạn đình chiến thương mại với Trung Quốc đến 10/7/2027.",
+            "Châu Á 24/12: Nikkei +0,7%, Kospi +0,44%. Brent 23/12: 90,65 USD (-3,46%); vàng COMEX khoảng 3.620 USD/ounce.",
+            "Trong nước: tỷ giá trung tâm 25.713; xăng E10 RON95 tăng 587 đồng lên 18.631 đồng/lít; xuất nhập khẩu 2026 ước khoảng 1.255 tỷ USD (+34,9%).",
+            "Toàn bộ cổ phiếu niêm yết HNX chuyển sang giao dịch tại HoSE từ 28/12/2026."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Ngành giảm 1,75%. Tự doanh gom STB khoảng 430 tỷ; ngoại mua MBB, VCB (+16,8 tỷ) nhưng bán VPB (-26,2 tỷ), HDB (-18,9 tỷ); HDB ngược thị trường +0,50%."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VIC -1,75%, VHM -3,29%, DIG và DXG giảm sàn. VIC được ngoại mua 30,1 tỷ và tự doanh mua khoảng 37 tỷ."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nhóm giảm khoảng 3%; SSI -4,49% với khối lượng khoảng 2,3 lần trung bình tháng, TCX -6,6% và bị ngoại bán khoảng 57 tỷ."
+        },
+        {
+          "name": "Thép",
+          "view": "Nhóm giảm khoảng 3%, nhưng HPG được ngoại mua ròng 65,6 tỷ, lớn nhất HoSE; tự doanh bán HPG hơn 11 tỷ."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "MWG -4,9%; FRT bị ngoại bán 9 phiên liên tiếp, tổng 10 phiên -81,1 tỷ."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Nhóm năng lượng giảm 4,2%: BSR -5,6%, GAS -5,2%. BSR gia hạn hợp đồng mua dầu Tê Giác Trắng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN được ngoại mua ròng 31,3 tỷ; MCH tăng 1,9%, đi ngược thị trường."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "HPG",
+          "note": "3,5 điểm (trước 3,0): ngoại +65,6 tỷ, 10 phiên +235,5 tỷ; lãi quý 3 hơn 8.200 tỷ (+106%). Giá đúng đáy 52 tuần 18.300. Dừng theo dõi nếu đóng dưới 18.300 hoặc ngoại bán lại."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5 điểm (trước 3,0): ngoại +43,6 tỷ và tự doanh cùng mua ròng; giá 45.500 (-3,91%). Cần VN-Index trên 1.550; dừng nếu đóng dưới 43.500."
+        },
+        {
+          "ticker": "MBB",
+          "note": "3,0 điểm (không đổi): ngoại mua 2 phiên liên tiếp nhưng 10 phiên vẫn -142,9 tỷ; giá 17.200 (-2,27%). Cần VN-Index lấy lại 1.580; dừng nếu ngoại bán lại."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị 2,5 điểm (trước 3,5): ngoại bán 9 phiên, giá 1 tuần -5,6%; P/E 19,33, P/B 5,01."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Dự bị 2,5 điểm (không đổi); giá -4,89% phiên 24/12, chưa có số dòng tiền."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0 điểm; giá 50.000 (-3,29%). Phát hành riêng lẻ tối đa 3.000 tỷ trái phiếu để cơ cấu nợ."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,5 điểm (trước 1,0); giá 17.000 (-4,49%), ngoại 5 phiên +83,2 tỷ, khối lượng rất lớn khi giá giảm sâu."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Chưa chấm điểm; giá 236.000 (-1,75%), ngoại +30,1 tỷ nhưng 10 phiên -146,6 tỷ."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chưa chấm điểm; giá 20.250 (+0,50%), ngoại bán 18,9 tỷ. Công ty con HDX chào sàn HoSE 31/12, giá tham chiếu 38.900."
+        },
+        {
+          "ticker": "POW",
+          "note": "TCBS khuyến nghị Nắm giữ."
+        }
+      ],
+      "action_items": [
+        "Chưa bắt đáy đầu phiên: chờ phản ứng tại 1.550; chỉ coi là hồi đáng tin khi lấy lại 1.580-1.600 kèm khớp lệnh cao.",
+        "Nếu thủng 1.550: rà soát tỷ lệ ký quỹ và mức cắt lỗ đã đặt cho vị thế đang giữ.",
+        "HPG, FPT, MBB: chỉ xem xét lại khi giữ được ngưỡng theo dõi và ngoại tiếp tục mua ròng."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF",
+        "Vietstock",
+        "Tin nhanh Chứng khoán",
+        "Người Quan Sát",
+        "CEOEconomy",
+        "TradingKey"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-24",
       "session": "afternoon",
       "kind": "bulletin",
