@@ -2,7 +2,7 @@
 
 ## 1. Tổng quan dự án
 
-stockPeek là trang web xem giá cổ phiếu Việt Nam theo thời gian thực (VN-Index, VN30, HNX, UPCOM, danh mục theo dõi cá nhân) kết hợp tổng hợp tin tức thị trường từ nhiều nguồn RSS. Có hệ thống tài khoản (email/password + Google OAuth) với danh mục/nguồn tin riêng theo user, và một trang quản trị (admin) để quản lý tài khoản và nguồn tin mặc định toàn hệ thống.
+stockPeek là trang web xem giá cổ phiếu Việt Nam theo thời gian thực (VN-Index, VN30, UPCOM, danh mục theo dõi cá nhân) kết hợp tổng hợp tin tức thị trường từ nhiều nguồn RSS. Có hệ thống tài khoản (email/password + Google OAuth) với danh mục/nguồn tin riêng theo user, và một trang quản trị (admin) để quản lý tài khoản và nguồn tin mặc định toàn hệ thống.
 
 ## 2. Ngăn xếp công nghệ
 
