@@ -162,14 +162,16 @@ function renderWatchlist(data) {
         </div>`;
       }
       const sign = d.change > 0 ? "+" : "";
+      // last = 0: chưa khớp lệnh hoặc tạm ngừng giao dịch, hiện giá tham chiếu thay vì 0.
+      const traded = d.last > 0;
       return `<div class="stock-card" data-ticker="${escapeHtml(t)}">
         <button class="remove">✕</button>
         <div class="ticker">${escapeHtml(d.ticker)}</div>
-        <div class="price status-${d.status}">${fmtVnd(d.last)}</div>
-        <div class="change status-${d.status}">${sign}${fmtVnd(d.change)} (${sign}${d.changePct}%)</div>
+        <div class="price status-${d.status}">${fmtVnd(traded ? d.last : d.ref)}</div>
+        <div class="change status-${d.status}">${traded ? `${sign}${fmtVnd(d.change)} (${sign}${d.changePct}%)` : "Chưa khớp lệnh"}</div>
         <div class="meta">
-          <span>Cao: ${fmtVnd(d.high)}</span>
-          <span>Thấp: ${fmtVnd(d.low)}</span>
+          <span>Cao: ${traded ? fmtVnd(d.high) : "—"}</span>
+          <span>Thấp: ${traded ? fmtVnd(d.low) : "—"}</span>
           <span>KL: ${fmtVol(d.volume)}</span>
           <span>TC: ${fmtVnd(d.ref)}</span>
         </div>

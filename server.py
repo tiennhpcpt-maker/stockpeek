@@ -1030,7 +1030,11 @@ def _fetch_quotes_vps(tickers):
 
         change = last - ref
         change_pct = (change / ref * 100) if ref else 0
-        if ceil_ > 0 and last >= ceil_:
+        if last <= 0:
+            # Chưa khớp lệnh (trước giờ mở cửa hoặc mã tạm ngừng giao dịch): VPS trả
+            # lastPrice = 0, không phải giảm 100%. Giữ last = 0 để tab Ngành/báo cáo lọc bỏ.
+            change, change_pct, status = 0, 0, "ref"
+        elif ceil_ > 0 and last >= ceil_:
             status = "ceil"
         elif floor_ > 0 and last <= floor_:
             status = "floor"
@@ -1060,9 +1064,19 @@ def _fetch_quotes_vps(tickers):
 INDEX_CONFIGS = [
     {"name": "VN-INDEX", "slug": "vn-index", "chartSymbol": "VNINDEX", "vpsCode": "10"},
     {"name": "VN30-INDEX", "slug": "vn30-index", "chartSymbol": "VN30", "vpsCode": "11"},
-    {"name": "HNX-INDEX", "slug": "hnx-index", "chartSymbol": "HNX", "vpsCode": "02"},
+    # HNX ngừng tính HNX-Index từ 28/12/2026: toàn bộ cổ phiếu niêm yết HNX chuyển sang
+    # HOSE và vào rổ VN-Index. UPCOM vẫn được duy trì.
+    {"name": "HNX-INDEX", "slug": "hnx-index", "chartSymbol": "HNX", "vpsCode": "02", "endDate": "2026-12-28"},
     {"name": "UPCOM", "slug": "upcom-index", "chartSymbol": "UPCOM", "vpsCode": "03"},
 ]
+
+
+def _active_index_configs(today=None):
+    """Bỏ các chỉ số đã ngừng tính (từ endDate trở đi, theo ngày giờ VN)."""
+    today = today or datetime.now(VN_TZ).strftime("%Y-%m-%d")
+    return [c for c in INDEX_CONFIGS if today < c.get("endDate", "9999-12-31")]
+
+
 INDICES_CACHE_TTL = 30  # giây
 _indices_cache = {"data": None, "ts": 0}
 
@@ -1169,11 +1183,12 @@ def get_market_indices():
     if _indices_cache["data"] is not None and now - _indices_cache["ts"] < INDICES_CACHE_TTL:
         return _indices_cache["data"]
 
-    # 4 chỉ số tải song song (giống ThreadPoolExecutor trong get_news()) — tải
+    # Các chỉ số tải song song (giống ThreadPoolExecutor trong get_news()) — tải
     # tuần tự từng khiến /api/indices mất ~40s trên Render vì mỗi chỉ số tự nó
     # đã gọi 3 API ngoài (VPS, 24hMoney, vndirect) nối tiếp nhau.
-    with ThreadPoolExecutor(max_workers=len(INDEX_CONFIGS)) as pool:
-        result = list(pool.map(_fetch_one_index, INDEX_CONFIGS))
+    configs = _active_index_configs()
+    with ThreadPoolExecutor(max_workers=len(configs)) as pool:
+        result = list(pool.map(_fetch_one_index, configs))
 
     _indices_cache["data"] = result
     _indices_cache["ts"] = now
