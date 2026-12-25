@@ -2,6 +2,163 @@
   "items": [
     {
       "date": "2026-12-25",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-25T13:04:21+07:00",
+      "title": "Bản tin trưa 25/12: VN-Index giảm 0,83% về 1.558,03, mốc quyết định là 1.550",
+      "summary": "Chốt phiên sáng 25/12, VN-Index giảm tiếp còn 1.558,03 điểm (-13,08; -0,83%), độ rộng yếu với 56 mã tăng và 241 mã giảm. Thanh khoản sáng đạt 4.949,6 tỷ, cao hơn sáng 24/12 khoảng 11% (hai nguồn khác nhau, chỉ để tham khảo). Khối ngoại bán ròng nhẹ 17,45 tỷ; chưa có số tự doanh phiên sáng. Phiên chiều nghiêng về giằng co yếu trong vùng 1.550-1.571.",
+      "key_findings": [
+        "VN-Index ở nửa dưới vùng cơ sở 1.550-1.580 của bản sáng; kịch bản tích cực chưa xuất hiện",
+        "Khối ngoại mua ròng FPT mạnh nhất (+23,95 tỷ), bán nhóm ngân hàng VPB, TCB, MBB",
+        "MBB chạm dấu hiệu dừng do ngoại bán lại, hạ từ 3,0 xuống 2,5 điểm; HPG và FPT giữ 3,5 điểm",
+        "Các dòng tiền chưa đồng thuận: tự doanh mua 5 phiên liên tiếp đến 24/12 nhưng tập trung ở STB",
+        "Đa số công ty chứng khoán khuyên chưa bắt đáy, không mua đuổi; số phiên sáng chủ yếu từ một nguồn"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 25/12",
+          "items": [
+            "Tích cực: giữ 1.550, lực cầu cuối phiên tăng, ngoại quay lại mua; lấy lại 1.571, hướng 1.580",
+            "Cơ sở (nghiêng về): cầu thấp, rung lắc, bán chưa dứt; dao động 1.550-1.571",
+            "Tiêu cực (rủi ro còn cao): thủng 1.550, bán tăng đột biến hoặc giải chấp; về 1.530, sau đó 1.500"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: sáng 25/12 bán ròng 17,45 tỷ; phiên 24/12 mua ròng khoảng 146-168 tỷ tùy nguồn. Sáng nay mua FPT 23,95, BSR 10,75, MSN 10,2, GEX 9,67, VJC 8; bán VPB 17,6, TCX 13,46, TCB 12,84, MBB 11,83, VIX 10,78 tỷ",
+            "Tự doanh: chưa có số phiên sáng; 24/12 mua ròng khoảng 334-340 tỷ, nếu loại STB thì bán ròng trên 90 tỷ",
+            "Trong nước còn lại (suy luận): phiên 24/12 khoảng -502 tỷ, là bên bán chính; phiên sáng 25/12 chưa đủ số",
+            "Thỏa thuận: chưa có số phiên sáng; 24/12 đạt 2.650,1 tỷ, giảm 36,2%",
+            "Khớp lệnh: phiên 24/12 đạt 10.426,4 tỷ, cao hơn 13,9% so với bình quân 30 phiên; phiên sáng chưa tách được",
+            "Ngành hút/rút tiền: bất động sản, xây dựng giảm mạnh sáng nay; 24/12 tiền rút khỏi viễn thông, năng lượng, thép, chứng khoán, ngân hàng. Chưa thấy ngành hút tiền rõ"
+          ]
+        },
+        {
+          "title": "Kỹ thuật & quan điểm công ty chứng khoán",
+          "items": [
+            "Vietstock Daily: xu hướng giảm, giá bám dải Bollinger dưới; tại phiên 24/12, MA5 khoảng 1.612, MA20 khoảng 1.648, MA50 khoảng 1.693 (TCBS)",
+            "Shinhan nghiêng về khả năng lùi về 1.500; Yuanta cảnh báo 1.480-1.500 nếu không sớm lấy lại 1.600",
+            "SHS dự kiến có thể hồi 1.700-1.730 đầu năm 2027"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 24/12: Dow 50.539,15 (+0,86%); S&P 500 7.430,93 (+0,71%); Nasdaq 25.187,15 (+0,63%); dầu Brent 90,8 USD (+0,17%)",
+            "Châu Á yếu khoảng trưa 25/12: Nikkei -0,6% (60.247), Shanghai -0,4% (3.569)",
+            "Mỹ và Trung Quốc gia hạn đình chiến thương mại thêm 6 tháng (công bố 23/12)",
+            "Trong nước: lãi suất huy động đảo chiều từ tháng 10/2026 sau gần một năm tăng",
+            "Từ 28/12, cổ phiếu HNX giao dịch trên HOSE; số thanh khoản, khối ngoại, độ rộng HOSE từ ngày đó khác phạm vi với các phiên trước"
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "GAS dự kiến lợi nhuận trước thuế khoảng 22,6 nghìn tỷ, gấp đôi kế hoạch",
+            "DPM dự kiến doanh thu kỷ lục 20.500 tỷ; PVI dự kiến lợi nhuận trước thuế hơn 1.900 tỷ (+31%)",
+            "VHM phát hành riêng lẻ tối đa 3.000 tỷ trái phiếu; HDX chào sàn HOSE 31/12, giá tham chiếu 38.900 đồng"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Bị khối ngoại bán ròng sáng nay: VPB 17,6 tỷ, TCB 12,84 tỷ, MBB 11,83 tỷ. VPB về 17,70 (-3,28%), đáy 52 tuần; phiên 24/12 tự doanh mua tập trung ở STB."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Giảm mạnh cùng nhóm xây dựng: NVL, IJC, PDR giảm 3-4%, AGG giảm sàn (cập nhật 10h48). VIC đi ngược thị trường, tăng 0,42% lên 237,0."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nằm trong nhóm bị rút tiền phiên 24/12, SSI giảm 3,93% còn 17,10. Sáng 25/12 khối ngoại bán ròng TCX 13,46 tỷ và VIX 10,78 tỷ."
+        },
+        {
+          "name": "Thép",
+          "view": "Bị rút tiền phiên 24/12, HPG đóng cửa 18,30, đúng đáy 52 tuần. Khối ngoại vẫn mua ròng HPG 65,6 tỷ phiên 24/12 và 141,9 tỷ trong 5 phiên."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Chưa có số mới phiên sáng; FRT giữ 2,5 điểm, ở nhóm dự bị."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "GAS dự kiến lợi nhuận trước thuế khoảng 22,6 nghìn tỷ, gấp đôi kế hoạch; khối ngoại mua ròng BSR 10,75 tỷ sáng nay. PVT giữ 2,5 điểm, chưa có số mới."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Khối ngoại mua ròng MSN 31,3 tỷ phiên 24/12 và thêm 10,2 tỷ sáng 25/12."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "HPG",
+          "note": "3,5 điểm (không đổi). Ngoại mua 65,6 tỷ phiên 24/12, 10 phiên +235,6 tỷ; lãi quý 3 hơn 8.200 tỷ (+106%). Theo dõi khi VN-Index trên 1.550; dừng nếu đóng cửa dưới 18,30 hoặc ngoại bán lại."
+        },
+        {
+          "ticker": "FPT",
+          "note": "3,5 điểm (không đổi). Ngoại mua 43,6 tỷ phiên 24/12 và 23,95 tỷ sáng 25/12; giá 24/12 là 45,50 (-3,91%). Theo dõi khi VN-Index trên 1.550; dừng nếu đóng cửa dưới 43,50."
+        },
+        {
+          "ticker": "MBB",
+          "note": "2,5 điểm (giảm từ 3,0). Đã chạm dấu hiệu dừng: ngoại bán 11,83 tỷ sáng nay, 10 phiên đến 24/12 bán 143,0 tỷ; giá 17,10 (-0,58%, lúc 10h09). Chỉ xem lại khi VN-Index lấy lại 1.580."
+        },
+        {
+          "ticker": "FRT",
+          "note": "2,5 điểm (không đổi), dự bị; chưa có số mới."
+        },
+        {
+          "ticker": "PVT",
+          "note": "2,5 điểm (không đổi), dự bị; chưa có số mới."
+        },
+        {
+          "ticker": "VPB",
+          "note": "2,0 điểm (không đổi). Giá 17,70 (-3,28%), đáy 52 tuần, 1 tuần giảm 10,4%; ngoại bán 17,6 tỷ sáng nay."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0 điểm (không đổi). Giá 50,0 (-3,29%, phiên 24/12); ngoại bán 2 phiên, 5 phiên vẫn +39,4 tỷ."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,5 điểm (không đổi). Giá 17,10 (-3,93%, phiên 24/12); ngoại 5 phiên +83,1 tỷ."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Chưa chấm điểm. Giá 237,0 (+0,42%, lúc 13h01), đi ngược thị trường; ngoại mua 2 phiên đến 24/12."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chưa chấm điểm. Giá 20,00 (-1,23%, lúc 13h01); ngoại bán 18,9 tỷ phiên 24/12."
+        },
+        {
+          "ticker": "POW",
+          "note": "TCBS khuyến nghị nắm giữ."
+        }
+      ],
+      "action_items": [
+        "Chiều nay chưa bắt đáy: chỉ coi là hồi đáng tin khi VN-Index lấy lại 1.580-1.600 kèm khớp lệnh cao",
+        "Nếu thủng 1.550: rà soát ngay tỷ lệ ký quỹ và mức cắt lỗ đã đặt cho vị thế đang giữ",
+        "Cuối phiên kiểm tra: FPT còn được ngoại mua không, HPG có giữ 18,30 không, MBB có hết bị bán không"
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "Báo Nghệ An",
+        "Tin nhanh chứng khoán (TNCK)",
+        "Vietstock",
+        "Investing",
+        "index.vn",
+        "VnEconomy",
+        "AP",
+        "Kaohoon",
+        "CafeF"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-25",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
