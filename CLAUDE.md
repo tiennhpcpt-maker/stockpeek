@@ -34,6 +34,11 @@ Kiểm tra cú pháp trước khi commit:
 python3 -m py_compile server.py
 ```
 
+Chạy kiểm thử (chỉ dùng thư viện chuẩn, không cần mạng, ~2 giây) trước khi commit thay đổi `server.py`:
+```bash
+python3 -m unittest discover -s tests
+```
+
 ## 4. Tóm tắt logic cốt lõi
 
 Không có khái niệm "trọng số" trong app này. Hai cụm logic đáng chú ý nhất:
