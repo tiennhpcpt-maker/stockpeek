@@ -51,6 +51,7 @@ Không có khái niệm "trọng số" trong app này. Hai cụm logic đáng ch
 - **Không giả định có database hay ORM nào.** Mọi "ghi dữ liệu" thực chất là gọi GitHub Contents API (`update_github_file` trong `server.py`), có cơ chế retry khi gặp xung đột ghi đồng thời (HTTP 409) — không tự ý thay bằng cách lưu file cục bộ, dữ liệu sẽ mất khi Render restart (đĩa free tier không bền).
 - **Không xoá cơ chế admin gốc qua `ADMIN_EMAILS`.** Đây là chốt chặn tránh việc admin tự khoá quyền của chính mình qua UI — xem [auth_and_admin.md](.claude/docs/auth_and_admin.md) trước khi đổi logic phân quyền.
 - **Không tăng độ trễ cache tin tức (`NEWS_CACHE_TTL`) mà không cân nhắc việc tải RSS chạy song song** (`ThreadPoolExecutor` trong `get_news()`) — cache ngắn + tải tuần tự từng gây timeout thật trên production.
+- **Mỗi tháng 12 phải bổ sung ngày nghỉ giao dịch năm sau vào `MARKET_HOLIDAYS`** (`server.py`, theo thông báo của HOSE; hiện đã có hết 2027) — thiếu thì web ghi "Trong phiên" vào ngày nghỉ. Chi tiết: [date_logic.md](.claude/docs/date_logic.md).
 
 ## 6. Tài liệu bổ sung
 

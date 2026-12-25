@@ -5,6 +5,7 @@ Mở trình duyệt: http://127.0.0.1:8787
 """
 import base64
 import difflib
+import functools
 import hashlib
 import hmac
 import html
@@ -61,6 +62,8 @@ INGEST_FAIL_WINDOW = 60 * 60  # giây
 NEWS_CACHE_TTL = 60  # 1 phút - để Tin nóng/Tin trực tiếp cập nhật gần thời gian thực
 _news_cache = {}  # key: (category, tuple(sorted urls)) -> {"data", "ts", "expires"}
 _news_fetch_locks = {}  # key -> Lock (single-flight theo key, tách khỏi cache)
+NEWS_STALE_TTL = 15 * 60  # giây: quá NEWS_CACHE_TTL nhưng chưa tới mốc này thì trả ngay bản cũ, tải bản mới ở nền
+NEWS_WARM_INTERVAL = 5 * 60  # giây: làm nóng tin nguồn mặc định (phải nhỏ hơn NEWS_STALE_TTL)
 NEWS_ERROR_CACHE_TTL = 15  # giây: kết quả toàn lỗi chỉ cache ngắn
 _news_cache_meta_lock = threading.Lock()
 
@@ -1253,9 +1256,29 @@ def _sector_stats(by_ticker, with_tickers=False):
     return out
 
 
+# Ngày thường sàn nghỉ lễ (HOSE công bố mỗi năm vào tháng 12) — BỔ SUNG HẰNG NĂM. Ngày nghỉ
+# chưa kịp thêm vẫn được _ensure_new_session() chặn khi tạo báo cáo cuối phiên.
+MARKET_HOLIDAYS = {
+    "2026-11-24",                                                          # Ngày Văn hóa Việt Nam
+    "2027-01-01",                                                          # Tết Dương lịch
+    "2027-02-04", "2027-02-05", "2027-02-08", "2027-02-09", "2027-02-10",  # Tết Đinh Mùi
+    "2027-04-16",                                                          # Giỗ Tổ Hùng Vương
+    "2027-04-30", "2027-05-03",                                            # 30/4, 1/5 (nghỉ bù)
+    "2027-07-27",                                                          # Ngày Thương binh - Liệt sĩ
+    "2027-09-02", "2027-09-03",                                            # Quốc khánh
+    "2027-11-24",                                                          # Ngày Văn hóa Việt Nam
+}
+
+
+def _is_market_holiday(now_vn):
+    return now_vn.strftime("%Y-%m-%d") in MARKET_HOLIDAYS
+
+
 def _trading_status(now_vn):
     if now_vn.weekday() >= 5:
         return "closed", "Nghỉ cuối tuần"
+    if _is_market_holiday(now_vn):
+        return "closed", "Nghỉ lễ"
     hm = now_vn.hour * 60 + now_vn.minute
     if hm < 9 * 60:
         return "pre", "Chưa mở cửa"
@@ -1551,6 +1574,24 @@ def _report_market_block(date_label):
     return {"indices": indices, "sectors": sectors, "movers": movers, "summary": " ".join(lines)}
 
 
+class NoNewSession(Exception):
+    """Số liệu cuối phiên y hệt phiên trước: hôm nay sàn không giao dịch."""
+
+
+def _ensure_new_session(report, previous_reports):
+    """VPS vẫn trả số của phiên gần nhất trong ngày nghỉ. VN-Index lẫn giá trị giao dịch
+    trùng khít báo cáo cuối phiên của ngày trước thì đó không phải phiên mới (đã xảy ra 24/11/2026)."""
+    def vnindex(r):
+        idx = next((i for i in (r.get("market") or {}).get("indices") or [] if i.get("name") == "VN-INDEX"), {})
+        return idx.get("value"), idx.get("tradingValue")
+
+    current = vnindex(report)
+    prev = next((r for r in (previous_reports or [])
+                 if r.get("session") == "afternoon" and r.get("date", "") < report["date"]), None)
+    if prev and all(current) and current == vnindex(prev):
+        raise NoNewSession(f"Số liệu trùng khít phiên {prev['date']} — hôm nay không có phiên giao dịch mới")
+
+
 def compute_daily_report(session, previous_reports=None):
     now_vn = datetime.now(VN_TZ)
     date_label = now_vn.strftime("%d/%m")
@@ -1567,6 +1608,7 @@ def compute_daily_report(session, previous_reports=None):
     if session == "afternoon":
         report["title"] = f"Báo cáo cuối phiên {date_label}"
         report["market"] = _report_market_block(date_label)
+        _ensure_new_session(report, previous_reports)
     else:
         # 8:30 chưa mở cửa — giá VPS lúc này chưa khớp lệnh, nên lấy lại số liệu
         # cuối phiên gần nhất đã lưu thay vì tính từ giá chưa có ý nghĩa.
@@ -1576,7 +1618,9 @@ def compute_daily_report(session, previous_reports=None):
             report["market"] = prev["market"]
             report["market_from"] = prev["date"]
     headline = ""
-    if news:
+    if news and news[0]["sourceCount"] < 2:
+        headline = f"Tin mới nhất: \"{news[0]['title']}\"."
+    elif news:
         headline = f"Tin được nhiều nguồn đưa nhất: \"{news[0]['title']}\" ({news[0]['sourceCount']} nguồn)."
     market_summary = (report.get("market") or {}).get("summary", "")
     if session == "morning" and market_summary:
@@ -1648,7 +1692,7 @@ def generate_daily_report(session):
 
 def _daily_report_tick():
     now_vn = datetime.now(VN_TZ)
-    if now_vn.weekday() >= 5:
+    if now_vn.weekday() >= 5 or _is_market_holiday(now_vn):
         return
     today = now_vn.strftime("%Y-%m-%d")
     for session, hh, mm, until_h in DAILY_REPORT_SLOTS:
@@ -1662,8 +1706,13 @@ def _daily_report_tick():
             _daily_report_last_attempt[key] = time.time()
             continue
         _daily_report_last_attempt[key] = time.time()
-        with _daily_report_lock:
-            generate_daily_report(session)
+        try:
+            with _daily_report_lock:
+                generate_daily_report(session)
+        except NoNewSession as e:
+            # Vẫn thử lại theo DAILY_REPORT_RETRY_SECONDS (phòng khi VPS chỉ cập nhật chậm).
+            print(f"[daily-report] Bỏ qua {today} ({session}): {e}")
+            continue
         print(f"[daily-report] Đã tạo báo cáo {today} ({session})")
 
 
@@ -1701,6 +1750,24 @@ def start_market_warmer():
     if os.environ.get("MARKET_WARMER", "1") == "0":
         return
     threading.Thread(target=_market_warm_loop, name="market-warm", daemon=True).start()
+
+
+def _news_warm_loop():
+    """Giữ sẵn tin của nguồn mặc định: lượt tải nguội mất 14-20s trên Render, không có luồng
+    này thì người mở trang đầu tiên sau một lúc vắng khách phải chờ trọn lượt đó."""
+    while True:
+        for category in ("stock", "tech"):
+            try:
+                get_news(category=category)
+            except Exception as e:
+                print(f"[news-warm] Lỗi {category}: {e}")
+        time.sleep(NEWS_WARM_INTERVAL)
+
+
+def start_news_warmer():
+    if os.environ.get("NEWS_WARMER", "1") == "0":
+        return
+    threading.Thread(target=_news_warm_loop, name="news-warm", daemon=True).start()
 
 
 def start_daily_report_scheduler():
@@ -1762,18 +1829,29 @@ def strip_html(s):
     return html.unescape(text).strip()
 
 
+_translate_cache = {}  # văn bản gốc -> bản dịch; tin cũ lặp lại mỗi lượt tải nên khỏi dịch lại
+TRANSLATE_CACHE_MAX = 1000
+
+
 def translate_to_vi(text):
     """Dịch văn bản sang tiếng Việt bằng endpoint dịch miễn phí của Google.
     Nếu lỗi (mạng, giới hạn truy vấn...) thì trả về nguyên văn gốc."""
     if not text:
         return text
+    cached = _translate_cache.get(text)
+    if cached:
+        return cached
     try:
         params = urlencode({"client": "gtx", "sl": "auto", "tl": "vi", "dt": "t", "q": text})
         url = f"https://translate.googleapis.com/translate_a/single?{params}"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=6) as resp:
             data = json.loads(resp.read().decode("utf-8"))
-        return "".join(seg[0] for seg in data[0] if seg and seg[0])
+        translated = "".join(seg[0] for seg in data[0] if seg and seg[0])
+        if len(_translate_cache) >= TRANSLATE_CACHE_MAX:
+            _translate_cache.clear()
+        _translate_cache[text] = translated
+        return translated
     except Exception:
         return text
 
@@ -1795,6 +1873,12 @@ def _normalize_title(title):
 SAME_STORY_RATIO = 0.55
 
 
+@functools.lru_cache(maxsize=40_000)
+def _title_ratio(a, b):
+    """Tốn CPU (hàng nghìn cặp mỗi lượt tải) mà phần lớn tiêu đề lặp lại ở lượt sau, nên nhớ kết quả."""
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
 def cluster_news_items(items):
     """Gộp các tin có tiêu đề giống nhau (khả năng cùng 1 sự kiện do nhiều
     nguồn đưa tin) thành 1 nhóm, để hiển thị 1 thẻ kèm trích dẫn từng nguồn."""
@@ -1804,7 +1888,7 @@ def cluster_news_items(items):
         best_cluster = None
         best_ratio = 0
         for c in clusters:
-            ratio = difflib.SequenceMatcher(None, norm, c["norm"]).ratio()
+            ratio = _title_ratio(norm, c["norm"])
             if ratio > best_ratio:
                 best_ratio = ratio
                 best_cluster = c
@@ -1821,7 +1905,8 @@ def cluster_news_items(items):
             "title": primary["title"],
             "summary": primary["summary"],
             "pubDate": group[0]["pubDate"],
-            "sourceCount": len(group),
+            # Đếm số BÁO khác nhau, không đếm số bài: 1 báo đăng 2 bài gần giống vẫn là 1 nguồn.
+            "sourceCount": len({g["source"] for g in group}),
             "sources": [
                 {"source": g["source"], "title": g["title"], "link": g["link"], "pubDate": g["pubDate"]}
                 for g in group
@@ -1889,45 +1974,69 @@ def get_news(sources=None, category="stock", user_source=False):
         return cached["data"]
 
     # refreshHotNews() và refreshLiveNews() ở client cùng gọi /api/news cho
-    # cùng category gần như đồng thời (lúc tải trang, và mỗi 60s trùng
-    # NEWS_CACHE_TTL) - khoá theo key để request đến sau đợi request đang
-    # fetch xong rồi dùng chung kết quả, thay vì cả 2 cùng miss cache và tự
-    # fetch+dịch trùng lặp toàn bộ nguồn. Khoá nằm ở bảng RIÊNG (_news_fetch_locks),
+    # cùng category gần như đồng thời - khoá theo key để mỗi lúc chỉ có 1 lượt
+    # tải + dịch cho 1 tập nguồn. Khoá nằm ở bảng RIÊNG (_news_fetch_locks),
     # không nằm trong mục cache: xoá/đẩy mục cache ra không làm mất khoá của lượt đang
     # tải, nên không thể ép nhiều lượt tải + dịch lại cùng lúc cho 1 key.
     with _news_cache_meta_lock:
         fetch_lock = _news_fetch_locks.setdefault(key, threading.Lock())
 
+    # Hết hạn chưa lâu: trả ngay bản đang có, tải bản mới ở nền. Đang có lượt tải
+    # khác (không lấy được khoá) thì chỉ cần trả bản cũ.
+    if cached and time.time() - cached["ts"] < NEWS_STALE_TTL:
+        if fetch_lock.acquire(blocking=False):
+            def refresh():
+                try:
+                    _fetch_news(key, sources, user_source)
+                except Exception as e:
+                    print(f"[news] Lỗi tải nền: {e}")
+                finally:
+                    fetch_lock.release()
+            try:
+                threading.Thread(target=refresh, name="news-refresh", daemon=True).start()
+            except Exception:
+                fetch_lock.release()
+        return cached["data"]
+
     with fetch_lock:
         cached = _news_cache.get(key)
         if cached and time.time() < cached["expires"]:
             return cached["data"]
+        return _fetch_news(key, sources, user_source)
 
-        items = []
-        errors = []
-        if sources:
-            fetch_one = lambda src: _fetch_source_items(src, user_source=user_source)
-            with ThreadPoolExecutor(max_workers=len(sources)) as pool:
-                for src_items, err in pool.map(fetch_one, sources):
-                    items.extend(src_items)
-                    if err:
-                        errors.append(err)
 
-        merged = cluster_news_items(items)
-        data = {"items": merged, "errors": errors}
-        # Lượt tải hỏng toàn bộ (không có tin nào nhưng có lỗi) chỉ cache ngắn, để sự cố
-        # tạm thời của nguồn không làm trống tin của mọi người trọn NEWS_CACHE_TTL.
-        ttl = NEWS_ERROR_CACHE_TTL if (errors and not merged) else NEWS_CACHE_TTL
-        now = time.time()
-        with _news_cache_meta_lock:
-            _news_cache[key] = {"data": data, "ts": now, "expires": now + ttl}
-            if len(_news_cache) > 30:
-                oldest = min((k for k in _news_cache if k != key), key=lambda k: _news_cache[k]["ts"])
-                del _news_cache[oldest]
-                lock = _news_fetch_locks.get(oldest)
-                if lock is not None and not lock.locked():
-                    del _news_fetch_locks[oldest]
-        return data
+def _fetch_news(key, sources, user_source):
+    """Tải + gộp tin rồi ghi cache. Nơi gọi phải đang giữ khoá của key."""
+    items = []
+    errors = []
+    if sources:
+        fetch_one = lambda src: _fetch_source_items(src, user_source=user_source)
+        with ThreadPoolExecutor(max_workers=len(sources)) as pool:
+            for src_items, err in pool.map(fetch_one, sources):
+                items.extend(src_items)
+                if err:
+                    errors.append(err)
+
+    merged = cluster_news_items(items)
+    data = {"items": merged, "errors": errors}
+    ts = now = time.time()
+    ttl = NEWS_CACHE_TTL
+    if errors and not merged:
+        # Lượt tải hỏng toàn bộ chỉ cache ngắn, và giữ lại tin cũ còn dùng được (ts cũ, để
+        # vẫn hết hạn đúng NEWS_STALE_TTL) thay vì làm trống tin của mọi người.
+        ttl = NEWS_ERROR_CACHE_TTL
+        old = _news_cache.get(key)
+        if old and old["data"]["items"] and now - old["ts"] < NEWS_STALE_TTL:
+            data, ts = old["data"], old["ts"]
+    with _news_cache_meta_lock:
+        _news_cache[key] = {"data": data, "ts": ts, "expires": now + ttl}
+        if len(_news_cache) > 30:
+            oldest = min((k for k in _news_cache if k != key), key=lambda k: _news_cache[k]["ts"])
+            del _news_cache[oldest]
+            lock = _news_fetch_locks.get(oldest)
+            if lock is not None and not lock.locked():
+                del _news_fetch_locks[oldest]
+    return data
 
 
 def _compute_app_version():
@@ -2505,6 +2614,8 @@ class Handler(BaseHTTPRequestHandler):
                 with _daily_report_lock:
                     report = generate_daily_report(session)
                 self._send_json({"ok": True, "data": report})
+            except NoNewSession as e:
+                self._send_json({"ok": False, "error": str(e)}, 409)
             except Exception as e:
                 self._send_server_error(e)
             return
@@ -2893,6 +3004,7 @@ if __name__ == "__main__":
     server = LimitedThreadingHTTPServer((HOST, PORT), Handler)
     start_daily_report_scheduler()
     start_market_warmer()
+    start_news_warmer()
     print(f"stockPeek đang chạy tại http://{HOST}:{PORT}  (Ctrl+C để dừng)")
     try:
         server.serve_forever()
