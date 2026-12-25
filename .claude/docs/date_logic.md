@@ -17,6 +17,10 @@ Lấy giờ VN hiện tại khi cập nhật thủ công các file này:
 TZ='Asia/Ho_Chi_Minh' date +"%Y-%m-%dT%H:%M:%S+07:00"
 ```
 
+## Ngày nghỉ giao dịch
+
+`MARKET_HOLIDAYS` trong `server.py` là danh sách ngày thường sàn nghỉ lễ, nhập tay mỗi tháng 12 theo thông báo của HOSE. Ngày nghỉ: nhãn phiên là "Nghỉ lễ" và không tự tạo báo cáo ngày. Lưới an toàn cho ngày chưa kịp nhập: `_ensure_new_session()` từ chối tạo báo cáo cuối phiên khi VN-Index và giá trị giao dịch trùng khít báo cáo cuối phiên ngày trước (VPS vẫn trả số phiên cũ — từng tạo báo cáo sai ngày 24/11/2026).
+
 ## Cron GitHub Actions luôn khai báo bằng UTC — quy đổi thủ công khi đọc/sửa
 
 `.github/workflows/update-market-overview.yml` khai báo:

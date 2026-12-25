@@ -299,8 +299,8 @@ function renderHotNews(items, category = "stock") {
   }
   list.innerHTML = items
     .map((it, i) => {
-      const chips = it.sources
-        .map((s) => `<span class="source-chip">📰 ${escapeHtml(s.source)}</span>`)
+      const chips = [...new Set(it.sources.map((s) => s.source))]
+        .map((name) => `<span class="source-chip">📰 ${escapeHtml(name)}</span>`)
         .join("");
       const multiBadge =
         it.sourceCount > 1 ? `<span class="multi-badge">${it.sourceCount} nguồn đưa tin</span>` : "";
@@ -836,7 +836,7 @@ function renderReportNews(news) {
       const href = safeUrl(n.link);
       const title = escapeHtml(n.title);
       return `<li>${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener">${title}</a>` : title}
-        <span class="rn-meta">${n.sourceCount} nguồn · ${escapeHtml((n.sources || []).join(", "))} · ${escapeHtml(timeAgo(n.pubDate))}</span></li>`;
+        <span class="rn-meta">${(n.sources || []).length || n.sourceCount} nguồn · ${escapeHtml((n.sources || []).join(", "))} · ${escapeHtml(timeAgo(n.pubDate))}</span></li>`;
     })
     .join("");
   return `<div class="overview-block"><div class="overview-block-title">Tin nổi bật (nhiều nguồn cùng đưa)</div><ul class="report-news">${items}</ul></div>`;
