@@ -2,6 +2,454 @@
   "items": [
     {
       "schema_version": 1,
+      "week_id": "2026-W52",
+      "partial": false,
+      "period": {
+        "from": "2026-12-21",
+        "to": "2026-12-25",
+        "label": "21-25/12/2026"
+      },
+      "generated_at": "2026-12-26T11:30:00+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức, không phải khuyến nghị đầu tư.",
+      "summary": {
+        "headline": "VN-Index tuần 21-25/12 giảm 70,19 điểm (4,27%) xuống 1.573,14, mất mốc 1.600; khối ngoại bán ròng khoảng 914 tỷ đồng.",
+        "vnindex_close": 1573.14,
+        "vnindex_week_change": -70.19,
+        "vnindex_week_pct": -4.27,
+        "prev_week_close": 1643.33,
+        "foreign_net_week_bn": {
+          "hose": -966.6,
+          "all_markets": -913.9
+        },
+        "support": "1.570-1.580 (ASEANSC); 1.500-1.540 nếu bị bán mạnh (SHS)",
+        "resistance": "1.590-1.600 (ASEANSC)"
+      },
+      "days": [
+        {
+          "date": "2026-12-21",
+          "weekday": "Thứ Hai",
+          "vnindex": {
+            "close": 1618.66,
+            "change": -24.67,
+            "pct": -1.5
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": null
+          },
+          "liquidity_hose_bn": 14722,
+          "foreign_hose_bn": -765.46,
+          "foreign_all_bn": -761.7,
+          "top_foreign_buy": [
+            "FPT ~114",
+            "VNM ~100",
+            "SSI ~48"
+          ],
+          "top_foreign_sell": [
+            "VJC ~525",
+            "HDB ~102",
+            "TCB ~100"
+          ],
+          "sectors_up": [
+            "Y tế",
+            "Chăn nuôi",
+            "Nước và môi trường"
+          ],
+          "sectors_down": [
+            "Khai khoáng",
+            "Hóa chất cơ bản",
+            "Dịch vụ tư vấn"
+          ],
+          "notable": [
+            "31/35 nhóm ngành giảm",
+            "VPB -4,3%",
+            "TCB -3,71%"
+          ],
+          "levels": null,
+          "tag": "Giảm mạnh"
+        },
+        {
+          "date": "2026-12-22",
+          "weekday": "Thứ Ba",
+          "vnindex": {
+            "close": 1619.59,
+            "change": 0.93,
+            "pct": 0.06
+          },
+          "vn30": {
+            "close": 1712.07
+          },
+          "hnx": {
+            "close": 244.24
+          },
+          "upcom": {
+            "close": 119.39
+          },
+          "liquidity_hose_bn": 14559,
+          "foreign_hose_bn": 360.02,
+          "foreign_all_bn": 384.93,
+          "top_foreign_buy": [
+            "FPT ~91",
+            "VPB ~81",
+            "ACB ~58"
+          ],
+          "top_foreign_sell": [
+            "VIC ~51",
+            "CTG ~22",
+            "BSR ~21"
+          ],
+          "sectors_up": [
+            "Dịch vụ ăn uống - lưu trú",
+            "Chứng khoán",
+            "Khai khoáng"
+          ],
+          "sectors_down": [
+            "Hàng không",
+            "Thủy sản",
+            "Phân bón"
+          ],
+          "notable": [
+            "Dứt chuỗi 5 phiên giảm"
+          ],
+          "levels": null,
+          "tag": "Đảo chiều cuối phiên"
+        },
+        {
+          "date": "2026-12-23",
+          "weekday": "Thứ Tư",
+          "vnindex": {
+            "close": 1605.59,
+            "change": -14.0,
+            "pct": -0.86
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": 245.72
+          },
+          "upcom": {
+            "close": null
+          },
+          "liquidity_hose_bn": 10846,
+          "foreign_hose_bn": -229.83,
+          "foreign_all_bn": -245.06,
+          "top_foreign_buy": [],
+          "top_foreign_sell": [],
+          "sectors_up": [],
+          "sectors_down": [],
+          "notable": [
+            "Phiên cuối của cổ phiếu niêm yết trên HNX",
+            "BSR -3,42%, VHM -3,14%"
+          ],
+          "levels": null,
+          "tag": "Giảm"
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thứ Năm",
+          "vnindex": {
+            "close": 1571.11,
+            "change": -34.48,
+            "pct": -2.15
+          },
+          "vn30": {
+            "close": 1661.39
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": 119.49
+          },
+          "liquidity_hose_bn": 13077,
+          "foreign_hose_bn": 167.69,
+          "foreign_all_bn": 189.68,
+          "top_foreign_buy": [
+            "HPG ~60",
+            "FPT ~44",
+            "MBB ~33"
+          ],
+          "top_foreign_sell": [
+            "TCX ~57",
+            "SHB ~29",
+            "VPB ~26"
+          ],
+          "sectors_up": [],
+          "sectors_down": [
+            "Dịch vụ tài chính",
+            "Bất động sản",
+            "Ngân hàng"
+          ],
+          "notable": [
+            "288 mã giảm, 46 mã tăng trên HOSE",
+            "BSR -5,57%, GAS -5,16%"
+          ],
+          "levels": null,
+          "tag": "Thủng 1.600"
+        },
+        {
+          "date": "2026-12-25",
+          "weekday": "Thứ Sáu",
+          "vnindex": {
+            "close": 1573.14,
+            "change": 2.03,
+            "pct": 0.13
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": null
+          },
+          "liquidity_hose_bn": 13031,
+          "foreign_hose_bn": -499.02,
+          "foreign_all_bn": -481.74,
+          "top_foreign_buy": [
+            "FPT ~92",
+            "CTG ~68",
+            "STB ~62"
+          ],
+          "top_foreign_sell": [
+            "VIC ~464",
+            "MBB ~67",
+            "MSB ~57"
+          ],
+          "sectors_up": [
+            "Công nghệ",
+            "Công nghiệp",
+            "Bất động sản"
+          ],
+          "sectors_down": [],
+          "notable": [
+            "FPT +3,52%",
+            "TCB -2,4%"
+          ],
+          "levels": {
+            "support": "1.570-1.580 (ASEANSC)",
+            "resistance": "1.590-1.600 (ASEANSC)"
+          },
+          "tag": "Hồi nhẹ"
+        }
+      ],
+      "sector_flows": [
+        {
+          "sector": "Ngân hàng",
+          "status": "Lực cản lớn nhất",
+          "signal": -1,
+          "tickers": [
+            "HDB",
+            "TCB",
+            "VCB",
+            "VPB",
+            "KLB",
+            "STB",
+            "CTG"
+          ],
+          "evidence": "ACB Securities: ngân hàng gây áp lực lớn nhất. Phiên 21/12 VPB -4,3%, TCB -3,71%; phiên 24/12 ngành -1,7%, 22/27 mã giảm. Khối ngoại bán ròng tuần HDB ~291 tỷ, TCB ~181 tỷ, VCB ~147 tỷ. Ngược dòng: KLB +16,81% cả tuần.",
+          "outlook": "Còn phân hóa; STB, CTG hồi phiên 25/12, cần thêm phiên xác nhận."
+        },
+        {
+          "sector": "Chứng khoán",
+          "status": "Giảm sâu phiên 24/12",
+          "signal": -1,
+          "tickers": [
+            "SSI",
+            "VND",
+            "VCI",
+            "TCX",
+            "FTS"
+          ],
+          "evidence": "Dịch vụ tài chính khoảng -3% phiên 24/12; TCX bị khối ngoại bán ròng ~137 tỷ cả tuần. Ngược dòng: phiên 22/12 nhóm tăng mạnh, SSI được ngoại mua ròng.",
+          "outlook": "Theo dõi thanh khoản; FTS đi ngược nhóm trong phiên 24-25/12."
+        },
+        {
+          "sector": "Bất động sản",
+          "status": "Bán mạnh, hồi nhẹ",
+          "signal": -1,
+          "tickers": [
+            "VIC",
+            "VHM",
+            "DIG",
+            "DXG",
+            "TCH"
+          ],
+          "evidence": "Phiên 21/12 nhiều mã giảm trên 4%; phiên 24/12 ngành -1,97%, DIG, DXG giảm sàn; phiên 25/12 +0,42%. VIC bị ngoại bán ròng ~464 tỷ riêng phiên 25/12.",
+          "outlook": "Nhịp hồi mới một phiên, chưa đủ xác nhận."
+        },
+        {
+          "sector": "Công nghệ",
+          "status": "Khối ngoại gom FPT",
+          "signal": 1,
+          "tickers": [
+            "FPT",
+            "ELC",
+            "CMG"
+          ],
+          "evidence": "FPT được mua ròng nhiều nhất tuần ~349 tỷ; phiên 25/12 ngành +2,93%, FPT +3,52%. Phiên 24/12 FPT -3,91%, CMG giảm sàn.",
+          "outlook": "Điểm sáng về dòng vốn ngoại nhưng giá còn biến động."
+        },
+        {
+          "sector": "Dầu khí",
+          "status": "Bị bán",
+          "signal": -1,
+          "tickers": [
+            "BSR",
+            "PLX",
+            "GAS",
+            "PVT"
+          ],
+          "evidence": "Phiên 24/12 BSR -5,57%, PLX -5,17%, GAS -5,16%, PVT -4,89%; phiên 23/12 BSR -3,42%. Chưa có số cả tuần của ngành.",
+          "outlook": "Đảo chiều so với tuần trước; chờ tín hiệu ổn định."
+        },
+        {
+          "sector": "Thép",
+          "status": "Ngoại mua HPG, giá giảm",
+          "signal": 0,
+          "tickers": [
+            "HPG",
+            "HSG",
+            "NKG"
+          ],
+          "evidence": "HPG được ngoại mua ròng ~116 tỷ cả tuần; phiên 24/12 HPG -3,17%, NKG -3,11%, HSG giảm trên 5%.",
+          "outlook": "Tín hiệu trái chiều, chưa đủ kết luận."
+        },
+        {
+          "sector": "Tiêu dùng - Thực phẩm",
+          "status": "Phân hóa",
+          "signal": 0,
+          "tickers": [
+            "VNM",
+            "MSN",
+            "MCH",
+            "BHN"
+          ],
+          "evidence": "VNM được ngoại mua ròng ~180 tỷ, MSN nằm trong nhóm mua ròng tuần; phiên 24/12 BHN giảm sàn, MCH +1,94%.",
+          "outlook": "Có tính phòng thủ ở một số mã, chưa đồng đều."
+        },
+        {
+          "sector": "Bán lẻ",
+          "status": "PNJ đảo chiều",
+          "signal": -1,
+          "tickers": [
+            "PNJ",
+            "MWG"
+          ],
+          "evidence": "PNJ giảm gần 16% trong tuần sau khi tăng gần 20% tuần trước. Chưa có số cả ngành.",
+          "outlook": "Rủi ro chốt lời đã xảy ra; chờ giá cân bằng."
+        },
+        {
+          "sector": "Hàng không",
+          "status": "VJC bị ngoại bán mạnh",
+          "signal": -1,
+          "tickers": [
+            "VJC"
+          ],
+          "evidence": "VJC bị khối ngoại bán ròng ~544 tỷ cả tuần, nhiều nhất thị trường về giá trị, trong đó ~525 tỷ ở phiên 21/12.",
+          "outlook": "Theo dõi giao dịch thỏa thuận của khối ngoại."
+        }
+      ],
+      "watchlist": [
+        {
+          "ticker": "FPT",
+          "sector": "Công nghệ",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng ~349 tỷ đồng, nhiều nhất thị trường. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "VNM",
+          "sector": "Tiêu dùng - Thực phẩm",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng ~180 tỷ đồng. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "HPG",
+          "sector": "Thép",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng ~116 tỷ đồng dù giá giảm mạnh phiên 24/12. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "VJC",
+          "sector": "Hàng không",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ròng ~544 tỷ đồng. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "HDB",
+          "sector": "Ngân hàng",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ròng ~291 tỷ đồng (khoảng 15,4 triệu cp). Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": null
+        },
+        {
+          "ticker": "KLB",
+          "sector": "Ngân hàng",
+          "signal": "RỦI RO",
+          "reason": "Tăng 16,81% trong tuần, tuần thứ 4 liên tiếp trong nhóm tăng mạnh; rủi ro chốt lời. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": 16.81
+        },
+        {
+          "ticker": "PNJ",
+          "sector": "Bán lẻ",
+          "signal": "RỦI RO",
+          "reason": "Giảm gần 16% sau khi tăng mạnh tuần trước. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": -16
+        },
+        {
+          "ticker": "FIT",
+          "sector": "Khác",
+          "signal": "RỦI RO",
+          "reason": "Giảm 21,33%, giảm 5 phiên liên tiếp. Tín hiệu dòng tiền/giá, chưa phải khuyến nghị của CTCK.",
+          "week_pct": -21.33
+        }
+      ],
+      "outlook": {
+        "base_case": "VN-Index mất mốc 1.600, chỉ hồi nhẹ 2,03 điểm phiên cuối tuần; xu hướng ngắn hạn yếu. SHS cho rằng có thể hồi để kiểm định lại 1.580-1.600, ABS xem đóng cửa dưới 1.581 là kịch bản hồi phục thất bại.",
+        "risks": [
+          "Tỷ lệ cổ phiếu trên đường MA20 giảm còn khoảng 18% từ khoảng 36% tuần trước.",
+          "Khối ngoại còn bán ròng, tập trung ở VJC và nhóm ngân hàng.",
+          "Gần 300 mã HNX giao dịch trên HOSE từ 28/12 với biên độ 7%, có thể biến động khi chuyển sàn."
+        ],
+        "actions": [
+          "Theo dõi vùng 1.570-1.580; mất vùng này thì xem xét kịch bản 1.500-1.540.",
+          "Chờ thanh khoản và độ rộng cải thiện trước khi tăng tỷ trọng, tránh mua đuổi nhịp hồi.",
+          "Rà soát mã HNX đang nắm: từ 28/12 ở sàn HOSE, biên độ 7%."
+        ]
+      },
+      "data_quality": [
+        "Toàn bộ cổ phiếu niêm yết HNX chỉ giao dịch 3 phiên (21-23/12), tạm ngừng 24-25/12, sang HOSE và vào rổ VN-Index từ 28/12/2026. Phần trăm tuần của mã HNX tính tới giá đóng cửa 23/12.",
+        "HNX-Index số cuối, ngày 23/12/2026: 245,72 điểm; ngừng tính từ 28/12/2026.",
+        "Khối ngoại và thanh khoản toàn thị trường ngày 24-25/12 thiếu phần HNX, lưu ý khi so với tuần trước.",
+        "Khối ngoại toàn thị trường -913,9 tỷ là tổng HOSE, HNX, UPCoM (Tinnhanhchungkhoan). Khối ngoại phiên 24/12 lệch giữa nguồn (159-246 tỷ), dùng 167,69 tỷ.",
+        "Thanh khoản HOSE cả tuần 66.234 tỷ (Công Luận); số phiên 25/12 là 13.031 tỷ, có nguồn ghi 12.537 tỷ.",
+        "Không có số biến động cả tuần theo ngành; đánh giá ngành dựa trên số từng phiên và khối ngoại cả tuần. Không có top 5 mã đầy đủ cho từng ngành."
+      ],
+      "sources": [
+        "Vietstock",
+        "Tinnhanhchungkhoan",
+        "CafeF",
+        "Công Luận",
+        "Thời báo Tài chính Việt Nam",
+        "Thương Trường",
+        "MarketTimes",
+        "Dân Việt",
+        "ASEANSC"
+      ]
+    },
+    {
+      "schema_version": 1,
       "week_id": "2026-W51",
       "partial": true,
       "period": {
