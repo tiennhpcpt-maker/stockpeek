@@ -2,6 +2,163 @@
   "items": [
     {
       "date": "2026-12-28",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-28T13:03:23+07:00",
+      "title": "Bản tin trưa 28/12: VN-Index tăng nhẹ lên 1.574,34 nhưng xanh vỏ đỏ lòng, thanh khoản giảm",
+      "summary": "Phiên sáng đầu tiên sau gộp sàn, VN-Index tăng nhẹ lên 1.574,34 điểm (+1,2; +0,08%) nhưng chỉ có 145 mã tăng so với 275 mã giảm, riêng VIC đóng góp hơn 5 điểm. Khớp lệnh HOSE khoảng 3.885 tỷ, giảm 21,5% so với phiên sáng 25/12. Chưa có số khối ngoại và tự doanh phiên sáng. Phiên chiều nghiêng về giằng co trong vùng 1.550-1.590, thiên thận trọng.",
+      "key_findings": [
+        "Độ rộng tiêu cực: 145 mã tăng, 275 mã giảm; VN30 cân bằng 14/14. Suy luận: loại đóng góp của VIC, chỉ số giảm khoảng 4 điểm",
+        "Nhóm chứng khoán yếu nhất: SHS -5,22%, VCI -2,23%, VND -1,68%, SSI -0,9%",
+        "Ba mã nổi bật giữ nguyên điểm: FPT 5,0; HPG 3,5; MSN 3,5",
+        "Từ 28/12, cổ phiếu HNX giao dịch trên HOSE (biên độ ±7%) và vào VN-Index, nên thanh khoản và độ rộng không cùng phạm vi với các phiên trước",
+        "Số phiên sáng chủ yếu từ một nguồn (TNCK), chưa đối chiếu được"
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 28/12",
+          "items": [
+            "Tích cực: vượt 1.583, khớp lệnh chiều tăng rõ, số mã tăng cải thiện; hướng 1.598-1.600",
+            "Cơ sở (nghiêng về): giữ trên đáy 25/12 (quanh 1.556), thanh khoản thấp, trụ Vingroup đỡ chỉ số; dao động 1.556-1.585",
+            "Tiêu cực: trụ VIC hạ nhiệt trong khi số đông tiếp tục giảm, thủng 1.550; về 1.530"
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: chưa có số phiên sáng; 5 phiên 21-25/12 bán ròng 966 tỷ; riêng 25/12 bán ròng 499 tỷ (CafeF, TCBS) hoặc 142 tỷ (Vietstock)",
+            "Tự doanh: chưa có số phiên sáng; 5 phiên 21-25/12 mua ròng 1.015 tỷ; riêng 25/12 bán ròng 60 tỷ, đứt chuỗi 5 phiên mua ròng",
+            "Trong nước (suy luận): 5 phiên 21-25/12 khoảng -49 tỷ; phiên sáng 28/12 chưa suy ra được",
+            "Thỏa thuận: 674 tỷ phiên sáng, chưa rõ mã",
+            "Khớp lệnh: khoảng 3.885 tỷ phiên sáng; tổng cả thỏa thuận khoảng 4.559 tỷ",
+            "Ngành hút/rút tiền: Vingroup và tiêu dùng đỡ chỉ số (MCH +3,73%, VPL +2,85%, VNM +1,88%, VIC +1,35%); chứng khoán giảm hơn 1%",
+            "Đánh giá: chưa thấy dòng tiền đồng thuận; khớp lệnh và độ rộng đều tiêu cực"
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Châu Á khoảng trưa 28/12: Nikkei -0,4%, Kospi -1,6%, Hang Seng -1%, Shanghai -0,1%; hợp đồng tương lai S&P 500 -0,3%",
+            "Dầu Brent lệch chiều theo thời điểm: 87,77 USD (-0,43%, Markettimes 10h44) và 88,24 USD (+0,1%, AP); WTI 80,54-80,97 USD",
+            "Vàng giao ngay khoảng 3.592 USD/oz lúc 10h30",
+            "Biên bản họp Fed dự kiến công bố 30/12",
+            "Từ 01/01/2027, nhiều mặt hàng đang giảm VAT trở lại mức 10%"
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "SBI, FPT, GELEX và VIXEX ký ghi nhớ về blockchain và tài chính số; SBI dự kiến xem xét nắm tổng 49% VIXEX (tùy phê duyệt)",
+            "Phát Đạt mua lại trước hạn ba lô trái phiếu"
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa: KLB +2,06%, TCB -0,3%, BAB giảm sàn, CTG -2,11% lúc 13h01. Khối ngoại mua ròng CTG 3 phiên đến 25/12 (+94,6 tỷ) nhưng bán HDB 9 phiên liên tiếp (-289 tỷ)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Nhóm Vingroup đỡ chỉ số: VIC +1,35%, đóng góp hơn 5 điểm. Khối ngoại bán ròng VHM 3 phiên đến 25/12 (-19,2 tỷ); Phát Đạt mua lại trước hạn ba lô trái phiếu."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Yếu nhất phiên sáng, giảm hơn 1%: SHS -5,22%, VCI -2,23%, VND -1,68%, SSI -0,9%, VIX -0,5%."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG tăng 0,27% lên 18,40 lúc 13h01, vẫn sát đáy 52 tuần 18,30. Khối ngoại mua ròng HPG 261 tỷ trong 10 phiên đến 25/12."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Chưa có giá phiên sáng. Khối ngoại bán ròng FRT ít nhất 10 phiên liên tiếp đến 25/12 (-88 tỷ)."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Chưa có giá phiên sáng. Dòng tiền ngoại đứng ngoài PVT: 5 phiên đến 25/12 bán ròng 10 tỷ, 10 phiên mua ròng 14,1 tỷ."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Là trụ đỡ phiên sáng: MCH +3,73%, VNM +1,88%. Khối ngoại mua ròng MSN 5 phiên liên tiếp đến 25/12 (+89,3 tỷ)."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "5,0 điểm (không đổi). Phiên 25/12 ngoại +92 tỷ, tự doanh +13 tỷ; 1 tháng +8,28%. Rủi ro: khối lượng thấp (0,79 lần TB), 1 quý -25,5%. Theo dõi khi VN-Index trên 1.550 và FPT trên 45,50; dừng nếu đóng dưới 43,50 hoặc ngoại bán lại."
+        },
+        {
+          "ticker": "HPG",
+          "note": "3,5 điểm (không đổi). Giá 18,40 (+0,27%, lúc 13h01). Ngoại 10 phiên +261 tỷ, lãi quý 3 +106%. Theo dõi mốc 18,30 (đáy 52 tuần); dừng nếu đóng dưới 18,30 hoặc ngoại đảo bán."
+        },
+        {
+          "ticker": "MSN",
+          "note": "3,5 điểm (không đổi). Ngoại mua 5 phiên (+89,3 tỷ), tự doanh +13 tỷ, lãi quý 3 gấp 2,4 lần. Rủi ro: 1 tháng -11,2%. Theo dõi vùng 60; dừng nếu ngoại bán trở lại và đóng dưới 60."
+        },
+        {
+          "ticker": "CTG",
+          "note": "3,0 điểm (không đổi), dự bị, cần thận trọng: giá 27,80 (-2,11%, lúc 13h01), ngược với đà ngoại mua 3 phiên."
+        },
+        {
+          "ticker": "FRT",
+          "note": "3,0 điểm (không đổi), dự bị; ngoại vẫn bán kéo dài, 10 phiên -88,4 tỷ."
+        },
+        {
+          "ticker": "MBB",
+          "note": "2,0 điểm (không đổi)."
+        },
+        {
+          "ticker": "VPB",
+          "note": "2,0 điểm (không đổi)."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0 điểm (không đổi). Đóng cửa 25/12 ở 50,50; 1 tháng -17,4%; ngoại bán nhẹ 3 phiên."
+        },
+        {
+          "ticker": "PVT",
+          "note": "2,0 điểm (không đổi). Đóng cửa 25/12 ở 17,55; dòng tiền ngoại đứng ngoài."
+        },
+        {
+          "ticker": "STB",
+          "note": "2,0 điểm (không đổi)."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,0 điểm (không đổi). Sáng nay -0,9%; đóng cửa 25/12 ở 16,90, sát đáy 52 tuần khoảng 16,60."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Chưa chấm điểm. Sáng nay +1,35%, trụ đỡ chính của chỉ số; đóng cửa 25/12 ở 236,80, ngoại chuyển sang bán."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chưa chấm điểm. Đóng cửa 25/12 ở 20,20; ngoại bán 9 phiên liên tiếp (-289 tỷ)."
+        },
+        {
+          "ticker": "BCM",
+          "note": "TCBS (25/12): Chờ mua."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi theo sắc xanh chỉ số; chỉ xem xét khi độ rộng cân bằng lại và VN-Index đóng trên 1.598-1.600 kèm khớp lệnh tăng",
+        "Nếu thủng 1.550: rà soát tỷ lệ ký quỹ và mức cắt lỗ, ưu tiên nhóm chứng khoán đang yếu",
+        "Cuối phiên: kiểm tra số khối ngoại, tự doanh và biên độ ±7% với mã chuyển từ HNX trước khi điều chỉnh tỷ trọng"
+      ],
+      "sources": [
+        "Tin nhanh chứng khoán (TNCK)",
+        "Vietstock",
+        "AP",
+        "Markettimes",
+        "CafeF",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-28",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
