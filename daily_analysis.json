@@ -1,6 +1,165 @@
 {
   "items": [
     {
+      "date": "2026-12-28",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-28T08:06:00+07:00",
+      "title": "Bản tin sáng 28/12: Phiên đầu cổ phiếu HNX lên HOSE, VN-Index nghiêng về giằng co 1.550-1.590",
+      "summary": "VN-Index chốt tuần 21-25/12 tại 1.573,14 điểm, mất 70,19 điểm (-4,27%); phiên cuối tuần chỉ hồi nhẹ 2,03 điểm và chưa xác nhận đảo chiều. Phiên 25/12, khối ngoại bán ròng khoảng 499 tỷ, tự doanh chuyển sang bán khoảng 60 tỷ, lực đỡ đến từ trong nước (suy luận). Hôm nay là phiên đầu tiên 299 mã HNX giao dịch trên HOSE, kịch bản nghiêng về giằng co 1.550-1.590.",
+      "key_findings": [
+        "Ba mã đứng đầu: FPT 5,0; HPG 3,5; MSN 3,5 điểm (dự bị CTG 3,0 và FRT 3,0). MSN được ngoại mua ròng 5 phiên liên tiếp, PVT rời top 3.",
+        "Khớp lệnh HOSE 9.126 tỷ (-12,5% so với 24/12); tổng GTGD 13.031 tỷ (-0,35%). Đây mới là nhịp hãm đà giảm (nhận định).",
+        "Thị trường yếu trên diện rộng: chỉ khoảng 18,4% cổ phiếu trên MA20, so với khoảng 36% tuần trước (Công Luận).",
+        "Chỉ số dưới MA5 (~1.598), MA10 (~1.626), MA20 (~1.644); RSI 25,25, vùng quá bán.",
+        "Từ 28/12 cổ phiếu HNX vào HOSE (biên độ ±7%) và rổ VN-Index, nên thanh khoản, khối ngoại, độ rộng khác phạm vi so với trước."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 28/12",
+          "items": [
+            "Tích cực: vượt 1.583 kèm khớp lệnh tăng, ngoại thu hẹp bán; lên 1.598-1.600, sau đó 1.620-1.626.",
+            "Cơ sở (nghiêng về): giữ đáy 25/12 quanh 1.556, thanh khoản thấp trước nghỉ lễ, phân hóa; vùng 1.550-1.590.",
+            "Tiêu cực: thủng 1.550 kèm khớp lệnh cao; về 1.530, xa hơn 1.480-1.500 (Yuanta).",
+            "Quan điểm CTCK: VCBS nghiêng về hồi phục; ASEANSC thấy còn áp lực điều chỉnh, kháng cự 1.600-1.620; Yuanta khuyến nghị ngắn hạn giữ khoảng 20% cổ phiếu; Pinetree đặt hỗ trợ 1.530-1.550."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: 25/12 bán ròng 499 tỷ (CafeF, TCBS; Vietstock ghi -142, lệch chủ yếu ở VIC); 5 phiên -966 tỷ.",
+            "Tự doanh: 25/12 bán ròng 60 tỷ (khớp lệnh mua hơn 140, thỏa thuận bán hơn 200, riêng HCM -412); 5 phiên +1.015 tỷ.",
+            "Trong nước (suy luận): khoảng +559 tỷ phiên 25/12, 5 phiên khoảng -49 tỷ; không tách được cá nhân và tổ chức.",
+            "Thỏa thuận: 3.906 tỷ (TNCK; Dân Việt ghi 3.370), tăng so với 2.650 tỷ phiên 24/12; tự doanh bán 17,5 triệu cp HCM, mua 10 triệu cp EIB.",
+            "Ngành hút/rút tiền: công nghệ +2,85%, công nghiệp +1,07%, năng lượng +0,78%; chứng khoán, truyền thông, tiêu dùng không thiết yếu yếu (theo biến động giá; giá trị tiền theo ngành chưa có số)."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ 24/12 (nghỉ 25/12): Dow +0,86%, S&P 500 +0,71%, Nasdaq +0,63%; cả tuần +1,95%, +1,78%, +1,2%. Chỉ số bán dẫn SOX giảm 4,4% trong tuần.",
+            "PCE lõi Mỹ tháng 11 tăng 3,4%; lợi suất 10 năm 5,04%; thị trường định giá khoảng 85% khả năng Fed tăng 0,25 điểm vào tháng 1/2027.",
+            "Hàng hóa 24/12: Brent 90,80 USD, WTI 80,93 USD, vàng quanh 3.637 USD/oz. Iran đưa tin 3 tàu dầu trúng mìn ở eo Hormuz (chưa được xác nhận độc lập), chưa có giá dầu sau tin này.",
+            "Trong nước 25/12: tỷ giá trung tâm 25.701; vàng SJC 131,5-135,5 triệu/lượng; duyệt 36 công trình lưới điện cấp bách, hơn 142.800 tỷ."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "MB và Techcombank được cấp phép/chấp thuận lập ngân hàng con tại Trung tâm Tài chính quốc tế; LPB có Chủ tịch mới.",
+            "Cổ tức: SAB tạm ứng 30% (chốt 29/12); PAT 60% (GDKHQ 30/12); NTP chốt 30/12.",
+            "NLG: quyền Tổng Giám đốc đăng ký mua 250.000 cp. NVL: cổ đông Diamond Properties bị bán giải chấp khoảng 90.000 cp."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Phân hóa: ngoại mua CTG 3 phiên (+94,6 tỷ) và STB (+62 tỷ, tự doanh cũng +81 tỷ), nhưng bán HDB 9 phiên liên tiếp (khoảng -289 tỷ), MBB (-67 tỷ), VCB (-27,9 tỷ)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Nhóm khởi sắc phiên 25/12: VHM +1,00%, VIC +0,34% dù VIC bị ngoại bán mạnh nhất (-464 tỷ theo CafeF, -124 tỷ theo Vietstock). VHM vẫn giảm 17,4% trong 1 tháng."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Nhóm yếu: SSI -0,59%, sát đáy 52 tuần; ngoại đảo sang bán VIX (-22,3 tỷ), SSI (-4,1 tỷ). Tự doanh bán thỏa thuận HCM 412 tỷ."
+        },
+        {
+          "name": "Thép",
+          "view": "Nhóm khởi sắc; HPG được ngoại mua ròng 2 phiên (+90,6 tỷ), khối lượng 1,40 lần trung bình tháng nhưng giá 18.350 vẫn sát đáy 52 tuần."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT bị ngoại bán ít nhất 10 phiên liên tiếp (-88 tỷ); MWG được tự doanh mua 25 tỷ. Nhóm tiêu dùng không thiết yếu còn yếu."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "KBC khởi động giải phóng mặt bằng dự án tại Hưng Yên; TCBS xếp BCM ở mức Chờ mua, P/B 1,27 lần, chờ giá ổn định."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Nhóm năng lượng tăng 0,78% phiên 25/12; Brent 90,80 USD (24/12), cần theo dõi tin eo Hormuz chưa được xác nhận độc lập."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN được ngoại mua ròng 5 phiên liên tiếp (+89,3 tỷ), tự doanh +13 tỷ; SAB tạm ứng cổ tức 30%, chốt 29/12."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "FPT",
+          "note": "5,0 điểm (trước 4,0): ngoại +92 tỷ, tự doanh +13 tỷ; giá 47.100 (+3,52%), 1 tháng +8,28%, khối lượng chỉ 0,79 lần trung bình. Cần VN-Index trên 1.550 và giá trên 45.500; dừng nếu đóng dưới 43.500 hoặc ngoại bán lại."
+        },
+        {
+          "ticker": "HPG",
+          "note": "3,5 điểm (không đổi): ngoại +25 tỷ, 10 phiên +261 tỷ; lãi quý 3 +106%. Giá 18.350, sát đáy 52 tuần 18.300; dừng nếu đóng dưới 18.300 hoặc ngoại đảo bán."
+        },
+        {
+          "ticker": "MSN",
+          "note": "3,5 điểm (mới vào top 3): ngoại mua 5 phiên (+89,3 tỷ) nhưng 10 phiên vẫn -26,7 tỷ; lãi quý 3 gấp 2,4 lần. Giá 61.100, 1 tháng -11,2%; theo dõi vùng 60.000, dừng nếu ngoại bán lại và giá đóng dưới 60.000."
+        },
+        {
+          "ticker": "CTG",
+          "note": "Dự bị 3,0 điểm (mới chấm): ngoại mua 3 phiên (+94,6 tỷ), 10 phiên +180,2 tỷ, khối lượng 1,81 lần trung bình; tự doanh -20 tỷ."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị 3,0 điểm: ngoại bán kéo dài ít nhất 10 phiên (-88 tỷ), khối lượng 0,42 lần trung bình."
+        },
+        {
+          "ticker": "STB",
+          "note": "2,0 điểm (mới chấm): tự doanh +81 tỷ và ngoại +62 tỷ cùng mua, nhưng lợi nhuận quý 3 giảm."
+        },
+        {
+          "ticker": "MBB",
+          "note": "2,0 điểm: ngoại đảo sang bán 67 tỷ, 10 phiên -188 tỷ."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0 điểm; giá 50.500 (+1,00%), 1 tuần -8,8%, ngoại -14,1 tỷ."
+        },
+        {
+          "ticker": "PVT",
+          "note": "2,0 điểm, rời top 3; giá 17.550 (+0,29%), 1 tuần -10,0%, ngoại gần như đứng ngoài."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,0 điểm; giá 16.900 (-0,59%), sát đáy 52 tuần khoảng 16.600; ngoại -4,1 tỷ, tự doanh bán."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Chưa chấm điểm; giá 236.800 (+0,34%), ngoại bán mạnh, tự doanh +24 tỷ."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chưa chấm điểm; giá 20.200 (-0,25%), ngoại bán ròng 9 phiên liên tiếp (khoảng -289 tỷ)."
+        },
+        {
+          "ticker": "BCM",
+          "note": "TCBS khuyến nghị Chờ mua; P/B 1,27 lần, chờ giá ổn định."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi: chỉ coi nhịp hồi đáng tin khi VN-Index đóng cửa trên 1.598-1.600 kèm khớp lệnh tăng.",
+        "Nếu thủng 1.550: rà soát tỷ lệ ký quỹ và mức cắt lỗ của các vị thế đang giữ.",
+        "Phiên đầu gộp sàn: không kết luận thanh khoản bùng nổ từ con số HOSE mới; kiểm tra lại biên độ ±7% nếu đang giữ mã chuyển từ HNX."
+      ],
+      "sources": [
+        "TCBS",
+        "CafeF",
+        "Vietstock",
+        "Tin nhanh Chứng khoán",
+        "Công Luận",
+        "Người Quan Sát",
+        "VOV",
+        "Thời báo Tài chính Việt Nam",
+        "VietnamBiz"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-25",
       "session": "afternoon",
       "kind": "bulletin",
