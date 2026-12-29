@@ -1976,6 +1976,7 @@ def cluster_news_items(items):
         merged.append({
             "title": primary["title"],
             "summary": primary["summary"],
+            "original": primary.get("original"),  # nguyên văn tiếng nước ngoài, None nếu là tin tiếng Việt
             "pubDate": group[0]["pubDate"],
             # Đếm số BÁO khác nhau, không đếm số bài: 1 báo đăng 2 bài gần giống vẫn là 1 nguồn.
             "sourceCount": len({g["source"] for g in group}),
@@ -2058,6 +2059,9 @@ def _fetch_source_items(src, user_source=False):
                 translated = list(translate_pool.map(translate_to_vi, texts))
             n = len(parsed)
             for i, p in enumerate(parsed):
+                # Dịch lỗi thì translate_to_vi trả nguyên văn: không có bản dịch để hiện song ngữ.
+                if translated[i] != p["title"]:
+                    p["original"] = {"title": p["title"], "summary": p["summary"]}
                 p["title"] = translated[i]
                 p["summary"] = translated[n + i]
 
@@ -2246,14 +2250,18 @@ def load_ai_posts():
                 refs[ref[1]] = ref
         newest = sorted(refs.values(), key=lambda r: int(r[1]), reverse=True)[:AI_X_POSTS_SHOWN + 5]
         with ThreadPoolExecutor(max_workers=5) as pool:
-            posts = [p for p in pool.map(_x_post_cached, newest) if p]
+            posts = [p for p in pool.map(_x_post_cached, newest) if p][:AI_X_POSTS_SHOWN]
+            # Nguyên văn giữ ở "text"; bản dịch máy để riêng, rỗng nếu dịch lỗi (thử lại ở lượt sau).
+            translated = list(pool.map(translate_to_vi, [p["text"] for p in posts]))
+        posts = [{**p, "textVi": vi if vi != p["text"] else ""} for p, vi in zip(posts, translated)]
         for old in set(_ai_x_embeds) - {r[1] for r in newest}:
             del _ai_x_embeds[old]
         # Có bài mà không đọc được bài nào (X lỗi): thử lại sớm, giữ bản đang có.
         failed = bool(newest) and not posts
+        untranslated = any(not p["textVi"] for p in posts)  # Google giới hạn lượt dịch: cũng thử lại sớm
         if not failed:
-            _ai_x_cache["data"] = posts[:AI_X_POSTS_SHOWN]
-        _ai_x_cache["expires"] = time.time() + (60 if failed else AI_X_TTL)
+            _ai_x_cache["data"] = posts
+        _ai_x_cache["expires"] = time.time() + (60 if failed or untranslated else AI_X_TTL)
         return _ai_x_cache["data"]
 
 

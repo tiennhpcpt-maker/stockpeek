@@ -10,6 +10,7 @@
 14 nguồn `"category": "ai"` trong `sources.json`, cùng pipeline với các mục khác ([news_pipeline.md](news_pipeline.md)).
 
 - `"aiFilter": true`: nguồn tổng hợp, chỉ giữ bài khớp `_AI_RE` (tiêu đề + mô tả, lọc trước khi dịch). Nguồn đã chuyên về AI và nguồn user tự thêm không có cờ này. Lọc hết bài thì không tính là nguồn lỗi.
+- TechCrunch trả 403 cho cả Render (29/12/2026) nên đã thay bằng Hugging Face; feed này không có mô tả, tin chỉ có tiêu đề.
 - The Verge dùng Atom, DeepMind luôn trả gzip: `_feed_entries` và `fetch_feed_url` xử lý.
 - Danh sách riêng của tài khoản cũ không có nguồn AI: `_with_default_ai` mượn nguồn mặc định khi chưa có nguồn AI nào. Xoá hết nguồn AI riêng thì nguồn mặc định hiện lại.
 
@@ -17,7 +18,7 @@
 
 `ai_x_posts.json` chỉ lưu **đường dẫn**. `load_ai_posts()` đọc nội dung, tác giả từ `publish.x.com/oembed` và trả ở `GET /api/ai-posts`: 10 bài mới nhất trong 30 ngày.
 
-- **Không lưu nội dung bài vào file, không dịch, không sửa chữ**: oEmbed là bằng chứng bài có thật. oEmbed bỏ qua tên trong URL nên phải kiểm tra `author_url`.
+- **Không lưu nội dung bài vào file, không sửa chữ**: `text` là nguyên văn từ oEmbed, bằng chứng bài có thật. `textVi` là bản dịch máy, hiện riêng ở dưới (chủ web yêu cầu 29/12/2026); dịch lỗi thì rỗng. oEmbed bỏ qua tên trong URL nên phải kiểm tra `author_url`.
 - X tự cắt bài dài (kết thúc bằng "…"); bản đầy đủ ở link gốc.
 - Mỗi bài được đọc lại sau 24 giờ để bài đã xoá trên X cũng biến mất.
 - Tài khoản theo dõi và vai trò: `AI_X_ACCOUNTS` trong `server.py`. Vai trò có thể đổi, cần soát lại định kỳ.

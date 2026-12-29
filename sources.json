@@ -159,8 +159,8 @@
     "lang": "en"
   },
   {
-    "name": "TechCrunch AI",
-    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
     "category": "ai",
     "lang": "en"
   },
