@@ -110,6 +110,69 @@ class NewsTest(unittest.TestCase):
         self.assertEqual(data["items"][0]["title"], "tin cũ")
 
 
+class AiNewsTest(unittest.TestCase):
+    DEFAULTS = [{"name": "Báo CK", "url": "https://ck.vn/rss"}, {"name": "Báo AI", "url": "https://ai.vn/rss", "category": "ai"}]
+
+    def fetch(self, raw, **src):
+        with mock.patch.object(server, "fetch_feed_url", return_value=raw):
+            return server._fetch_source_items({"name": "A", "url": "https://a.vn/rss", **src})
+
+    def test_loc_bai_ai(self):
+        raw = rss(("Ai sẽ vô địch?", ""), ("Giá xăng tăng", ""), ("Việt Nam đầu tư AI", ""), ("ChatGPT có bản mới", ""))
+        self.assertEqual([i["title"] for i in self.fetch(raw, aiFilter=True)[0]], ["Việt Nam đầu tư AI", "ChatGPT có bản mới"])
+        self.assertEqual(len(self.fetch(raw)[0]), 4)
+
+    def test_khong_co_bai_ai_khong_phai_nguon_loi(self):
+        self.assertEqual(self.fetch(rss(("Giá xăng tăng", "")), aiFilter=True), ([], None))
+
+    def test_doc_duoc_atom(self):
+        raw = ('<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Tin A</title><link rel="self" href="https://x/s"/>'
+               '<link rel="alternate" href="https://x/a"/><published>2026-12-28T10:00:00-05:00</published>'
+               '<summary>Mô tả</summary></entry></feed>').encode()
+        item = self.fetch(raw)[0][0]
+        self.assertEqual((item["title"], item["link"], item["summary"]), ("Tin A", "https://x/a", "Mô tả"))
+        self.assertEqual(server._pub_ts(item["pubDate"]), datetime.fromisoformat("2026-12-28T15:00:00+00:00").timestamp())
+
+    def test_tai_khoan_cu_muon_nguon_ai_mac_dinh(self):
+        with mock.patch.object(server, "load_sources", return_value=(self.DEFAULTS, None)):
+            names = lambda src: [s["name"] for s in server._with_default_ai(src)]
+            self.assertEqual(names([{"name": "Riêng", "url": "u"}]), ["Riêng", "Báo AI"])
+            self.assertEqual(names([{"name": "AI riêng", "url": "u", "category": "ai"}]), ["AI riêng"])
+
+
+class AiPostsTest(unittest.TestCase):
+    ID = "2131470545187221862"
+
+    def embed(self, author, body):
+        return json.dumps({"author_url": f"https://x.com/{author}", "author_name": "Tên",
+                           "html": f"<blockquote><p lang='en'>{body}</p>&mdash; Tên</blockquote>"}).encode()
+
+    def test_chi_nhan_bai_cua_tai_khoan_theo_doi(self):
+        self.assertEqual(server.parse_x_url(f"https://x.com/sama/status/{self.ID}?s=20"), ("sama", self.ID))
+        for bad in (f"https://x.com/ke_la/status/{self.ID}", f"https://x.com.xau.vn/sama/status/{self.ID}", "javascript:1", None):
+            self.assertIsNone(server.parse_x_url(bad))
+
+    def test_giu_nguyen_van_va_ngay_dang(self):
+        raw = self.embed("sama", 'A &amp; B<br>dòng 2 <a href="https://t.co/x1">https://t.co/x1</a>')
+        with mock.patch.object(server, "fetch_url", return_value=raw):
+            post = server.fetch_x_post("sama", self.ID)
+        self.assertEqual((post["text"], post["date"][:10]), ("A & B\ndòng 2", "2026-12-11"))
+
+    def test_bo_bai_mao_danh_va_bai_chi_co_link(self):
+        for raw in (self.embed("ke_la", "Mua coin"), self.embed("sama", "https://t.co/x1")):
+            with mock.patch.object(server, "fetch_url", return_value=raw):
+                self.assertIsNone(server.fetch_x_post("sama", self.ID))
+
+    def test_nguon_mac_dinh_hop_le(self):
+        with open(os.path.join(server.BASE_DIR, "sources.json"), encoding="utf-8") as f:
+            sources = json.load(f)
+        names = [s["name"].lower() for s in sources]
+        self.assertEqual(len(names), len(set(names)))
+        for category in server.NEWS_CATEGORIES:
+            count = sum(server._source_category(s) == category for s in sources)
+            self.assertTrue(0 < count <= server.MAX_SOURCES, category)
+
+
 class HolidayTest(unittest.TestCase):
     def test_trang_thai_phien(self):
         for when, label in ((vn(2027, 1, 1, 10), "Nghỉ lễ"), (vn(2027, 1, 2, 10), "Nghỉ cuối tuần"),

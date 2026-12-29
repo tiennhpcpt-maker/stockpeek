@@ -112,6 +112,7 @@
         <div class="source-category-check">
           <label><input type="radio" name="adminSourceCategory" value="stock" checked /> 📊 Chứng khoán</label>
           <label><input type="radio" name="adminSourceCategory" value="tech" /> 💻 Công nghệ</label>
+          <label><input type="radio" name="adminSourceCategory" value="ai" /> 🤖 AI</label>
         </div>
         <label class="source-lang-check">
           <input id="adminSourceForeignCheck" type="checkbox" />
@@ -137,6 +138,7 @@
     <div class="news-tabs" id="newsTabs" data-view="news">
       <button class="news-tab active" data-category="stock">📊 Chứng khoán</button>
       <button class="news-tab" data-category="tech">💻 Công nghệ</button>
+      <button class="news-tab" data-category="ai">🤖 AI</button>
     </div>
 
     <div class="news-group" data-category="stock" data-view="news">
@@ -172,6 +174,34 @@
           <span class="updated" id="liveNewsUpdatedTech">—</span>
         </div>
         <div id="liveNewsListTech" class="live-news-list"></div>
+      </section>
+    </div>
+
+    <div class="news-group" data-category="ai" data-view="news" hidden>
+      <div class="ai-main-col">
+        <section class="panel hot-news-panel">
+          <div class="section-head">
+            <h2>🔥 Tin nóng AI</h2>
+            <span class="updated" id="hotNewsUpdatedAi">—</span>
+          </div>
+          <div id="hotNewsListAi" class="feed"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-head">
+            <h2>💬 Lãnh đạo AI nói gì trên X</h2>
+            <span class="updated" id="aiPostsUpdated">—</span>
+          </div>
+          <div id="aiPostsList" class="feed"></div>
+        </section>
+      </div>
+
+      <section class="panel live-news-panel">
+        <div class="section-head">
+          <h2>⚡ Tin trực tiếp AI</h2>
+          <span class="updated" id="liveNewsUpdatedAi">—</span>
+        </div>
+        <div id="liveNewsListAi" class="live-news-list"></div>
       </section>
     </div>
 
@@ -275,6 +305,7 @@
         <div class="source-category-check source-edit-only" hidden>
           <label><input type="radio" name="sourceCategory" value="stock" checked /> 📊 Chứng khoán</label>
           <label><input type="radio" name="sourceCategory" value="tech" /> 💻 Công nghệ</label>
+          <label><input type="radio" name="sourceCategory" value="ai" /> 🤖 AI</label>
         </div>
         <label class="source-lang-check source-edit-only" hidden>
           <input id="sourceForeignCheck" type="checkbox" />

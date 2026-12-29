@@ -231,7 +231,7 @@ async function addTicker() {
 // "Tin nóng": 3 tin được nhiều nguồn cùng đưa tin nhất (tín hiệu độ nóng
 // không cần AI — càng nhiều báo cùng đăng thì tin càng đáng chú ý), làm mới
 // mỗi giờ. "Tin trực tiếp": 10 tin mới nhất theo thời gian, làm mới 15 phút/lần.
-// Tin tức chia 2 chuyên mục độc lập ("stock"/"tech"), mỗi chuyên mục có DOM
+// Tin tức chia 3 chuyên mục độc lập ("stock"/"tech"/"ai"), mỗi chuyên mục có DOM
 // riêng (NEWS_DOM) và gọi /api/news?category=... riêng.
 
 const NEWS_DOM = {
@@ -246,6 +246,12 @@ const NEWS_DOM = {
     hotUpdated: "hotNewsUpdatedTech",
     liveList: "liveNewsListTech",
     liveUpdated: "liveNewsUpdatedTech",
+  },
+  ai: {
+    hotList: "hotNewsListAi",
+    hotUpdated: "hotNewsUpdatedAi",
+    liveList: "liveNewsListAi",
+    liveUpdated: "liveNewsUpdatedAi",
   },
 };
 
@@ -272,6 +278,7 @@ async function refreshHotNews(category = "stock") {
 function refreshAllHotNews() {
   refreshHotNews("stock");
   refreshHotNews("tech");
+  refreshHotNews("ai");
 }
 
 function _pubTs(pubDate) {
@@ -358,9 +365,37 @@ async function refreshLiveNews(category = "stock") {
 function refreshAllLiveNews() {
   refreshLiveNews("stock");
   refreshLiveNews("tech");
+  refreshLiveNews("ai");
+  refreshAiPosts();
 }
 
-// Tab chuyển đổi giữa 2 luồng tin — chỉ ẩn/hiện DOM, cả 2 category vẫn được
+// Bài X hiện nguyên văn (không dịch, không sửa) kèm link bài gốc.
+async function refreshAiPosts() {
+  const list = document.getElementById("aiPostsList");
+  try {
+    const res = await fetch("/api/ai-posts");
+    const json = await res.json();
+    if (!json.ok) throw new Error(json.error || "lỗi không xác định");
+    list.innerHTML = json.data
+      .map((p) => {
+        const url = escapeHtml(safeUrl(p.url));
+        return `<div class="news-card x-post">
+          <div class="source-row"><span class="x-logo" aria-label="X">𝕏</span>
+            <a href="https://x.com/${encodeURIComponent(p.handle)}" target="_blank" rel="noopener"><b>${escapeHtml(p.name)}</b> @${escapeHtml(p.handle)}</a>
+            <span class="source-chip">${escapeHtml(p.role)}</span><span>· ${escapeHtml(timeAgo(p.date))}</span></div>
+          <div class="x-text">${escapeHtml(p.text)}</div>
+          <a class="link-out" href="${url}" target="_blank" rel="noopener">Xem trên X ↗</a>
+        </div>`;
+      })
+      .join("") || '<div class="empty">Chưa có bài đăng nào.</div>';
+    document.getElementById("aiPostsUpdated").textContent =
+      "Cập nhật " + new Date().toLocaleTimeString("vi-VN");
+  } catch (e) {
+    list.innerHTML = `<div class="empty">Lỗi lấy bài trên X: ${escapeHtml(e.message)}</div>`;
+  }
+}
+
+// Tab chuyển đổi giữa các luồng tin — chỉ ẩn/hiện DOM, mọi category vẫn được
 // làm mới nền theo interval (xem refreshAllHotNews/refreshAllLiveNews) để
 // chuyển tab không phải chờ tải lại.
 function switchNewsCategory(category) {
@@ -390,6 +425,10 @@ function renderLiveNews(items, category = "stock") {
       </div>`;
     })
     .join("");
+}
+
+function sourceCategoryLabel(category) {
+  return { tech: "💻 Công nghệ", ai: "🤖 AI" }[category] || "📊 Chứng khoán";
 }
 
 async function refreshSources() {
@@ -441,7 +480,7 @@ function renderSources() {
     .map(
       (s) => `<div class="source-manage-row">
         <span class="source-name">${escapeHtml(s.name)}</span>
-        <span class="source-category-badge">${s.category === "tech" ? "💻 Công nghệ" : "📊 Chứng khoán"}</span>
+        <span class="source-category-badge">${sourceCategoryLabel(s.category)}</span>
         ${s.lang && s.lang !== "vi" ? '<span class="source-lang-badge">Dịch → VI</span>' : ""}
         <span class="source-url">${escapeHtml(s.url)}</span>
         ${sourcesEditable ? `<button class="source-remove" data-name="${escapeHtml(s.name)}">Xoá</button>` : ""}
@@ -1274,7 +1313,7 @@ function renderAdminSources(list) {
     .map(
       (s) => `<div class="source-manage-row">
         <span class="source-name">${escapeHtml(s.name)}</span>
-        <span class="source-category-badge">${s.category === "tech" ? "💻 Công nghệ" : "📊 Chứng khoán"}</span>
+        <span class="source-category-badge">${sourceCategoryLabel(s.category)}</span>
         ${s.lang && s.lang !== "vi" ? '<span class="source-lang-badge">Dịch → VI</span>' : ""}
         <span class="source-url">${escapeHtml(s.url)}</span>
         <button class="source-remove" data-name="${escapeHtml(s.name)}">Xoá</button>
@@ -1760,7 +1799,7 @@ document.getElementById("sourcesToggle").addEventListener("click", () => {
 });
 document.getElementById("resetSourcesBtn").addEventListener("click", () => {
   openAdminConfirm(
-    "Xoá toàn bộ nguồn tin riêng đang dùng, thay bằng danh sách mặc định mới nhất (cả chứng khoán lẫn công nghệ)?",
+    "Xoá toàn bộ nguồn tin riêng đang dùng, thay bằng danh sách mặc định mới nhất (chứng khoán, công nghệ và AI)?",
     resetSources
   );
 });
