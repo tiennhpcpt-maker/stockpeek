@@ -610,6 +610,9 @@ main {
 .x-post .x-logo { font-size: 15px; color: var(--text); }
 .x-post .x-text { font-size: 14px; line-height: 1.55; white-space: pre-line; overflow-wrap: anywhere; }
 
+.translation { margin-top: 10px; padding-left: 12px; border-left: 3px solid var(--border); }
+.translation-label { display: block; font-size: 11px; color: var(--text-dim); margin-bottom: 2px; }
+
 /* ---- Tin trực tiếp (danh sách gọn) ---- */
 .live-news-list {
   background: var(--card-bg);
@@ -631,6 +634,7 @@ main {
   line-height: 1.4;
 }
 .live-news-title:hover { color: var(--accent); }
+.live-news-vi { margin-top: 3px; font-size: 13px; line-height: 1.45; color: var(--text-dim); }
 .live-news-meta {
   margin-top: 4px;
   color: var(--text-dim);

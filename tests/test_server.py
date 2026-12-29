@@ -8,7 +8,7 @@ import sys
 import time
 import unittest
 import urllib.error
-from datetime import datetime
+from datetime import datetime, timezone
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -133,6 +133,15 @@ class AiNewsTest(unittest.TestCase):
         self.assertEqual((item["title"], item["link"], item["summary"]), ("Tin A", "https://x/a", "Mô tả"))
         self.assertEqual(server._pub_ts(item["pubDate"]), datetime.fromisoformat("2026-12-28T15:00:00+00:00").timestamp())
 
+    def test_tin_tieng_anh_giu_nguyen_van_kem_ban_dich(self):
+        raw = rss(("New chip", ""))
+        with mock.patch.object(server, "translate_to_vi", side_effect=lambda t: "VI " + t):
+            merged = server.cluster_news_items(self.fetch(raw, lang="en")[0])[0]
+        self.assertEqual((merged["title"], merged["original"]), ("VI New chip", {"title": "New chip", "summary": ""}))
+        with mock.patch.object(server, "translate_to_vi", side_effect=lambda t: t):  # dịch lỗi
+            merged = server.cluster_news_items(self.fetch(raw, lang="en")[0])[0]
+        self.assertEqual((merged["title"], merged["original"]), ("New chip", None))
+
     def test_tai_khoan_cu_muon_nguon_ai_mac_dinh(self):
         with mock.patch.object(server, "load_sources", return_value=(self.DEFAULTS, None)):
             names = lambda src: [s["name"] for s in server._with_default_ai(src)]
@@ -157,6 +166,17 @@ class AiPostsTest(unittest.TestCase):
         with mock.patch.object(server, "fetch_url", return_value=raw):
             post = server.fetch_x_post("sama", self.ID)
         self.assertEqual((post["text"], post["date"][:10]), ("A & B\ndòng 2", "2026-12-11"))
+
+    def test_ban_dich_tach_rieng_khoi_nguyen_van(self):
+        refs = [{"url": f"https://x.com/sama/status/{self.ID}"}]
+        for translate, vi in ((lambda t: "Xin chào", "Xin chào"), (lambda t: t, "")):
+            server._ai_x_cache["expires"] = 0
+            with mock.patch.object(server, "_load_report_list", return_value=refs), \
+                    mock.patch.object(server, "x_post_time", return_value=datetime.now(timezone.utc)), \
+                    mock.patch.object(server, "_x_post_cached", return_value={"text": "Hello"}), \
+                    mock.patch.object(server, "translate_to_vi", side_effect=translate):
+                self.assertEqual(server.load_ai_posts(), [{"text": "Hello", "textVi": vi}])
+            self.assertEqual(server._ai_x_cache["expires"] > time.time() + 61, bool(vi))
 
     def test_bo_bai_mao_danh_va_bai_chi_co_link(self):
         for raw in (self.embed("ke_la", "Mua coin"), self.embed("sama", "https://t.co/x1")):

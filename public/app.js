@@ -298,6 +298,16 @@ function safeUrl(url) {
   }
 }
 
+// Tin tiếng nước ngoài: nguyên văn ở trên, bản dịch máy ở dưới. Tin tiếng Việt
+// (hoặc dịch lỗi) không có it.original thì chỉ hiện một bản.
+function newsBodyHtml(it) {
+  const body = (title, summary) => `<div class="title">${escapeHtml(title)}</div>
+        ${summary ? `<div class="summary">${escapeHtml(summary)}</div>` : ""}`;
+  if (!it.original) return body(it.title, it.summary);
+  return `<div lang="en">${body(it.original.title, it.original.summary)}</div>
+        <div class="translation"><span class="translation-label">Bản dịch</span>${body(it.title, it.summary !== it.original.summary && it.summary)}</div>`;
+}
+
 function renderHotNews(items, category = "stock") {
   const list = document.getElementById(NEWS_DOM[category].hotList);
   if (items.length === 0) {
@@ -322,8 +332,7 @@ function renderHotNews(items, category = "stock") {
         .join("");
       return `<div class="news-card">
         <div class="source-row">${chips}${multiBadge}<span>· ${escapeHtml(timeAgo(it.pubDate))}</span></div>
-        <div class="title">${escapeHtml(it.title)}</div>
-        ${it.summary ? `<div class="summary">${escapeHtml(it.summary)}</div>` : ""}
+        ${newsBodyHtml(it)}
         <button class="link-out" data-detail-id="${detailId}">Xem nguồn đưa tin →</button>
         <div class="sources-detail" id="${detailId}">
           <div class="sources-detail-label">Nguồn đưa tin · ${it.sourceCount}</div>
@@ -369,7 +378,7 @@ function refreshAllLiveNews() {
   refreshAiPosts();
 }
 
-// Bài X hiện nguyên văn (không dịch, không sửa) kèm link bài gốc.
+// Bài X hiện nguyên văn, bản dịch máy ở dưới, kèm link bài gốc.
 async function refreshAiPosts() {
   const list = document.getElementById("aiPostsList");
   try {
@@ -384,6 +393,7 @@ async function refreshAiPosts() {
             <a href="https://x.com/${encodeURIComponent(p.handle)}" target="_blank" rel="noopener"><b>${escapeHtml(p.name)}</b> @${escapeHtml(p.handle)}</a>
             <span class="source-chip">${escapeHtml(p.role)}</span><span>· ${escapeHtml(timeAgo(p.date))}</span></div>
           <div class="x-text">${escapeHtml(p.text)}</div>
+          ${p.textVi ? `<div class="translation"><span class="translation-label">Bản dịch</span><div class="x-text">${escapeHtml(p.textVi)}</div></div>` : ""}
           <a class="link-out" href="${url}" target="_blank" rel="noopener">Xem trên X ↗</a>
         </div>`;
       })
@@ -420,7 +430,8 @@ function renderLiveNews(items, category = "stock") {
         it.sourceCount > 1 ? `${primary.source} +${it.sourceCount - 1}` : primary.source
       );
       return `<div class="live-news-item">
-        <a class="live-news-title" href="${escapeHtml(safeUrl(primary.link))}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a>
+        <a class="live-news-title" href="${escapeHtml(safeUrl(primary.link))}" target="_blank" rel="noopener">${escapeHtml(it.original ? it.original.title : it.title)}</a>
+        ${it.original ? `<div class="live-news-vi">${escapeHtml(it.title)}</div>` : ""}
         <div class="live-news-meta">${sourceLabel} · ${escapeHtml(timeAgo(it.pubDate))}</div>
       </div>`;
     })
