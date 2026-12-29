@@ -2,6 +2,145 @@
   "items": [
     {
       "date": "2026-12-29",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-29T13:02:25+07:00",
+      "title": "Bản tin trưa 29/12: VN-Index hồi về 1.557,11 sau khi thủng 1.530, độ rộng vẫn tiêu cực",
+      "summary": "VN-Index thủng 1.530 đầu phiên rồi hồi về 1.557,11 (+0,17 điểm; +0,01%), nhưng HOSE chỉ có 157 mã tăng so với 269 mã giảm: chỉ số được giữ nhờ bluechip, chưa phải đảo chiều. Giá trị giao dịch phiên sáng đạt 6.126 tỷ, tăng 58% so với sáng 28/12; khối ngoại tạm mua ròng hơn 150 tỷ lúc 10h40, tự doanh chưa có số. Dòng tiền nổi bật ở cổ phiếu chứng khoán, bất động sản vẫn yếu. Phiên chiều nghiêng về kịch bản cơ sở 1.540-1.573; ba mã điểm cao nhất không đổi: MSN 3,5, HPG 3,0 (dấu hiệu dừng còn hiệu lực), FRT 3,0.",
+      "key_findings": [
+        "Rủi ro giảm đầu phiên đã xảy ra: chỉ số về dưới 1.530 rồi bật lại, lúc 10h40 còn 1.548,3; biên dưới của kịch bản cơ sở đã bị kiểm định.",
+        "Thanh khoản phiên sáng tăng 58% về giá trị và 73% về khối lượng so với sáng 28/12 (cùng phạm vi sau gộp sàn).",
+        "Chứng khoán bật mạnh: FTS +6,4%, VCI và BSI +4,4%, SSI +3,1%.",
+        "VIC hết vai trò trụ tăng: -1,39% lúc 10h40, về -0,08% cuối phiên sáng; khối ngoại bán hơn 81 tỷ lúc 10h40, ngược với mức mua 89 tỷ phiên 28/12.",
+        "Đa số công ty chứng khoán thận trọng, khuyên chưa bắt đáy: VCBS nêu 1.520, TPS 1.528-1.573, Shinhan nghiêng về vùng 1.500 trong 2 tuần."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 29/12",
+          "items": [
+            "Tích cực: vượt 1.573, số mã tăng cải thiện rõ, VIC đứng giá trở lên; vùng 1.573-1.585.",
+            "Cơ sở (nghiêng về): rung lắc, phân hóa; chứng khoán và ngân hàng đỡ, bất động sản ép; vùng 1.540-1.573.",
+            "Tiêu cực: mất 1.540 với lực bán lan sang ngân hàng, thủng 1.528; vùng 1.528-1.540, xấu hơn là 1.487-1.500."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: tạm mua ròng hơn 150 tỷ lúc 10h40 (Vietstock), chưa có số chốt phiên sáng. Mua TCB, VCB, SSI; bán VIC hơn 81 tỷ. Phiên 28/12 +177 tỷ, tổng 5 phiên -24 tỷ.",
+            "Tự doanh: chưa có số phiên sáng. Phiên 28/12 +285 tỷ, tổng 5 phiên +1.270 tỷ.",
+            "Trong nước (suy luận): phiên sáng chưa tính được do thiếu số tự doanh; phiên 28/12 khoảng -462 tỷ.",
+            "Thanh khoản: tổng 6.126 tỷ, khối lượng 376,7 triệu đơn vị; khớp lệnh khoảng 4.894 tỷ (suy luận: tổng trừ thỏa thuận).",
+            "Thỏa thuận: 1.232 tỷ, khoảng 20% tổng giá trị; chưa có số theo mã.",
+            "Ngành hút/rút tiền: hút ở chứng khoán (SSI, VIX khối lượng lớn); BID, VCB, HPG đỡ chỉ số; bất động sản (NVL, AGG, PDR) gây áp lực; cổ phiếu vừa và nhỏ còn nhiều mã sàn.",
+            "Đánh giá: ngoại mua và thanh khoản tăng ủng hộ nhịp hồi, nhưng độ rộng âm và thiếu số tự doanh nên chưa xác nhận.",
+            "Lưu ý: từ 28/12 số liệu HOSE gồm cả cổ phiếu chuyển từ HNX, khác phạm vi các phiên đến 25/12; tổng 5 phiên chỉ để tham khảo."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ đóng cửa 28/12: Dow -0,11%.",
+            "Sau phiên sáng 29/12 (Investing): WTI 80,84 (+1,19%), Brent 88,94 (+1,08%), vàng 3.626, USD/VND 25.958.",
+            "Biên bản Fed công bố 02h00 ngày 31/12 (giờ Việt Nam).",
+            "MBS ước ETF theo FTSE giải ngân hơn 1,5 tỷ USD năm 2027, đợt đầu khoảng 300 triệu USD vào tháng 3: đây là dự báo, không phải tiền đã vào."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Chứng khoán",
+          "view": "Ngành hút tiền rõ nhất phiên sáng: FTS +6,4%, VCI và BSI +4,4%, SSI +3,1%; đầu phiên khối ngoại mua SSI 17 tỷ, VCI 4,3 tỷ, VND 4 tỷ. Cần chờ số chốt phiên trước khi coi là dòng tiền bền."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "BID, VCB góp phần đỡ chỉ số, khối ngoại mua TCB, VCB; VPB +0,28%, MBB +0,60%. Đến 28/12 khối ngoại mua CTG 4 phiên liên tiếp (127 tỷ) nhưng bán HDB 10 phiên liên tiếp (-301 tỷ)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Nhóm gây áp lực lên chỉ số: NVL khớp hơn 33 triệu đơn vị, cao nhất sàn, giá giảm sâu; AGG, PDR yếu. VHM -0,71%, VIC -0,08% và bị khối ngoại bán hơn 81 tỷ lúc 10h40."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG hồi 1,40% lên 18,05 và góp phần đỡ chỉ số, khối ngoại đã mua 3 phiên liên tiếp (145 tỷ) đến 28/12. Giá vẫn dưới mốc 18,3 nên dấu hiệu dừng còn hiệu lực."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT bị khối ngoại bán 11 phiên liên tiếp (-106 tỷ) đến 28/12, tự doanh mua dưới 14 tỷ; chưa có giá phiên sáng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN được khối ngoại mua 6 phiên liên tiếp (121 tỷ) đến 28/12, khối lượng gấp 1,29 lần trung bình 20 phiên, nhưng giá giảm 11,5% trong 1 tháng và sát đáy 52 tuần."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "MSN",
+          "note": "Điểm 3,5 (không đổi). Ngoại mua 6 phiên (121 tỷ). Theo dõi: VN-Index giữ 1.530, MSN giữ 60; dừng khi đóng cửa dưới 60 và ngoại đảo sang bán. Chưa có giá phiên sáng."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,0 (không đổi). Giá 18,05 (+1,40%), ngoại mua 3 phiên (145 tỷ), tự doanh bán phiên 28/12. Dấu hiệu dừng còn hiệu lực đến khi lấy lại 18,3."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,0 (không đổi), chủ yếu nhờ kết quả kinh doanh; P/E khoảng 19, P/B khoảng 4,9. Chờ ngoại ngừng bán (đã 11 phiên); dừng khi đóng cửa dưới 139."
+        },
+        {
+          "ticker": "CTG",
+          "note": "Dự bị, điểm 2,5. Ngoại mua 4 phiên liên tiếp (127 tỷ) đến 28/12; chưa có giá phiên sáng."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Dự bị, điểm 2,5. Giá 45,2 (+0,89%); phiên 28/12 ngoại đảo sang bán 69-82 tỷ."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Dự bị, điểm 2,5. Giá 18,0 (+0,28%), khớp 21,3 triệu cổ phiếu; ngoại mua 29 tỷ phiên 28/12, tự doanh bán khoảng 18-30 tỷ."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 1,5 (dòng tiền nâng từ 0,5 lên 1,0, tạm tính). Giá 16,65 (+3,10%), khớp 13,6 triệu cổ phiếu; cần đóng cửa giữ phần lớn mức tăng, mốc so sánh 16,15."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá 243,8 (-0,08%). Quyết định hướng chỉ số; theo dõi lực bán của khối ngoại (hơn 81 tỷ lúc 10h40)."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Điểm 2,0. Giá 48,7 (-0,71%), cùng nhóm bất động sản đang yếu."
+        },
+        {
+          "ticker": "MBB",
+          "note": "Điểm 2,0. Giá 16,7 (+0,60%); số khối ngoại theo mã mới đến 25/12 (5 phiên -55 tỷ)."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chờ chuỗi bán của khối ngoại (10 phiên, -301 tỷ) dừng; chưa có giá phiên sáng."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 2,0. TCBS xếp \"Chờ mua\"; giá phiên 28/12 là 17,0, chưa có giá phiên sáng."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi: chỉ xem xét giải ngân thăm dò nếu đóng cửa giữ trên 1.557 và số mã tăng nhiều hơn số mã giảm.",
+        "Kiểm soát đòn bẩy: mất 1.540 thì giảm ký quỹ; thủng 1.528 thì ưu tiên phòng thủ. Nhịp hồi HPG dưới 18,3 chưa gỡ dấu hiệu dừng.",
+        "Nhóm chứng khoán: chờ số chốt phiên (ngoại, tự doanh, thỏa thuận) trước khi coi là dòng tiền bền.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "Tin nhanh chứng khoán",
+        "Vietstock",
+        "Investing",
+        "Người Quan Sát",
+        "TCBS",
+        "CafeF"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-29",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
