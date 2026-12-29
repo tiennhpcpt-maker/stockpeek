@@ -21,6 +21,7 @@ import threading
 import time
 import urllib.error
 import urllib.request
+import zlib
 import xml.etree.ElementTree as ET
 from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor
@@ -46,6 +47,7 @@ DEFAULT_SOURCES = [
 ]
 
 MAX_SOURCES = 15
+NEWS_CATEGORIES = ("stock", "tech", "ai")
 REQUEST_HEADER_DEADLINE = 15   # giây: hạn tổng đọc dòng lệnh + header
 REQUEST_BODY_DEADLINE = 15     # giây: hạn tổng đọc body JSON (≤ 64 KB)
 MAX_CONCURRENT_CONNECTIONS = 100  # kết nối xử lý đồng thời tối đa
@@ -232,6 +234,18 @@ def load_sources(force=False):
 
 def _source_category(src):
     return src.get("category") or "stock"
+
+
+def _with_default_ai(sources):
+    """Danh sách riêng của tài khoản là bản chụp lúc tạo, nên tài khoản cũ không có nguồn
+    "ai" nào. Chưa có thì mượn nguồn AI mặc định để tab AI không trống."""
+    sources = list(sources or [])
+    if any(_source_category(s) == "ai" for s in sources):
+        return sources
+    names = {s.get("name", "").lower() for s in sources}
+    defaults, _ = load_sources()
+    return sources + [dict(s) for s in defaults
+                      if _source_category(s) == "ai" and s.get("name", "").lower() not in names]
 
 
 def add_source_entry(name, url, lang="vi", category="stock"):
@@ -739,7 +753,7 @@ def add_user_source(user_id, name, url, lang="vi", category="stock", expected_sv
     if len(name) > MAX_SOURCE_NAME_LEN or len(url) > MAX_SOURCE_URL_LEN:
         raise ValueError("TOO_LONG")
     def mutate(user):
-        sources = user.get("sources") or []
+        sources = _with_default_ai(user.get("sources"))
         if any(s.get("name", "").lower() == name.lower() for s in sources):
             raise ValueError("DUP")
         same_category = [s for s in sources if _source_category(s) == category]
@@ -759,7 +773,7 @@ def add_user_source(user_id, name, url, lang="vi", category="stock", expected_sv
 
 def remove_user_source(user_id, name, expected_sv=None):
     def mutate(user):
-        user["sources"] = [s for s in (user.get("sources") or []) if s.get("name") != name]
+        user["sources"] = [s for s in _with_default_ai(user.get("sources")) if s.get("name") != name]
         return user
 
     updated = update_user_data(user_id, mutate, expected_sv=expected_sv)
@@ -805,7 +819,7 @@ def remove_user_ticker(user_id, ticker, expected_sv=None):
 def validate_feed(url, user_source=False):
     raw = fetch_feed_url(url, timeout=8, user_source=user_source)
     root = ET.fromstring(raw)
-    if len(root.findall(".//item")) == 0:
+    if not _feed_entries(root):
         raise ValueError("Không tìm thấy bài viết nào — có thể URL không phải định dạng RSS")
 
 
@@ -889,7 +903,10 @@ def fetch_feed_url(url, timeout=8, user_source=False):
                 total += len(chunk)
             if timed_out.is_set():
                 raise ValueError("Nguồn RSS phản hồi quá chậm")
-            return b"".join(chunks)
+            raw = b"".join(chunks)
+            if raw[:2] == b"\x1f\x8b":  # DeepMind luôn trả gzip dù không được yêu cầu
+                raw = zlib.decompressobj(31).decompress(raw, MAX_FEED_BYTES)
+            return raw
     except Exception:
         if timed_out.is_set():
             raise ValueError("Nguồn RSS phản hồi quá chậm")
@@ -1789,7 +1806,7 @@ def _news_warm_loop():
     """Giữ sẵn tin của nguồn mặc định: lượt tải nguội mất 14-20s trên Render, không có luồng
     này thì người mở trang đầu tiên sau một lúc vắng khách phải chờ trọn lượt đó."""
     while True:
-        for category in ("stock", "tech"):
+        for category in NEWS_CATEGORIES:
             try:
                 get_news(category=category)
             except Exception as e:
@@ -1906,6 +1923,12 @@ def _normalize_pub_date(raw):
         return format_datetime(parsedate_to_datetime(text))
     except Exception:
         pass
+    try:  # Atom (The Verge) ghi giờ ISO 8601
+        iso = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        if iso.tzinfo:
+            return format_datetime(iso)
+    except ValueError:
+        pass
     try:
         return format_datetime(datetime.strptime(text, "%m/%d/%Y %I:%M:%S %p").replace(tzinfo=VN_TZ))
     except ValueError:
@@ -1965,6 +1988,29 @@ def cluster_news_items(items):
     return merged
 
 
+_ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def _feed_entries(root):
+    """Bài trong feed RSS hoặc Atom → [(tiêu đề, link, ngày thô, mô tả)]."""
+    out = [(i.findtext("title"), i.findtext("link"), i.findtext("pubDate"), i.findtext("description"))
+           for i in root.findall(".//item")]
+    for e in root.findall(f".//{_ATOM}entry"):
+        links = e.findall(f"{_ATOM}link")
+        link = next((x for x in links if x.get("rel", "alternate") == "alternate"), None)
+        out.append((e.findtext(f"{_ATOM}title"), link.get("href") if link is not None else "",
+                    e.findtext(f"{_ATOM}published") or e.findtext(f"{_ATOM}updated"),
+                    e.findtext(f"{_ATOM}summary") or e.findtext(f"{_ATOM}content")))
+    return out
+
+
+# Nguồn tổng hợp có "aiFilter": true trong sources.json chỉ giữ bài nhắc tới AI. "AI" phải viết hoa
+# vì "ai" thường là đại từ tiếng Việt.
+_AI_RE = re.compile(
+    r"\bA\.?I\b|(?i:trí tuệ nhân tạo|học máy|artificial intelligence|machine learning|\bLLMs?\b|chatbot"
+    r"|OpenAI|ChatGPT|\bGPT-?\d|Anthropic|\bClaude\b|\bGemini\b|DeepMind|DeepSeek|\bCopilot\b|\bGrok\b|Nvidia)")
+
+
 def _fetch_source_items(src, user_source=False):
     """Lấy tin từ 1 nguồn RSS. Chạy trong thread pool của get_news() nên các
     nguồn được tải song song thay vì tuần tự - quan trọng vì với 10+ nguồn,
@@ -1981,13 +2027,21 @@ def _fetch_source_items(src, user_source=False):
         raw = fetch_feed_url(url, timeout=8, user_source=user_source)
         root = ET.fromstring(raw)
         parsed = []
-        for item in root.findall(".//item")[:limit]:
-            title = html.unescape((item.findtext("title") or "").strip())
-            link = (item.findtext("link") or "").strip()
-            pub = _normalize_pub_date(item.findtext("pubDate"))
-            desc = strip_html(item.findtext("description") or "")[:220]
+        entries = _feed_entries(root)
+        for raw_title, raw_link, raw_pub, raw_desc in entries:
+            if len(parsed) >= limit:
+                break
+            title = html.unescape((raw_title or "").strip())
+            link = (raw_link or "").strip()
+            pub = _normalize_pub_date(raw_pub)
+            desc = strip_html(raw_desc or "")[:220]
+            if src.get("aiFilter") and not _AI_RE.search(f"{title} {desc}"):
+                continue
             if title:
                 parsed.append({"source": source, "title": title, "link": link, "pubDate": pub, "summary": desc})
+
+        if not parsed and entries and src.get("aiFilter"):
+            return items, None  # nguồn vẫn sống, chỉ là chưa có bài nào về AI
 
         if not parsed:
             # 24hMoney trả RSS hợp lệ nhưng rỗng (25/12/2026) mà không ai biết — báo ra như nguồn lỗi.
@@ -2020,7 +2074,7 @@ def get_news(sources=None, category="stock", user_source=False):
     # Khoá gồm cả tên và ngôn ngữ: chỉ theo URL thì nguồn riêng trùng URL mặc định nhưng
     # đặt tên/ngôn ngữ khác sẽ ghi vào mục cache chung của khách và báo cáo ngày.
     key = (category, tuple(sorted(
-        (s["url"], s.get("name", ""), s.get("lang", "vi")) for s in sources)))
+        (s["url"], s.get("name", ""), s.get("lang", "vi"), bool(s.get("aiFilter"))) for s in sources)))
 
     cached = _news_cache.get(key)
     if cached and time.time() < cached["expires"]:
@@ -2099,6 +2153,108 @@ def _fetch_news(key, sources, user_source):
             if lock is not None and not lock.locked():
                 del _news_fetch_locks[oldest]
     return data
+
+
+# ===================== Bài X của lãnh đạo, kỹ sư AI =====================
+# Không dùng X API (tính phí). Tác vụ định kỳ chỉ ghi ĐƯỜNG DẪN bài vào ai_x_posts.json
+# (scripts/add_ai_posts.py); nội dung và tác giả luôn lấy từ oEmbed miễn phí của X, nên
+# file dữ liệu không thể gán lời cho người không nói. Xem .claude/docs/ai_news.md.
+AI_X_POSTS_PATH = "ai_x_posts.json"
+AI_X_POSTS_SHOWN = 10
+AI_X_POSTS_MAX_AGE_DAYS = 30
+AI_X_TTL = 15 * 60       # giây: danh sách hiển thị
+AI_X_EMBED_TTL = 86400   # giây: đọc lại mỗi bài, để bài đã bị xoá trên X cũng biến mất ở đây
+AI_X_ACCOUNTS = {        # tên tài khoản viết thường -> vai trò hiển thị
+    "sama": "CEO OpenAI",
+    "gdb": "Đồng sáng lập OpenAI",
+    "darioamodei": "CEO Anthropic",
+    "demishassabis": "Chủ tịch Google DeepMind",
+    "satyanadella": "CEO Microsoft",
+    "sundarpichai": "CEO Google",
+    "mustafasuleyman": "CEO Microsoft AI",
+    "elonmusk": "Nhà sáng lập xAI",
+    "karpathy": "Nhà nghiên cứu, Anthropic",
+    "ylecun": "Chủ tịch AMI Labs",
+    "jeffdean": "Nhà khoa học máy tính, DiscoLoop",
+    "andrewyng": "Nhà sáng lập DeepLearning.AI",
+}
+_X_URL_RE = re.compile(r"https://(?:www\.)?(?:x|twitter)\.com/(\w{1,15})/status/(\d{15,20})(?:[/?#].*)?")
+_ai_x_embeds = {}  # id bài -> (dữ liệu | None nếu không dùng được, thời điểm đọc)
+_ai_x_cache = {"data": [], "expires": 0}
+_ai_x_lock = threading.Lock()
+
+
+def parse_x_url(url):
+    """(tên tài khoản, id bài) nếu là bài của tài khoản được theo dõi, ngược lại None."""
+    m = _X_URL_RE.fullmatch(str(url or "").strip())
+    return (m[1], m[2]) if m and m[1].lower() in AI_X_ACCOUNTS else None
+
+
+def x_post_time(post_id):
+    """Thời điểm đăng nằm sẵn trong id bài (snowflake)."""
+    return datetime.fromtimestamp(((int(post_id) >> 22) + 1288834974657) / 1000, timezone.utc)
+
+
+def fetch_x_post(handle, post_id):
+    """Đọc 1 bài qua oEmbed. None nếu bài không còn, không có chữ, hoặc không phải của tài
+    khoản được theo dõi (oEmbed bỏ qua tên trong URL nên phải kiểm tra author_url)."""
+    params = urlencode({"url": f"https://x.com/{handle}/status/{post_id}", "omit_script": 1, "dnt": 1})
+    try:
+        data = json.loads(fetch_url(f"https://publish.x.com/oembed?{params}", timeout=6))
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 404):
+            return None
+        raise
+    author = urlparse(data.get("author_url") or "").path.strip("/")
+    if author.lower() not in AI_X_ACCOUNTS:
+        return None
+    body = re.search(r"<p[^>]*>(.*?)</p>", data.get("html") or "", re.S)
+    text = re.sub(r"<br\s*/?>", "\n", body[1] if body else "")
+    text = re.sub(r"(https://t\.co/|pic\.twitter\.com/)\w+", "", strip_html(text)).strip()
+    if not text:
+        return None
+    return {"handle": author, "name": data.get("author_name") or author, "role": AI_X_ACCOUNTS[author.lower()],
+            "text": text, "url": f"https://x.com/{author}/status/{post_id}",
+            "date": x_post_time(post_id).isoformat()}
+
+
+def _x_post_cached(ref):
+    handle, post_id = ref
+    cached = _ai_x_embeds.get(post_id)
+    if cached and time.time() - cached[1] < AI_X_EMBED_TTL:
+        return cached[0]
+    try:
+        post = fetch_x_post(handle, post_id)
+    except Exception as e:
+        print(f"[ai-x] Không đọc được bài {post_id}: {e}")
+        return cached[0] if cached else None
+    _ai_x_embeds[post_id] = (post, time.time())
+    return post
+
+
+def load_ai_posts():
+    if time.time() < _ai_x_cache["expires"]:
+        return _ai_x_cache["data"]
+    with _ai_x_lock:
+        if time.time() < _ai_x_cache["expires"]:
+            return _ai_x_cache["data"]
+        cutoff = datetime.now(timezone.utc) - timedelta(days=AI_X_POSTS_MAX_AGE_DAYS)
+        refs = {}
+        for item in _load_report_list(AI_X_POSTS_PATH):
+            ref = parse_x_url(item.get("url") if isinstance(item, dict) else None)
+            if ref and x_post_time(ref[1]) >= cutoff:
+                refs[ref[1]] = ref
+        newest = sorted(refs.values(), key=lambda r: int(r[1]), reverse=True)[:AI_X_POSTS_SHOWN + 5]
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            posts = [p for p in pool.map(_x_post_cached, newest) if p]
+        for old in set(_ai_x_embeds) - {r[1] for r in newest}:
+            del _ai_x_embeds[old]
+        # Có bài mà không đọc được bài nào (X lỗi): thử lại sớm, giữ bản đang có.
+        failed = bool(newest) and not posts
+        if not failed:
+            _ai_x_cache["data"] = posts[:AI_X_POSTS_SHOWN]
+        _ai_x_cache["expires"] = time.time() + (60 if failed else AI_X_TTL)
+        return _ai_x_cache["data"]
 
 
 def _compute_app_version():
@@ -2329,17 +2485,17 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 qs = parse_qs(parsed.query)
                 category = qs.get("category", ["stock"])[0]
-                if category not in ("stock", "tech"):
+                if category not in NEWS_CATEGORIES:
                     category = "stock"
                 user = self._current_user()
-                sources = user["sources"] if user else None
+                sources = _with_default_ai(user["sources"]) if user else None
                 # Chỉ dùng nhóm suất "nguồn của user" khi tập nguồn khác danh sách mặc định;
                 # user giữ nguồn mặc định dùng chung key (và nhóm suất) với khách ẩn danh.
                 user_source = False
                 if user:
                     default_sources, _ = load_sources()
-                    user_source = sorted(s.get("url", "") for s in sources or []) != sorted(
-                        s.get("url", "") for s in default_sources)
+                    urls = lambda items: sorted(s.get("url", "") for s in items if _source_category(s) == category)
+                    user_source = urls(sources) != urls(default_sources)
                 data = get_news(sources, category, user_source=user_source)
                 self._send_json({"ok": True, "data": data["items"], "errors": data["errors"]}, personal=bool(user))
             except Exception as e:
@@ -2350,7 +2506,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 user = self._current_user()
                 if user:
-                    self._send_json({"ok": True, "data": user.get("sources") or [], "personal": True}, personal=True)
+                    self._send_json({"ok": True, "data": _with_default_ai(user.get("sources")), "personal": True}, personal=True)
                 else:
                     data, _ = load_sources()
                     self._send_json({"ok": True, "data": data, "personal": False})
@@ -2420,6 +2576,13 @@ class Handler(BaseHTTPRequestHandler):
         if parsed.path == "/api/weekly-reports":
             try:
                 self._send_json({"ok": True, "data": load_weekly_reports()})
+            except Exception as e:
+                self._send_server_error(e)
+            return
+
+        if parsed.path == "/api/ai-posts":
+            try:
+                self._send_json({"ok": True, "data": load_ai_posts()})
             except Exception as e:
                 self._send_server_error(e)
             return
@@ -2509,7 +2672,7 @@ class Handler(BaseHTTPRequestHandler):
             name = (body.get("name") or "").strip()
             url = (body.get("url") or "").strip()
             lang = "en" if body.get("foreign") else "vi"
-            category = "tech" if body.get("category") == "tech" else "stock"
+            category = body.get("category") if body.get("category") in NEWS_CATEGORIES else "stock"
             if not name or not url:
                 self._send_json({"ok": False, "error": "Cần nhập cả tên nguồn và URL"}, 400)
                 return
@@ -2527,7 +2690,7 @@ class Handler(BaseHTTPRequestHandler):
             if not _check_rate_limit("add_source", user["id"], 20, 3600):
                 self._send_json({"ok": False, "error": "Thêm nguồn quá nhiều lần, thử lại sau"}, 429)
                 return
-            existing = user.get("sources") or []
+            existing = _with_default_ai(user.get("sources"))
             if any(s.get("name", "").lower() == name.lower() for s in existing):
                 self._send_json({"ok": False, "error": "Tên nguồn này đã tồn tại"}, 400)
                 return
@@ -2583,7 +2746,7 @@ class Handler(BaseHTTPRequestHandler):
             name = (body.get("name") or "").strip()
             url = (body.get("url") or "").strip()
             lang = "en" if body.get("foreign") else "vi"
-            category = "tech" if body.get("category") == "tech" else "stock"
+            category = body.get("category") if body.get("category") in NEWS_CATEGORIES else "stock"
             if not name or not url:
                 self._send_json({"ok": False, "error": "Cần nhập cả tên nguồn và URL"}, 400)
                 return

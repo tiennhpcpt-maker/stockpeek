@@ -66,3 +66,4 @@ Không có khái niệm "trọng số" trong app này. Hai cụm logic đáng ch
 - [.claude/docs/auth_and_admin.md](.claude/docs/auth_and_admin.md) — hệ thống đăng nhập, session, mô hình phân quyền admin.
 - [.claude/docs/news_pipeline.md](.claude/docs/news_pipeline.md) — pipeline lấy tin RSS, gộp nhóm, xếp hạng Tin nóng/Tin trực tiếp.
 - [.claude/docs/weekly_report.md](.claude/docs/weekly_report.md) — báo cáo tuần: `weekly_reports.json`, tab Tuần, cách tác vụ dòng tiền ngành + Excel đọc lại.
+- [.claude/docs/ai_news.md](.claude/docs/ai_news.md) — tab AI: nguồn tin, bộ lọc AI, bài X của lãnh đạo AI.

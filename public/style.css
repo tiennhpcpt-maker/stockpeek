@@ -606,6 +606,10 @@ main {
 }
 .sources-detail-item a:hover { color: var(--accent); }
 
+.x-post .source-row a { color: var(--text); text-decoration: none; }
+.x-post .x-logo { font-size: 15px; color: var(--text); }
+.x-post .x-text { font-size: 14px; line-height: 1.55; white-space: pre-line; overflow-wrap: anywhere; }
+
 /* ---- Tin trực tiếp (danh sách gọn) ---- */
 .live-news-list {
   background: var(--card-bg);
@@ -955,7 +959,7 @@ body[data-view="account"] main > [data-view]:not([data-view="account"]) {
     gap: 16px;
     align-items: start;
   }
-  .news-group > .panel { margin-bottom: 0; }
+  .news-group > .panel, .ai-main-col > .panel:last-child { margin-bottom: 0; }
   .live-news-panel { position: sticky; top: 120px; max-height: calc(100vh - 136px); overflow-y: auto; }
   body[data-view="account"] main {
     display: grid;
