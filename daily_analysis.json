@@ -1,6 +1,160 @@
 {
   "items": [
     {
+      "date": "2026-12-29",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-29T08:05:24+07:00",
+      "title": "Bản tin sáng 29/12: VN-Index về 1.556,94, nghiêng kịch bản cơ sở 1.530-1.575, rủi ro giảm đầu phiên",
+      "summary": "VN-Index đóng cửa phiên 28/12 ở 1.556,94 (-16,20 điểm; -1,03%), dưới các đường MA5/10/20/50, bán lan rộng và VIC là trụ đỡ đáng kể. Khối ngoại (+177 tỷ) và tự doanh (+285 tỷ) cùng mua ròng, nhưng trừ GEX và VIB thì tự doanh bán ròng nhẹ khoảng 13 tỷ, nên chưa phải tín hiệu đỡ giá trên diện rộng. Ba mã điểm cao nhất là MSN 3,5, HPG 3,0 (đã kích hoạt dấu hiệu dừng) và FRT 3,0. Phiên 29/12 nghiêng về kịch bản cơ sở 1.530-1.575, rủi ro giảm đầu phiên còn lớn.",
+      "key_findings": [
+        "Bán diện rộng: 108 mã tăng, 398 mã giảm, 70 mã giảm sàn (CafeF); Vietstock ghi 84 mã sàn, có thể khác phạm vi.",
+        "Tự doanh mua ròng nhưng tập trung: riêng GEX (khoảng 211 tỷ, thỏa thuận) và VIB (khoảng 87 tỷ) lớn hơn toàn bộ mức mua ròng 285 tỷ.",
+        "SSI giảm 4,44% với khối lượng gấp 1,69 lần trung bình 20 phiên dù khối ngoại mua 27 tỷ; lực bán áp đảo.",
+        "Khối ngoại bán HDB 10 phiên liên tiếp (-301 tỷ) và FRT 11 phiên liên tiếp (-106 tỷ).",
+        "Đa số công ty chứng khoán thận trọng: VCSC, BVSC kỳ vọng kiểm định 1.530-1.550; TVS, SHS, SSI, Shinhan, Yuanta nêu vùng 1.500-1.550; MBS lạc quan hơn với hỗ trợ 1.556-1.560."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 29/12",
+          "items": [
+            "Tích cực: giữ 1.550, vượt 1.573 kèm thanh khoản tăng, số mã sàn thu hẹp mạnh; vùng 1.575-1.585 (TPS: xa hơn là 1.620).",
+            "Cơ sở (nghiêng về): bán tiếp đầu phiên, có cầu bắt đáy quanh 1.540-1.550; vùng 1.530-1.575.",
+            "Tiêu cực: thủng 1.528-1.530, VIC hạ nhiệt; vùng 1.487-1.500.",
+            "Kỹ thuật (TCBS): MA5 khoảng 1.585, MA10 khoảng 1.615, MA20 khoảng 1.639, MA50 khoảng 1.687."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng 177 tỷ trên HOSE (CafeF, Nhân Dân), Vietstock ghi khoảng 193 tỷ, VnEconomy 116 tỷ. Mua VIC 89, E1VFVN30 62, HPG 49, TCB 45; bán MSB 93, SHB 89, FPT 69-82. Tổng 5 phiên 22-28/12 là -24 tỷ; tháng 12 bán ròng khoảng 7.100 tỷ.",
+            "Tự doanh: mua ròng 285 tỷ (Vietstock, VnEconomy), khớp lệnh chỉ +44 tỷ; Người Quan Sát ghi +354 tỷ. Tổng 5 phiên +1.270 tỷ. Bán E1VFVN30 khoảng 67 tỷ, VPB, MSB, HUT.",
+            "Trong nước ngoài tự doanh (suy luận): khoảng -462 tỷ, là số đối ứng của khối ngoại và tự doanh; chưa tách cá nhân, tổ chức.",
+            "Thanh khoản: tổng 13.802 tỷ (+5,9% so với 25/12, khác phạm vi do gộp sàn); khớp lệnh hơn 10.400 tỷ (25/12: 9.112 tỷ).",
+            "Thỏa thuận: 3.491 tỷ (-12% so với 3.904 tỷ phiên 25/12), nổi bật GEX, VDP.",
+            "Ngành hút/rút tiền: tỷ trọng tiền tăng ở bất động sản, chứng khoán, thực phẩm, dịch vụ dầu khí, vật liệu xây dựng, cao su; giảm ở ngân hàng, thép, công nghệ thông tin, bán lẻ, vận tải.",
+            "Lưu ý: từ 28/12 cổ phiếu HNX giao dịch trên HOSE và vào rổ VN-Index, nên số liệu không cùng phạm vi với các phiên đến 25/12; tổng 5/10 phiên chỉ tham khảo."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ đóng cửa 28/12: Dow 50.481,92 (-0,11%), S&P 500 7.418,97 (-0,16%), Nasdaq 25.090,63 (-0,38%); lợi suất 10 năm khoảng 5,03%.",
+            "Sáng 29/12 (khoảng 07h48): Nikkei +0,8%, Hàn Quốc +1,1%, tương lai S&P -0,2%; WTI 80,06, Brent 90,15, vàng 3.602, DXY 106,37.",
+            "Mỹ không kích mục tiêu quân sự tại Havana (28/12), đến sáng 29/12 Cuba chưa trả đũa; thêm hai tàu dầu bị tấn công tại Hormuz.",
+            "Luật kiểm soát xuất khẩu chip của Mỹ tự có hiệu lực khoảng 2/1; biên bản Fed công bố 02h00 ngày 31/12 (giờ Việt Nam).",
+            "NHNN bơm ròng 36.553 tỷ trong tuần 21-25/12; VAT xăng dầu dự kiến trở lại 10% từ 2027."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "FPT ký ghi nhớ với SBI, GELEX, VIXEX (26/12).",
+            "HAG: Chủ tịch đăng ký mua 50 triệu cổ phiếu.",
+            "VHM làm chủ đầu tư dự án khoảng 600 ha (tin 27/12).",
+            "VPBankS ưa thích CTG, VPB, MBB; BSC khuyến nghị nắm giữ BSR, giá mục tiêu 19,9 nghìn đồng."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Tỷ trọng tiền vào ngành giảm. Khối ngoại mua CTG 4 phiên liên tiếp (127 tỷ) và quay lại mua TCB 45 tỷ, VPB 29 tỷ, nhưng bán HDB 10 phiên liên tiếp (-301 tỷ), MSB 93 tỷ, SHB 89 tỷ; CTG giảm 3,52%."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Giá ngành tăng 1,33% chủ yếu nhờ VIC (+3,04%, khối ngoại mua 89 tỷ), trong khi VHM giảm 2,87%. Tỷ trọng tiền vào ngành tăng nhưng rủi ro tập trung ở VIC."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Tỷ trọng tiền tăng nhưng lực bán áp đảo: SSI giảm 4,44% về 16,15, đáy 52 tuần mới, khối lượng gấp 1,69 lần trung bình 20 phiên dù khối ngoại mua 27 tỷ."
+        },
+        {
+          "name": "Thép",
+          "view": "Tỷ trọng tiền vào ngành giảm. HPG giảm 3% về 17,8, đáy 52 tuần mới, dù khối ngoại mua ròng 3 phiên liên tiếp (145 tỷ)."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Tỷ trọng tiền vào ngành giảm. FRT bị khối ngoại bán 11 phiên liên tiếp (-106 tỷ), tự doanh mua nhỏ dưới 14 tỷ."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Tỷ trọng tiền vào nhóm dịch vụ dầu khí tăng, Brent sáng 29/12 ở 90,15 USD. BSC khuyến nghị nắm giữ BSR với giá mục tiêu 19,9 nghìn đồng."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Tỷ trọng tiền vào ngành tăng. MSN được khối ngoại mua ròng 6 phiên liên tiếp (121 tỷ), giá 61,0 (-0,16%), giữ tốt hơn thị trường."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "MSN",
+          "note": "3,5 điểm (trước 3,0). Ngoại mua 6 phiên (121 tỷ), khối lượng 1,29 lần TB20; giá 61,0, sát đáy 52 tuần 60,5; P/E 9,4. Theo dõi khi VN-Index giữ 1.530 và MSN giữ 60; dừng nếu đóng cửa dưới 60 và ngoại đảo bán."
+        },
+        {
+          "ticker": "HPG",
+          "note": "3,0 điểm (không đổi). Dấu hiệu dừng đã kích hoạt. Ngoại mua 3 phiên (145 tỷ), tự doanh bán; giá 17,8 (-3%), đáy 52 tuần mới; VIX cảnh báo thủng 18 có thể về khoảng 16. Chỉ xem lại khi lấy lại 18,3."
+        },
+        {
+          "ticker": "FRT",
+          "note": "3,0 điểm (không đổi), chủ yếu nhờ kết quả kinh doanh. Ngoại bán 11 phiên (-106 tỷ); giá 143,0; P/E khoảng 19. Chờ ngoại ngừng bán; dừng nếu đóng cửa dưới 139."
+        },
+        {
+          "ticker": "CTG",
+          "note": "2,5 điểm, dự bị. Ngoại mua 4 phiên (127 tỷ); giá 27,4 (-3,52%)."
+        },
+        {
+          "ticker": "FPT",
+          "note": "2,5 điểm, dự bị. Ngoại đảo sang bán (-69 tỷ), tự doanh bán; 1 tuần -4,8%, 1 tháng +0,45%."
+        },
+        {
+          "ticker": "VPB",
+          "note": "2,5 điểm. Ngoại quay lại mua 29 tỷ, tự doanh bán khoảng 18-30 tỷ; khối lượng 1,45 lần TB20."
+        },
+        {
+          "ticker": "PVT",
+          "note": "2,0 điểm. Giá 17,0 (-3,13%), 1 tuần -11,9%; TCBS \"Chờ mua\", ước lợi nhuận trước thuế 2026 +81%."
+        },
+        {
+          "ticker": "SSI",
+          "note": "1,0 điểm. Giá 16,15 (-4,44%), đáy 52 tuần mới, 1 tháng -14,6%; ngoại mua 27 tỷ."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Theo dõi. Giá 20,1 (-0,50%), giữ giá tốt hơn thị trường; ngoại bán 10 phiên (-301 tỷ), chờ ngoại ngừng bán."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Theo dõi. +3,04%, ngoại mua 89 tỷ; trụ đỡ của chỉ số, rủi ro tập trung."
+        },
+        {
+          "ticker": "VHM",
+          "note": "2,0 điểm. Giảm 2,87%; dòng tiền ngoại phiên 28/12 chưa có số."
+        }
+      ],
+      "action_items": [
+        "Chưa bắt đáy khi VN-Index chưa giữ được 1.550 và lấy lại 1.573 với số mã sàn giảm rõ.",
+        "Rà soát ký quỹ trước 9h: nếu thủng 1.528-1.530, ưu tiên hạ đòn bẩy; xử lý vị thế HPG theo mốc dừng đã kích hoạt.",
+        "Theo dõi 30 phút đầu: phản ứng của VIC, khối lượng tại SSI/HPG, diễn biến Cuba và giá dầu.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "CafeF",
+        "Vietstock",
+        "VnEconomy",
+        "Người Quan Sát",
+        "BNews",
+        "Dân Việt",
+        "24HMoney",
+        "Tin nhanh chứng khoán",
+        "Yahoo Finance",
+        "TCBS",
+        "Simplize"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-28",
       "session": "afternoon",
       "kind": "bulletin",
