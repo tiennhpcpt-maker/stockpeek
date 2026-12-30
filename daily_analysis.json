@@ -2,6 +2,161 @@
   "items": [
     {
       "date": "2026-12-30",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-30T13:02:53+07:00",
+      "title": "Bản tin trưa 30/12: VN-Index giảm 0,32% về 1.566,57, thanh khoản giảm 38%",
+      "summary": "VN-Index kết phiên sáng ở 1.566,57 (-5,09 điểm; -0,32%), HOSE có 152 mã tăng và 260 mã giảm, chủ yếu chịu áp lực từ bất động sản và một số mã trụ. Giá trị giao dịch đạt 3.780 tỷ, giảm 38% so với sáng 29/12; khối ngoại mua ròng 86,1 tỷ nhưng chưa đủ tạo lực đỡ, tự doanh chưa có số. Phiên chiều nghiêng về giằng co trong vùng 1.560-1.575, chưa đủ điều kiện giải ngân. Ba mã theo dõi giữ nguyên điểm: MSN 3,5, HPG 3,5 (dấu hiệu dừng còn hiệu lực), TCB 3,0.",
+      "key_findings": [
+        "Bất động sản chịu áp lực lớn nhất: NVL -5,4%, DXG -3,3%, VPI -3,25%, AGG giảm sàn; VHM ngược chiều +0,42%.",
+        "Ngân hàng hạ nhiệt sau phiên tăng mạnh: VPB -1,38%, VCB -0,56%, HDB -0,49%; TCB giữ +0,28%.",
+        "Khối ngoại mua HSG 58,5 tỷ, TCB 47,5 tỷ, VNM 44,7 tỷ; bán VIC 29,0 tỷ, VHM 13,9 tỷ, PNJ 12,5 tỷ, NVL 12,0 tỷ.",
+        "Bất thường: HSG được khối ngoại mua nhiều nhất nhưng giá giảm 1,63%.",
+        "Khối ngoại mua ròng ngược chiều độ rộng và giá; thanh khoản thấp cho thấy cầu trong nước đứng ngoài."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 30/12",
+          "items": [
+            "Tích cực: lấy lại 1.571,66, vượt 1.576 (MA5), khớp lệnh tăng rõ; vùng 1.576-1.590.",
+            "Cơ sở (nghiêng về): cầu thận trọng, giằng co, phân hóa; vùng 1.560-1.575.",
+            "Tiêu cực: mất 1.560, lực bán lan từ bất động sản sang ngân hàng; về 1.550, mất 1.550 thì 1.528."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: phiên sáng mua ròng 86,1 tỷ (mua 485,0; bán 398,9), đảo chiều từ -26 tỷ lúc 9h30. Tổng 5 phiên 23-29/12: +173 tỷ.",
+            "Tự doanh: chưa có số phiên sáng. Phiên 29/12 -37 tỷ (CafeF), tổng 5 phiên +1.119 tỷ.",
+            "Trong nước, gồm cả tự doanh (suy luận): khoảng -86 tỷ, là số đối ứng của khối ngoại.",
+            "Thanh khoản: tổng 3.780 tỷ, giảm 38% so với sáng 29/12; khớp lệnh khoảng 2.639 tỷ (suy ra: tổng trừ thỏa thuận). Index.vn lại gọi 3.780 tỷ là khớp lệnh, mâu thuẫn với Tin nhanh chứng khoán.",
+            "Thỏa thuận: 1.141 tỷ, khoảng 30% tổng. Đến 10h30 là 862 tỷ, riêng PVD 537 tỷ, MSB 84 tỷ, ABW 50 tỷ, GMD 42 tỷ.",
+            "Ngành hút/rút tiền (khớp lệnh đến 10h30): bất động sản 396 tỷ, chủ yếu đi cùng giá giảm; ngân hàng 393 tỷ; chứng khoán 266 tỷ.",
+            "Lưu ý: từ 28/12 số liệu HOSE gồm cả cổ phiếu chuyển từ HNX, khác phạm vi các phiên đến 25/12; tổng 5 phiên chỉ để tham khảo."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ đóng cửa 29/12: Dow -0,1%, S&P 500 -0,3%, Nasdaq -0,6%.",
+            "Sáng 30/12 vàng thế giới xuống dưới 3.600 USD/ounce, thấp nhất hơn một tháng; Fed sắp công bố biên bản họp.",
+            "Trong nước: sàn tài sản mã hóa đầu tiên đã chốt ngày mở cửa; nhiều mặt hàng quay lại VAT 10% từ 2027."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "VNM: bà Mai Kiều Liên xin từ nhiệm từ 21/01/2027.",
+            "NVL: 5,1 triệu cổ phiếu của Chủ tịch HĐQT bị bán giải chấp ngày 29/12.",
+            "GVR: ước lãi sau thuế 2026 đạt 191% kế hoạch; mục tiêu 2027 là 9.079 tỷ.",
+            "BCM: giao dịch không hưởng quyền cổ tức cổ phiếu 14% ngày 30/12.",
+            "HHV: Đèo Cả đăng ký mua 25 triệu cổ phiếu."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Bất động sản",
+          "view": "Nhóm gây áp lực lớn nhất phiên sáng: NVL -5,4%, DXG -3,3%, VPI -3,25%, AGG giảm sàn; khớp lệnh 396 tỷ đến 10h30 chủ yếu đi cùng giá giảm. VHM +0,42% và VIC -0,04% giữ giá dù bị khối ngoại bán 13,9 tỷ và 29,0 tỷ."
+        },
+        {
+          "name": "Ngân hàng",
+          "view": "Hạ nhiệt sau phiên tăng mạnh 29/12: VPB -1,38%, VCB -0,56%, HDB -0,49%, riêng TCB +0,28% nhờ khối ngoại mua 47,5 tỷ. Đến 29/12 khối ngoại mua CTG 5 phiên liên tiếp (130 tỷ) nhưng bán HDB 11 phiên liên tiếp (-352 tỷ)."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI giữ được mức tăng 29/12, thêm 0,3% lên 16,70 và được khối ngoại mua ròng; khớp lệnh cả ngành 266 tỷ đến 10h30. Nhóm chưa duy trì được lực dẫn dắt như phiên 29/12."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG lùi 0,55% về khoảng 18,15, còn dưới mốc 18,3 dù khối ngoại đã mua 4 phiên (205 tỷ) đến 29/12. HSG được khối ngoại mua nhiều nhất sàn (58,5 tỷ) nhưng giá giảm 1,63%."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Khối ngoại bán PNJ 12,5 tỷ phiên sáng; FRT được mua lại 9 tỷ phiên 29/12 sau chuỗi bán 11 phiên, giá trưa chưa có số."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "PVD có thỏa thuận lớn 537 tỷ tính đến 10h30, chiếm phần lớn giá trị thỏa thuận lúc đó; GAS nằm trong nhóm kéo giảm chỉ số."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Khối ngoại mua VNM 44,7 tỷ phiên sáng và tiếp tục mua ròng MSN, mã đã có chuỗi mua 7 phiên (178 tỷ) đến 29/12. MSN vẫn giảm 10,2% trong 1 tháng."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "MSN",
+          "note": "Điểm 3,5 (không đổi). Ngoại mua 7 phiên (178 tỷ), sáng nay tiếp tục trong nhóm mua. Giá 29/12 là 61,9, giá trưa chưa có số. Theo dõi: VN-Index giữ 1.550; dừng khi đóng dưới 60 và ngoại đảo bán."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,5 (không đổi). Giá khoảng 18,15 (-0,55%), ngoại mua 4 phiên đến 29/12 (205 tỷ), tự doanh 29/12 bán 14 tỷ. Dấu hiệu dừng còn hiệu lực đến khi đóng trên 18,3."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0 (không đổi). Giá +0,28%, ngoại mua 47,5 tỷ phiên sáng sau +112 tỷ phiên 29/12; tự doanh 29/12 bán 62 tỷ. Theo dõi VN-Index vượt 1.576; dừng khi đóng dưới 17,6 và ngoại đảo bán."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Dự bị, điểm 3,0. Giá -0,66% phiên sáng; ngoại mua 12 tỷ phiên 29/12."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Dự bị, điểm 3,0. Ngoại mua 9 tỷ phiên 29/12 sau chuỗi bán 11 phiên; giá trưa chưa có số."
+        },
+        {
+          "ticker": "CTG",
+          "note": "Điểm 2,5. Ngoại mua 5 phiên liên tiếp (130 tỷ) đến 29/12."
+        },
+        {
+          "ticker": "VCB",
+          "note": "Điểm 2,5. Giá -0,56% phiên sáng; ngoại mua 2 phiên (125 tỷ) đến 29/12, tự doanh 29/12 bán 20 tỷ."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 2,5. Giá -1,38% phiên sáng, thuộc nhóm kéo giảm chỉ số; ngoại mua 2 phiên (53 tỷ) đến 29/12, tự doanh 29/12 bán 26 tỷ."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 2,5. Ngoại mua 2 phiên (12 tỷ) đến 29/12; giá trưa chưa có số, theo dõi giá dầu."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,0. Giá 16,70 (+0,3%), ngoại mua ròng, giữ được mức tăng 29/12."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Giá 20,15 (-0,49%). Chờ chuỗi bán của khối ngoại (11 phiên, -352 tỷ) dừng."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá 243,9 (-0,04%). Ngoại bán 29,0 tỷ phiên sáng, nhỏ hơn nhiều mức 324 tỷ cả phiên 29/12 (khác độ dài phiên)."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Giá 48,2 (+0,42%), giữ được dù ngoại bán 13,9 tỷ."
+        }
+      ],
+      "action_items": [
+        "Chưa giải ngân mới: điều kiện đóng cửa trên 1.576 và khớp lệnh cao hơn 10.231 tỷ chưa đạt; chỉ đánh giá lại sau giờ đóng cửa.",
+        "Phòng thủ theo ngưỡng: mất 1.560 thì tạm dừng mở vị thế; mất 1.550 thì hạ ký quỹ ở mã yếu.",
+        "Theo dõi phiên chiều: lực bán giải chấp nhóm bất động sản, phản ứng của TCB quanh mốc tham chiếu và HPG so với 18,3.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "Tin nhanh chứng khoán",
+        "Index.vn",
+        "Vietstock",
+        "FireAnt",
+        "CafeF",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-30",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
