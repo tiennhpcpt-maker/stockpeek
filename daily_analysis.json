@@ -1,6 +1,169 @@
 {
   "items": [
     {
+      "date": "2026-12-30",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2026-12-30T08:05:20+07:00",
+      "title": "Bản tin sáng 30/12: VN-Index về 1.571,66, nghiêng kịch bản rung lắc trong vùng 1.550-1.590",
+      "summary": "VN-Index đóng cửa phiên 29/12 tại 1.571,66 điểm (+14,72; +0,95%), HOSE có 282 mã tăng và 212 mã giảm, nhưng chỉ số vẫn dưới MA5, MA10, MA20 và MA50. Dòng tiền chưa đồng thuận: khối ngoại mua ròng khoảng 557 tỷ trong khi tự doanh bán ròng khoảng 37 tỷ, khớp lệnh giảm 1,7%. Phố Wall đêm qua tiếp tục giảm. Phiên 30/12 nghiêng về rung lắc trong vùng 1.550-1.590; ba mã điểm cao nhất là MSN 3,5, HPG 3,5 (dấu hiệu dừng còn hiệu lực) và TCB 3,0.",
+      "key_findings": [
+        "Ngân hàng dẫn dắt: BID +4,3%, VCB +3,85%, TCB +3,13%; VN30 có 26 mã tăng, 2 mã giảm.",
+        "Ngoại mua rộng ở nhóm trụ: TCB +112, VCB +104, SSI +71, HPG +60, MSN +56 tỷ.",
+        "Tự doanh bán đúng nhóm ngoại mua: TCB -62, VPB -26, VCB -20, HPG -14, SSI -11 tỷ.",
+        "Bất thường ở VIC: ngoại bán 324 tỷ nhưng giá đứng tham chiếu; tổng 10 phiên -508 tỷ.",
+        "Quốc tế kém thuận lợi: chứng khoán Mỹ giảm, lợi suất 10 năm khoảng 5,06%, biên bản Fed công bố ngày 30/12 giờ Mỹ."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 30/12",
+          "items": [
+            "Tích cực: vượt 1.576 (MA5), khớp lệnh tăng, VIC hết bị bán mạnh; vùng 1.590-1.607.",
+            "Cơ sở (nghiêng về): rung lắc dưới kháng cự, ngân hàng giữ phần lớn mức tăng; vùng 1.550-1.590.",
+            "Tiêu cực: mất 1.550, ngoại đảo bán ở nhóm ngân hàng; vùng 1.528-1.550, xấu hơn là 1.487-1.500."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 557 tỷ (TCBS), Vietstock ghi khoảng 464 tỷ, một nguồn khác 433 tỷ; 5 phiên 23-29/12 cộng lại +173 tỷ (chỉ tham khảo vì phạm vi HOSE thay đổi từ 28/12).",
+            "Tự doanh: bán ròng khoảng 37 tỷ (khớp lệnh -64, thỏa thuận +27), ngược chiều khối ngoại; 5 phiên vẫn mua ròng 1.119 tỷ.",
+            "Trong nước ngoài tự doanh (suy luận): khoảng -520 tỷ; 5 phiên khoảng -1.292 tỷ; chưa tách được cá nhân, tổ chức.",
+            "Thanh khoản: tổng 14.232 tỷ (+3,1% so với phiên 28/12), khớp lệnh 10.231 tỷ (-1,7%).",
+            "Thỏa thuận: khoảng 4.001 tỷ (+17,8%); tự doanh mua CII khoảng 85 tỷ, LPS khoảng 59 tỷ, bán AMY khoảng 149 tỷ.",
+            "Ngành hút/rút tiền: hút tiền ở ngân hàng, chứng khoán, thép, dầu khí; yếu ở VHM, VPI. Các nguồn mâu thuẫn về bất động sản; chưa có số giá trị theo ngành.",
+            "Đính chính so với bản chiều 29/12: khớp lệnh và thỏa thuận theo TCBS là 10.231 và 4.001 tỷ (bản trước dùng 10.261 và 3.173 tỷ theo Dân Việt)."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Chứng khoán Mỹ đóng cửa 29/12: Dow -0,1% (50.455,94), S&P 500 -0,3% (7.393,40), Nasdaq -0,6% (24.936,33); cổ phiếu công nghệ và chip kéo giảm.",
+            "Dầu Brent 89,37 USD (-0,87%), WTI 78,93 USD (-1,2%).",
+            "Lợi suất Mỹ 10 năm khoảng 5,06%; Fed đã tăng lãi suất đầu tháng 12 và để ngỏ tăng thêm.",
+            "Trong nước: thu ngân sách 2026 ước vượt dự toán 23,9%; lãi suất liên ngân hàng 28/12 kỳ hạn 1 tuần 9,5%/năm; NHNN bơm ròng 6.960 tỷ."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp & nhận định",
+          "items": [
+            "HAG: Chủ tịch đăng ký mua 50 triệu cổ phiếu (31/12/2026-29/1/2027). NVL: Chủ tịch bị bán giải chấp 5,1 triệu cổ phiếu.",
+            "HHV: Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu. Coteccons mua lại gần 445 tỷ trái phiếu. BCM: trái phiếu riêng lẻ tối đa 1.386 tỷ.",
+            "GVR ước lãi trước thuế 2026 13.300 tỷ (193% kế hoạch), đặt kế hoạch 2027 thấp hơn khoảng 15%.",
+            "VPBankS coi đây là hồi phục kỹ thuật, chưa phải tín hiệu đáy; OCBS khuyên không mua đuổi; Vietstock ghi nhận MACD, Stochastic vẫn dưới đường tín hiệu.",
+            "Mốc điểm: Kafi hỗ trợ 1.550, kháng cự gần 1.600; TPS hỗ trợ 1.528, kháng cự 1.557-1.573; AseanSC, VCBS, OCBS quanh 1.580-1.600."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Dẫn dắt phiên hồi: BID +4,3%, VCB +3,85%, TCB +3,13%. Ngoại mua TCB 112 tỷ, VCB 104 tỷ nhưng tự doanh bán hai mã này, còn HDB bị ngoại bán 11 phiên liên tiếp (352 tỷ)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Nhóm yếu: VHM -2,14% dù ngoại mua khoảng 41 tỷ, VIC đứng tham chiếu và bị ngoại bán 324 tỷ. Các nguồn mâu thuẫn về diễn biến chung của ngành."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Hút tiền: SSI +3,1% với ngoại mua 71 tỷ, VND được mua 32 tỷ, VIX mua ròng hai phiên (24 tỷ). SSI vẫn giảm 8,5% trong 1 tuần nên cần giữ được mức tăng để xác nhận."
+        },
+        {
+          "name": "Thép",
+          "view": "Ngành hút tiền; HPG được ngoại mua 4 phiên liên tiếp (205 tỷ), khối lượng 1,10 lần trung bình tháng. Tự doanh bán HPG 14 tỷ và giá còn giảm 5,2% trong 1 tuần."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Nằm trong nhóm hút tiền, PVT tăng khoảng 5-6% với ngoại mua 6 tỷ. Dầu Brent đêm qua giảm 0,87% về 89,37 USD."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "MSN được ngoại mua 7 phiên liên tiếp (178 tỷ), tự doanh mua 10 tỷ. Giá 61,9 nghìn đồng, còn giảm 10,2% trong 1 tháng."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "FRT được ngoại mua lại 9 tỷ sau chuỗi bán 11 phiên; tổng 10 phiên vẫn -83 tỷ."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "BCM có kế hoạch trái phiếu riêng lẻ tối đa 1.386 tỷ; bản tin chưa có số dòng tiền của ngành."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "MSN",
+          "note": "Điểm 3,5 (bản chiều 29/12: 3,0). Ngoại mua 7 phiên (178 tỷ), tự doanh +10 tỷ; giá 61,9 nghìn đồng. Theo dõi khi VN-Index giữ 1.550; dừng nếu đóng dưới 60 và ngoại đảo bán."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 3,5. Ngoại mua 4 phiên (205 tỷ), tự doanh -14 tỷ; giá 18,25 nghìn đồng. Dấu hiệu dừng còn hiệu lực đến khi đóng trên 18,3."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0. Ngoại +112 tỷ, khối lượng gấp 2,33 lần trung bình tháng; tự doanh -62 tỷ, ngoại 10 phiên -217 tỷ. Theo dõi khi VN-Index vượt 1.576; dừng nếu đóng dưới 17,6 và ngoại đảo bán."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 3,0, dự bị. Ngoại mua lại 12 tỷ, tổng 10 phiên +401 tỷ; đà giá kế thừa bản trước, chưa kiểm tra lại."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,0, dự bị. Ngoại mua 9 tỷ sau chuỗi bán 11 phiên; đà giá kế thừa bản trước, chưa kiểm tra lại."
+        },
+        {
+          "ticker": "CTG",
+          "note": "Điểm 2,5. Ngoại mua 5 phiên (130 tỷ) nhưng riêng 29/12 chỉ +3 tỷ, lực mua chậm lại; giá 27,85 nghìn đồng (+1,64%)."
+        },
+        {
+          "ticker": "VCB",
+          "note": "Điểm 2,5. Giá +3,85%, ngoại +104 tỷ, tự doanh -20 tỷ; khối lượng 1,61 lần trung bình tháng."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 2,5. Ngoại mua hai phiên (53 tỷ), tự doanh -26 tỷ."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 2,5. Giá tăng khoảng 5-6%, ngoại +6 tỷ; lưu ý dầu Brent giảm 0,87%."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,0. Giá 16,65 nghìn đồng (+3,1%), ngoại +71 tỷ, tự doanh -11 tỷ; cần giữ được mức tăng để xác nhận."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá đứng tham chiếu, ngoại bán 324 tỷ; rủi ro lớn nhất cho chỉ số nếu còn bị bán."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Giảm 2,14% dù ngoại mua khoảng 41 tỷ; giá chưa phản ứng với lực mua."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán 11 phiên liên tiếp (352 tỷ), riêng 29/12 bán 51 tỷ; chờ lực bán dừng."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi đầu phiên: chỉ xem xét giải ngân thăm dò nếu VN-Index đóng trên 1.576 và khớp lệnh cao hơn 10.231 tỷ.",
+        "Kiểm soát đòn bẩy: mất 1.550 thì chuyển sang phòng thủ, ưu tiên hạ tỷ lệ ký quỹ ở mã yếu.",
+        "Trong phiên: theo dõi lực bán ngoại ở VIC, HDB và phản ứng của nhóm ngân hàng sau phiên tăng mạnh.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "TCBS Cơ hội đầu tư",
+        "CafeF",
+        "Vietstock",
+        "Tin nhanh chứng khoán",
+        "index.vn",
+        "Investing.com",
+        "Yahoo Finance",
+        "The Nation",
+        "Nhịp sống nhà đất"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-29",
       "session": "afternoon",
       "kind": "bulletin",
