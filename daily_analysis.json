@@ -2,6 +2,162 @@
   "items": [
     {
       "date": "2026-12-30",
+      "session": "afternoon",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán chiều (email)",
+      "generated_at": "2026-12-30T16:07:23+07:00",
+      "title": "Bản tin chiều 30/12: VN-Index tăng nhẹ lên 1.574,46, khớp lệnh giảm 31%, ngoại mua ròng khoảng 232 tỷ",
+      "summary": "VN-Index đóng cửa 1.574,46 điểm (+2,80; +0,18%), tăng phiên thứ hai liên tiếp nhưng độ rộng HOSE âm với 210 mã tăng, 236 mã giảm. Khớp lệnh giảm khoảng 31% còn 7.092 tỷ; khối ngoại mua ròng khoảng 232 tỷ, phiên thứ ba liên tiếp, còn tự doanh chưa có số nên dòng tiền chưa đồng thuận. Ba mã điểm cao nhất là VNM 5,0, FRT 4,5 và TCB 3,0. Phiên 31/12 nghiêng về giằng co, phân hóa trong vùng 1.560-1.585.",
+      "key_findings": [
+        "Trụ đỡ hẹp: VIC đóng góp +1,50 điểm, VHM +0,96, VJC +0,61; phía giảm có GEE -0,55, GAS -0,52, MCH -0,41.",
+        "Khối ngoại mua TCB 106,5 tỷ, VNM 62 tỷ, HSG 55,6 tỷ, ACB 52,1 tỷ, SSI 38,7 tỷ; bán VIC 56,8 tỷ, SHB 31,1 tỷ, CEO 21,9 tỷ.",
+        "Công nghệ yếu nhất (-3,2%): FPT -1,76%; GEE giảm 6,94%.",
+        "Bán lẻ và dầu khí có mã nổi bật: PNJ +4,58%, PVD +3,96%.",
+        "VIC vẫn kéo điểm dù khối ngoại bán ròng khoảng 537 tỷ trong 10 phiên."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 31/12",
+          "items": [
+            "Tích cực: đóng trên 1.586, khớp lệnh và độ rộng cải thiện; vùng 1.591-1.607.",
+            "Cơ sở (nghiêng về): thanh khoản thấp, trụ Vingroup giữ nhịp, phân hóa; vùng 1.560-1.585.",
+            "Tiêu cực: đóng dưới 1.560, bán lan từ công nghệ, bất động sản vừa và nhỏ; vùng 1.541-1.552, mất 1.541 thì về 1.528.",
+            "Kỹ thuật: chỉ số trên MA5 khoảng 1.569 (tự tính), vẫn dưới MA20 1.634 và MA50 1.685 (số đến 29/12)."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng khoảng 232 tỷ (CafeF), Dân Việt ghi 243 tỷ; 3 phiên mua ròng khoảng 966 tỷ, 5 phiên 24-30/12 +635 tỷ (chỉ tham khảo vì phạm vi HOSE thay đổi từ 28/12).",
+            "Tự doanh: chưa có số phiên 30/12; phiên 29/12 bán ròng 35-37 tỷ, 5 phiên 23-29/12 mua ròng 1.119 tỷ.",
+            "Trong nước gồm cả tự doanh (suy luận): khoảng -232 tỷ, là số đối ứng của khối ngoại.",
+            "Thanh khoản: khớp lệnh 7.092 tỷ (-31%); tổng giá trị 10.437 tỷ (-26,7%), TNCK ghi 9.348 tỷ.",
+            "Thỏa thuận: 3.345 tỷ (Dân Việt) hoặc 3.290 tỷ (TNCK), khoảng 32% tổng giá trị; chưa có bảng mã dẫn đầu cả phiên.",
+            "Ngành theo mức tăng giảm giá: tiêu dùng không thiết yếu +0,55%, vật liệu +0,53%, năng lượng +0,42%, bất động sản +0,31%; công nghệ -3,2%, công nghiệp -0,5%. Chưa có số giá trị theo ngành.",
+            "ETF: tuần 21-25/12 rút ròng 17,6 tỷ; tháng 12 rút khoảng 1.630 tỷ (VnEconomy)."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Chứng khoán Mỹ đóng cửa 29/12: Dow -0,05%, S&P 500 -0,34%, Nasdaq -0,61%; lợi suất 10 năm 5,06%; Brent 89,37 USD.",
+            "Châu Á 30/12: Nikkei +0,5%, Kospi -1,2%, Hang Seng +1,0%, Shanghai +0,6%.",
+            "Tỷ giá 30/12: trung tâm 25.702 (+2); Vietcombank 25.740-26.150.",
+            "Thu ngân sách 2026 ước vượt dự toán 23,9%; giải ngân đầu tư công đạt 96,2% kế hoạch."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp & nhận định",
+          "items": [
+            "VNM: bà Mai Kiều Liên xin từ nhiệm Tổng giám đốc và thành viên HĐQT.",
+            "NVL: MBS bán giải chấp cổ phiếu của Chủ tịch HĐQT. BCM: trái phiếu tối đa 1.386 tỷ.",
+            "HHV: Đèo Cả đăng ký mua 25 triệu cổ phiếu. HAH: thông qua đóng 4 tàu, 141 triệu USD.",
+            "Index.vn: thanh khoản thấp khiến chỉ số dễ rung lắc, đi ngang; kháng cự 1.570-1.575, hỗ trợ 1.560-1.565. HDBS (sau phiên 29/12) khuyên tỷ trọng thấp, chưa mua đuổi."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Khối ngoại mua TCB 106,5 tỷ và ACB 52,1 tỷ nhưng bán SHB 31,1 tỷ, CTG khoảng 8 tỷ. Giá phân hóa: HDB +1,23%, TCB +0,28%, ACB -0,26%."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Ngành tăng 0,31%, chủ yếu nhờ VIC (+0,41%) và VHM (+1,25%). VIC bị ngoại bán 56,8 tỷ; NVL có thông tin bán giải chấp."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI tăng 1,20%, ngoại mua 38,7 tỷ và là phiên mua thứ ba liên tiếp (136 tỷ). VND và VIX bị ngoại đảo sang bán, lần lượt khoảng 17 tỷ và 6 tỷ."
+        },
+        {
+          "name": "Thép",
+          "view": "Dòng tiền ngoại phân hóa: mua HSG 55,6 tỷ với khối lượng 1,93 lần trung bình tháng, nhưng đảo sang bán HPG khoảng 25 tỷ."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "PVD +3,96%, PVT +1,96% với ngoại mua 9,9 tỷ, trong khi GAS lấy đi 0,52 điểm của chỉ số. Nhóm năng lượng tăng 0,42%."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "PNJ tăng 4,58% dù ngoại bán khoảng 7 tỷ; FRT tăng 1,02%, ngoại mua hai phiên (19 tỷ) sau chuỗi bán dài."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Khối ngoại mua bền: VNM 9 phiên liên tiếp (302 tỷ), MSN 8 phiên (206 tỷ). VNM tăng 0,18% lên 55,0 nghìn đồng; MCH lấy đi 0,41 điểm của chỉ số."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 5,0, mới vào danh sách. Ngoại mua 9 phiên (302 tỷ), khối lượng 2,07 lần trung bình tháng; lãi quý 3 +17,3%, 9 tháng +30,6%. Giá 55,0 nghìn đồng (+0,18%). Rủi ro: Tổng giám đốc xin từ nhiệm. Theo dõi khi VN-Index giữ 1.560; dừng nếu đóng dưới 54 và ngoại đảo bán."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5. Ngoại mua 2 phiên (19 tỷ), giá 148,5 nghìn đồng (+1,02%); dòng tiền còn mỏng, ngoại 10 phiên -67 tỷ. Theo dõi khi VN-Index giữ 1.560; dừng nếu đóng dưới 145 và ngoại bán lại."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0. Ngoại mua 3 phiên (245 tỷ), giá 18,2 nghìn đồng (+0,28%); tự doanh 29/12 bán 62 tỷ, giá 1 tháng -9,9% (đến 29/12). Theo dõi khi VN-Index vượt 1.576; dừng nếu đóng dưới 17,6 và ngoại đảo bán."
+        },
+        {
+          "ticker": "MSN",
+          "note": "Điểm 3,0, dự bị. Ngoại mua 8 phiên (206 tỷ) nhưng khối lượng chỉ 0,69 lần trung bình tháng."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 3,0, dự bị. Giá 18,20 nghìn đồng (+1,96%), ngoại mua 3 phiên (22 tỷ); khối lượng chỉ 0,51 lần trung bình tháng."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 2,5. Ngoại đảo sang bán khoảng 25 tỷ; đóng 18,25 nghìn đồng, chưa vượt 18,3 nên dấu hiệu dừng còn hiệu lực."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,0. Giá 16,85 nghìn đồng (+1,20%), ngoại mua 38,7 tỷ; 1 tháng -11,8%, cần thêm xác nhận giá."
+        },
+        {
+          "ticker": "ACB",
+          "note": "Ngoại mua 5 phiên (90 tỷ); giá 18,95 nghìn đồng (-0,26%), khối lượng 0,49 lần trung bình tháng nên tín hiệu cầu chưa mạnh."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán 12 phiên liên tiếp (356 tỷ) nhưng lực bán nhỏ lại, còn 3,8 tỷ; giá 20,50 nghìn đồng (+1,23%)."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Trụ chính của chỉ số, giá 245,0 nghìn đồng (+0,41%), sát đỉnh 52 tuần 256,1; ngoại bán 56,8 tỷ."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Giá 48,6 nghìn đồng (+1,25%), ngoại mua nhẹ 0,2 tỷ; 1 tháng -16,5%."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 1,5, rời nhóm chấm điểm. Giảm 1,76%, ngoại đảo sang bán khoảng 7 tỷ, khối lượng thấp."
+        }
+      ],
+      "action_items": [
+        "Chưa mua đuổi: chỉ xem xét giải ngân thăm dò khi VN-Index đóng trên 1.586 và khớp lệnh trở lại trên 9.000 tỷ.",
+        "Phòng thủ theo ngưỡng: đóng dưới 1.560 thì dừng mở vị thế mới; dưới 1.552 thì hạ ký quỹ ở mã yếu.",
+        "HPG: dấu hiệu dừng còn hiệu lực vì giá đóng 18,25, chưa vượt 18,3, thêm ngoại đảo bán.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "Tin nhanh chứng khoán",
+        "Dân Việt",
+        "Index.vn",
+        "Dân Trí",
+        "CafeF",
+        "Vietstock",
+        "HDBS",
+        "VnEconomy",
+        "AP",
+        "TCBS"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-30",
       "session": "midday",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán trưa (email)",
