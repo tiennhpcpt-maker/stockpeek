@@ -18,7 +18,7 @@
 
 `ai_x_posts.json` chỉ lưu **đường dẫn**. `load_ai_posts()` đọc nội dung, tác giả từ `publish.x.com/oembed` và trả ở `GET /api/ai-posts`: 10 bài mới nhất trong 30 ngày.
 
-- **Không lưu nội dung bài vào file, không sửa chữ**: `text` là nguyên văn từ oEmbed, bằng chứng bài có thật. `textVi` là bản dịch máy, hiện riêng ở dưới (chủ web yêu cầu 29/12/2026); dịch lỗi thì rỗng. oEmbed bỏ qua tên trong URL nên phải kiểm tra `author_url`.
+- **Không lưu nội dung bài vào file, không sửa chữ**: `text` là nguyên văn từ oEmbed, bằng chứng bài có thật. `textVi` là bản dịch máy, hiện riêng ở dưới (chủ web yêu cầu 29/12/2026); `null` là máy chủ chưa dịch được, trình duyệt tự dịch. oEmbed bỏ qua tên trong URL nên phải kiểm tra `author_url`.
 - X tự cắt bài dài (kết thúc bằng "…"); bản đầy đủ ở link gốc.
 - Mỗi bài được đọc lại sau 24 giờ để bài đã xoá trên X cũng biến mất.
 - Tài khoản theo dõi và vai trò: `AI_X_ACCOUNTS` trong `server.py`. Vai trò có thể đổi, cần soát lại định kỳ.

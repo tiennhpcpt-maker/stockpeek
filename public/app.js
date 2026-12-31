@@ -267,7 +267,7 @@ async function refreshHotNews(category = "stock") {
       .slice()
       .sort((a, b) => b.sourceCount - a.sourceCount || _pubTs(b.pubDate) - _pubTs(a.pubDate))
       .slice(0, 3);
-    renderHotNews(ranked, category);
+    await renderTranslated(ranked, (items) => renderHotNews(items, category));
     document.getElementById(dom.hotUpdated).textContent =
       "Cập nhật " + new Date().toLocaleTimeString("vi-VN");
   } catch (e) {
@@ -296,6 +296,50 @@ function safeUrl(url) {
   } catch (e) {
     return "#";
   }
+}
+
+// Google giới hạn lượt dịch theo IP nên máy chủ có lúc không dịch được. Khi đó trình
+// duyệt tự dịch bằng chính endpoint đó. Trả về bản dịch đúng thứ tự, null nếu lỗi.
+const _viCache = new Map(); // nguyên văn -> Promise<bản dịch | null>
+function translateTexts(texts) {
+  const todo = [...new Set(texts)].filter((t) => t.trim() && !_viCache.has(t));
+  for (let i = 0; i < todo.length; i += 40) {
+    const batch = todo.slice(i, i + 40);
+    const req = fetch("https://translate.googleapis.com/translate_a/t?client=gtx&sl=auto&tl=vi", {
+      method: "POST",
+      body: new URLSearchParams(batch.map((t) => ["q", t])),
+      credentials: "omit",
+      referrerPolicy: "no-referrer",
+    })
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+      .then((data) => {
+        if (data.length !== batch.length) throw new Error("sai định dạng");
+        return data.map((d) => (Array.isArray(d) ? d[0] : d));
+      });
+    batch.forEach((t, k) => {
+      _viCache.set(t, req.then((out) => out[k]).catch(() => {
+        _viCache.delete(t); // lượt làm mới sau thử lại
+        return null;
+      }));
+    });
+  }
+  return Promise.all(texts.map((t) => (t.trim() ? _viCache.get(t) : t)));
+}
+
+// Hiện tin ngay, rồi hiện lại kèm bản dịch nếu có tin máy chủ chưa dịch được.
+async function renderTranslated(items, render) {
+  render(items);
+  const pending = items.filter((it) => it.untranslated);
+  if (!pending.length) return;
+  const vi = await translateTexts(pending.flatMap((it) => [it.title, it.summary || ""]));
+  pending.forEach((it, i) => {
+    const [title, summary] = [vi[2 * i], vi[2 * i + 1]];
+    if (title === null || summary === null || title === it.title) return;
+    it.original = { title: it.title, summary: it.summary };
+    it.title = title;
+    it.summary = summary;
+  });
+  render(items);
 }
 
 // Tin tiếng nước ngoài: nguyên văn ở trên, bản dịch máy ở dưới. Tin tiếng Việt
@@ -363,7 +407,7 @@ async function refreshLiveNews(category = "stock") {
       .slice()
       .sort((a, b) => _pubTs(b.pubDate) - _pubTs(a.pubDate))
       .slice(0, 10);
-    renderLiveNews(latest, category);
+    await renderTranslated(latest, (items) => renderLiveNews(items, category));
     document.getElementById(dom.liveUpdated).textContent =
       "Cập nhật " + new Date().toLocaleTimeString("vi-VN");
   } catch (e) {
@@ -385,7 +429,7 @@ async function refreshAiPosts() {
     const res = await fetch("/api/ai-posts");
     const json = await res.json();
     if (!json.ok) throw new Error(json.error || "lỗi không xác định");
-    list.innerHTML = json.data
+    const render = () => (list.innerHTML = json.data
       .map((p) => {
         const url = escapeHtml(safeUrl(p.url));
         return `<div class="news-card x-post">
@@ -397,7 +441,14 @@ async function refreshAiPosts() {
           <a class="link-out" href="${url}" target="_blank" rel="noopener">Xem trên X ↗</a>
         </div>`;
       })
-      .join("") || '<div class="empty">Chưa có bài đăng nào.</div>';
+      .join("") || '<div class="empty">Chưa có bài đăng nào.</div>');
+    render();
+    const pending = json.data.filter((p) => p.textVi === null);
+    if (pending.length) {
+      const vi = await translateTexts(pending.map((p) => p.text));
+      pending.forEach((p, i) => { p.textVi = vi[i] === p.text ? "" : vi[i]; });
+      render();
+    }
     document.getElementById("aiPostsUpdated").textContent =
       "Cập nhật " + new Date().toLocaleTimeString("vi-VN");
   } catch (e) {
