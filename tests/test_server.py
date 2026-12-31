@@ -135,18 +135,42 @@ class AiNewsTest(unittest.TestCase):
 
     def test_tin_tieng_anh_giu_nguyen_van_kem_ban_dich(self):
         raw = rss(("New chip", ""))
-        with mock.patch.object(server, "translate_to_vi", side_effect=lambda t: "VI " + t):
+        with mock.patch.object(server, "translate_many", side_effect=lambda ts: [t and "VI " + t for t in ts]):
             merged = server.cluster_news_items(self.fetch(raw, lang="en")[0])[0]
         self.assertEqual((merged["title"], merged["original"]), ("VI New chip", {"title": "New chip", "summary": ""}))
-        with mock.patch.object(server, "translate_to_vi", side_effect=lambda t: t):  # dịch lỗi
+        with mock.patch.object(server, "translate_many", side_effect=lambda ts: [t or None for t in ts]):  # dịch lỗi 1 phần
             merged = server.cluster_news_items(self.fetch(raw, lang="en")[0])[0]
-        self.assertEqual((merged["title"], merged["original"]), ("New chip", None))
+        self.assertEqual((merged["title"], merged["original"], merged["untranslated"]), ("New chip", None, True))
 
     def test_tai_khoan_cu_muon_nguon_ai_mac_dinh(self):
         with mock.patch.object(server, "load_sources", return_value=(self.DEFAULTS, None)):
             names = lambda src: [s["name"] for s in server._with_default_ai(src)]
             self.assertEqual(names([{"name": "Riêng", "url": "u"}]), ["Riêng", "Báo AI"])
             self.assertEqual(names([{"name": "AI riêng", "url": "u", "category": "ai"}]), ["AI riêng"])
+
+
+class TranslateTest(unittest.TestCase):
+    def setUp(self):
+        for name, value in (("_translate_cache", {}), ("_translate_blocked_until", 0), ("_translate_failing", False)):
+            patcher = mock.patch.object(server, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def test_gop_lo_giu_thu_tu_va_nho_ket_qua(self):
+        with mock.patch.object(server, "_google_translate", side_effect=lambda ts: ["VI " + t for t in ts]) as call:
+            texts = [f"t{i}" for i in range(server.TRANSLATE_BATCH)] + ["", "t0", "cuối"]
+            for _ in range(2):
+                self.assertEqual(server.translate_many(texts), [t and "VI " + t for t in texts])
+            self.assertEqual(call.call_count, 2)
+
+    def test_bi_chan_thi_nghi_roi_moi_goi_lai(self):
+        with mock.patch.object(server, "_google_translate", side_effect=OSError("429")) as call, mock.patch("builtins.print"):
+            self.assertEqual(server.translate_many(["a", ""]), [None, ""])
+            self.assertEqual(server.translate_many(["b"]), [None])
+            self.assertEqual(call.call_count, 1)
+            server._translate_blocked_until = 0
+            call.side_effect = lambda ts: ["VI"] * len(ts)
+            self.assertEqual(server.translate_many(["a"]), ["VI"])
 
 
 class AiPostsTest(unittest.TestCase):
@@ -169,14 +193,14 @@ class AiPostsTest(unittest.TestCase):
 
     def test_ban_dich_tach_rieng_khoi_nguyen_van(self):
         refs = [{"url": f"https://x.com/sama/status/{self.ID}"}]
-        for translate, vi in ((lambda t: "Xin chào", "Xin chào"), (lambda t: t, "")):
+        for translate, vi in ((lambda ts: ["Xin chào"], "Xin chào"), (lambda ts: ts, ""), (lambda ts: [None], None)):
             server._ai_x_cache["expires"] = 0
             with mock.patch.object(server, "_load_report_list", return_value=refs), \
                     mock.patch.object(server, "x_post_time", return_value=datetime.now(timezone.utc)), \
                     mock.patch.object(server, "_x_post_cached", return_value={"text": "Hello"}), \
-                    mock.patch.object(server, "translate_to_vi", side_effect=translate):
+                    mock.patch.object(server, "translate_many", side_effect=translate):
                 self.assertEqual(server.load_ai_posts(), [{"text": "Hello", "textVi": vi}])
-            self.assertEqual(server._ai_x_cache["expires"] > time.time() + 61, bool(vi))
+            self.assertEqual(server._ai_x_cache["expires"] > time.time() + 61, vi is not None)
 
     def test_bo_bai_mao_danh_va_bai_chi_co_link(self):
         for raw in (self.embed("ke_la", "Mua coin"), self.embed("sama", "https://t.co/x1")):

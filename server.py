@@ -1880,30 +1880,55 @@ def strip_html(s):
 
 
 _translate_cache = {}  # văn bản gốc -> bản dịch; tin cũ lặp lại mỗi lượt tải nên khỏi dịch lại
-TRANSLATE_CACHE_MAX = 1000
+TRANSLATE_CACHE_MAX = 2000
+TRANSLATE_BATCH = 40           # số đoạn gộp trong 1 lượt gọi
+TRANSLATE_BACKOFF = 10 * 60    # giây: nghỉ sau khi lỗi, vì gọi dồn chỉ làm Google chặn IP lâu hơn
+_translate_blocked_until = 0
+_translate_failing = False
+_translate_lock = threading.Lock()  # các nguồn tải song song nhưng gọi dịch lần lượt
 
 
-def translate_to_vi(text):
-    """Dịch văn bản sang tiếng Việt bằng endpoint dịch miễn phí của Google.
-    Nếu lỗi (mạng, giới hạn truy vấn...) thì trả về nguyên văn gốc."""
-    if not text:
-        return text
-    cached = _translate_cache.get(text)
-    if cached:
-        return cached
-    try:
-        params = urlencode({"client": "gtx", "sl": "auto", "tl": "vi", "dt": "t", "q": text})
-        url = f"https://translate.googleapis.com/translate_a/single?{params}"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=6) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        translated = "".join(seg[0] for seg in data[0] if seg and seg[0])
-        if len(_translate_cache) >= TRANSLATE_CACHE_MAX:
-            _translate_cache.clear()
-        _translate_cache[text] = translated
-        return translated
-    except Exception:
-        return text
+def _google_translate(texts):
+    """1 lượt gọi endpoint dịch miễn phí của Google cho nhiều đoạn. Ném lỗi nếu không dịch được."""
+    req = urllib.request.Request(
+        "https://translate.googleapis.com/translate_a/t?client=gtx&sl=auto&tl=vi",
+        data=urlencode([("q", t) for t in texts]).encode("utf-8"), headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=8) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    out = [d[0] if isinstance(d, list) else d for d in data]  # mỗi phần tử: "bản dịch" hoặc ["bản dịch", "en"]
+    if len(out) != len(texts) or not all(isinstance(t, str) and t for t in out):
+        raise ValueError("Phản hồi dịch không đúng định dạng")
+    return out
+
+
+def translate_many(texts):
+    """Dịch danh sách văn bản sang tiếng Việt, đúng thứ tự. Đoạn chưa dịch được là None
+    (trình duyệt sẽ tự dịch, xem translateNews trong app.js)."""
+    global _translate_blocked_until, _translate_failing
+    done = {t: t for t in texts if not t.strip()}
+    with _translate_lock:
+        done.update((t, _translate_cache[t]) for t in texts if t in _translate_cache)
+        todo = [t for t in dict.fromkeys(texts) if t not in done]
+        for i in range(0, len(todo), TRANSLATE_BATCH):
+            if time.time() < _translate_blocked_until:
+                break
+            batch = todo[i:i + TRANSLATE_BATCH]
+            try:
+                translated = dict(zip(batch, _google_translate(batch)))
+            except Exception as e:
+                _translate_blocked_until = time.time() + TRANSLATE_BACKOFF
+                if not _translate_failing:
+                    print(f"[translate] Google từ chối hoặc lỗi, trình duyệt sẽ tự dịch: {e!r}", flush=True)
+                _translate_failing = True
+                break
+            if _translate_failing:
+                print("[translate] Đã dịch lại được", flush=True)
+            _translate_failing = False
+            done.update(translated)
+            _translate_cache.update(translated)
+            while len(_translate_cache) > TRANSLATE_CACHE_MAX:
+                del _translate_cache[next(iter(_translate_cache))]
+    return [done.get(t) for t in texts]
 
 
 def _pub_ts(pub_date):
@@ -1977,6 +2002,7 @@ def cluster_news_items(items):
             "title": primary["title"],
             "summary": primary["summary"],
             "original": primary.get("original"),  # nguyên văn tiếng nước ngoài, None nếu là tin tiếng Việt
+            "untranslated": bool(primary.get("untranslated")),  # máy chủ chưa dịch được
             "pubDate": group[0]["pubDate"],
             # Đếm số BÁO khác nhau, không đếm số bài: 1 báo đăng 2 bài gần giống vẫn là 1 nguồn.
             "sourceCount": len({g["source"] for g in group}),
@@ -2049,21 +2075,14 @@ def _fetch_source_items(src, user_source=False):
             return items, {"source": source, "error": "Nguồn không trả về bài nào"}
 
         if is_foreign and parsed:
-            # Dịch title+summary của tất cả bài song song thay vì tuần tự -
-            # endpoint dịch miễn phí không có SLA (timeout 6s/lượt), tuần tự
-            # tới 12 lượt gọi (6 bài x title+summary) có thể kéo dài hơn 1
-            # phút và làm get_news() phải đợi (ThreadPoolExecutor.map đợi
-            # thread chậm nhất). Song song thì tệ nhất cũng chỉ mất ~1 lượt.
-            texts = [p["title"] for p in parsed] + [p["summary"] for p in parsed]
-            with ThreadPoolExecutor(max_workers=len(texts)) as translate_pool:
-                translated = list(translate_pool.map(translate_to_vi, texts))
-            n = len(parsed)
-            for i, p in enumerate(parsed):
-                # Dịch lỗi thì translate_to_vi trả nguyên văn: không có bản dịch để hiện song ngữ.
-                if translated[i] != p["title"]:
+            translated = translate_many([p["title"] for p in parsed] + [p["summary"] for p in parsed])
+            for p, title, summary in zip(parsed, translated, translated[len(parsed):]):
+                if title is None or summary is None:
+                    p["untranslated"] = True  # giữ nguyên văn, trình duyệt tự dịch
+                    continue
+                if title != p["title"]:
                     p["original"] = {"title": p["title"], "summary": p["summary"]}
-                p["title"] = translated[i]
-                p["summary"] = translated[n + i]
+                p["title"], p["summary"] = title, summary
 
         items = parsed
         return items, None
@@ -2251,14 +2270,14 @@ def load_ai_posts():
         newest = sorted(refs.values(), key=lambda r: int(r[1]), reverse=True)[:AI_X_POSTS_SHOWN + 5]
         with ThreadPoolExecutor(max_workers=5) as pool:
             posts = [p for p in pool.map(_x_post_cached, newest) if p][:AI_X_POSTS_SHOWN]
-            # Nguyên văn giữ ở "text"; bản dịch máy để riêng, rỗng nếu dịch lỗi (thử lại ở lượt sau).
-            translated = list(pool.map(translate_to_vi, [p["text"] for p in posts]))
-        posts = [{**p, "textVi": vi if vi != p["text"] else ""} for p, vi in zip(posts, translated)]
+        # Nguyên văn giữ ở "text"; bản dịch máy để riêng. None: chưa dịch được, trình duyệt tự dịch.
+        translated = translate_many([p["text"] for p in posts])
+        posts = [{**p, "textVi": "" if vi == p["text"] else vi} for p, vi in zip(posts, translated)]
         for old in set(_ai_x_embeds) - {r[1] for r in newest}:
             del _ai_x_embeds[old]
         # Có bài mà không đọc được bài nào (X lỗi): thử lại sớm, giữ bản đang có.
         failed = bool(newest) and not posts
-        untranslated = any(not p["textVi"] for p in posts)  # Google giới hạn lượt dịch: cũng thử lại sớm
+        untranslated = any(p["textVi"] is None for p in posts)  # thử lại sớm
         if not failed:
             _ai_x_cache["data"] = posts
         _ai_x_cache["expires"] = time.time() + (60 if failed or untranslated else AI_X_TTL)
@@ -2298,7 +2317,7 @@ CONTENT_TYPES = {
 
 CSP_HEADER = (
     "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-    "img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; "
+    "img-src 'self' data:; connect-src 'self' https://translate.googleapis.com; object-src 'none'; base-uri 'none'; "
     "form-action 'self'; frame-ancestors 'none'"
 )
 

@@ -47,7 +47,10 @@ Ngưỡng `0.55` là ước lượng thủ công, chưa qua đánh giá định 
 
 ## Dịch tin nguồn nước ngoài
 
-Nguồn có `"lang": "en"` trong `sources.json`/`users["sources"]` sẽ tự dịch `title` + `summary` sang tiếng Việt qua `translate_to_vi()` (gọi endpoint dịch miễn phí không chính thức của Google, không phải Google Cloud Translation API có trả phí). Giới hạn 6 bài/nguồn nước ngoài (so với 12 bài/nguồn tiếng Việt) để giảm số lượt gọi dịch — endpoint miễn phí này không có SLA, lỗi thì `translate_to_vi` tự fallback trả nguyên văn gốc (không raise exception, không làm hỏng cả request).
+Nguồn có `"lang": "en"` được dịch `title` + `summary` qua `translate_many()` (endpoint miễn phí không chính thức của Google, giới hạn 6 bài/nguồn). Endpoint này **giới hạn lượt gọi theo IP**; ngày 31/12/2026 toàn bộ tin tiếng Anh trên web mất bản dịch, vì mỗi đoạn là một lượt gọi riêng. Nên:
+
+- Máy chủ gộp tối đa 40 đoạn/lượt gọi, gọi lần lượt; lỗi thì nghỉ 10 phút (`TRANSLATE_BACKOFF`) và ghi `[translate]` vào nhật ký Render.
+- Tin chưa dịch được có `untranslated: true`: **trình duyệt tự dịch** (`translateTexts` trong `app.js`) bằng IP của người xem. CSP phải cho phép `connect-src https://translate.googleapis.com`.
 
 Giao diện hiện **nguyên văn ở trên, bản dịch ở dưới**: `title`/`summary` vẫn là tiếng Việt (gộp nhóm và báo cáo ngày dùng hai trường này), nguyên văn nằm trong `original: {title, summary}`. `original` là `None` với tin tiếng Việt hoặc khi dịch lỗi.
 
