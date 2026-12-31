@@ -2,6 +2,172 @@
   "items": [
     {
       "date": "2026-12-31",
+      "session": "midday",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán trưa (email)",
+      "generated_at": "2026-12-31T13:03:23+07:00",
+      "title": "Bản tin trưa 31/12: VN-Index tăng 0,61% lên 1.584,04 nhờ ngân hàng và VIC, chưa qua mốc 1.586",
+      "summary": "VN-Index kết phiên sáng ở 1.584,04 (+9,58 điểm; +0,61%), vượt vùng cơ sở 1.557-1.580 của bản sáng nhưng chưa qua mốc 1.586. Đà tăng dựa vào trụ ngân hàng và VIC, độ rộng cân bằng với 189 mã tăng và 191 mã giảm. Khớp lệnh HOSE đạt 3.437 tỷ, tăng 30% so với sáng 30/12, nhưng loại cổ phiếu mới HDX thì chỉ tăng chưa tới 3%; khối ngoại mua ròng 132,3 tỷ, tự doanh chưa có số. Ba mã điểm cao nhất giữ nguyên: VNM 5,0, FRT 4,5, TCB 3,0.",
+      "key_findings": [
+        "Trụ kéo chỉ số: VCB +2,93%, TCB +2,75%, BID +2,17%, VIC +0,78%; VN30 có 21 mã tăng, 6 mã giảm.",
+        "HDX ngày đầu giao dịch khớp 723,3 tỷ, tăng 10,5% lên 43.000 đồng, chiếm khoảng 21% khớp lệnh sáng.",
+        "Nhóm chứng khoán tăng rộng hơn: DSC +7%, LPS +5,8%, VPX +4,2%; VIX đi ngược.",
+        "Áp lực cục bộ: NVL giảm hơn 5,7%, có lúc chạm sàn; VPL -2,25%, GAS -1,49%.",
+        "Hiệu chỉnh so với bản sáng: tự doanh mua ròng 867 tỷ phiên 30/12 đến từ ngoài khớp lệnh (riêng khớp lệnh -50,2 tỷ), không nên coi là lực cầu trên sàn."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên chiều 31/12",
+          "items": [
+            "Tích cực: vượt 1.586, độ rộng chuyển dương, ngân hàng và chứng khoán giữ đà; vùng đóng cửa 1.586-1.600.",
+            "Cơ sở (nghiêng về): trụ giữ nhịp, thanh khoản thấp trước nghỉ lễ, phân hóa; vùng 1.575-1.588.",
+            "Tiêu cực: trụ bị chốt lời, mất tham chiếu 1.574; vùng 1.557-1.574."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: phiên sáng mua ròng 132,3 tỷ (mua khoảng 527, suy ra; bán 395), sáng 30/12 là +86,1 tỷ. Tổng 5 phiên 24-30/12: +635 tỷ; lũy kế năm đến 30/12: -139.664 tỷ.",
+            "Tự doanh: chưa có số phiên sáng. Tổng 5 phiên 24-30/12: +1.389 tỷ (tự cộng).",
+            "Trong nước, gồm cả tự doanh (suy luận): khoảng -132 tỷ, là số đối ứng của khối ngoại; chưa tách được cá nhân, tổ chức.",
+            "Thanh khoản: tổng 4.233 tỷ, tăng 12% so với sáng 30/12; khớp lệnh 3.437 tỷ, tăng 30%.",
+            "Thỏa thuận: 796 tỷ, giảm 30% so với sáng 30/12, khoảng 19% tổng; chưa có top mã.",
+            "Ngành hút/rút tiền: ngân hàng và chứng khoán dẫn dắt, đều tăng hơn 1%; 7/10 mã khớp trên 100 tỷ thuộc hai nhóm này.",
+            "ETF: tuần 21-25/12 rút ròng 17,6 tỷ, chưa có số mới.",
+            "Đánh giá: khối ngoại và giá trụ cùng tích cực, nhưng độ rộng chưa dương và thanh khoản tăng chủ yếu nhờ một mã mới niêm yết; chưa đủ xác nhận dòng tiền lan tỏa.",
+            "Lưu ý: từ 28/12 số liệu HOSE gồm cả cổ phiếu chuyển từ HNX, khác phạm vi các phiên đến 25/12; tổng 5 phiên chỉ để tham khảo."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Mỹ đóng cửa 30/12: Dow -0,98%, S&P 500 -0,84%, Nasdaq -0,83%; biên bản Fed nghiêng về thắt chặt.",
+            "Brent 87,03 USD (-2,62%), WTI 76,36 USD (-3,26%); vàng khoảng 3.522 USD (-0,57%).",
+            "Tỷ giá 30/12: trung tâm 25.702; Vietcombank 25.780-26.160."
+          ]
+        },
+        {
+          "title": "Quan điểm công ty chứng khoán",
+          "items": [
+            "SHS: chỉ số quá bán ngắn hạn, có thể hồi về 1.600.",
+            "VCBS: kiên nhẫn quan sát."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "VCB: hoàn tất chào bán riêng lẻ, vốn điều lệ hơn 86.832 tỷ.",
+            "DCM: ước lợi nhuận trước thuế 2026 đạt 2.600 tỷ; kế hoạch 2027 giảm 49%.",
+            "DIG: hoàn tất chuyển nhượng thêm hơn 15 ha tại Đại Phước.",
+            "Tasco: dừng chào bán 3.561 tỷ trái phiếu.",
+            "HAH: TCBS xếp \"Chờ mua\" ngày 30/12."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Nhóm dẫn dắt phiên sáng, tăng hơn 1%: VCB +2,93%, TCB +2,75%, BID +2,17%. Khối ngoại mua VCB 50,7 tỷ, SHB 31,4 tỷ, TCB 21,4 tỷ nhưng bán HDB 35,2 tỷ, mã đã bị bán 12 phiên liên tiếp (-356 tỷ) đến 30/12."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "Tăng hơn 1% và lan rộng hơn: DSC +7%, LPS +5,8%, VPX +4,2%, SSI +1,78% với khối ngoại mua 34,8 tỷ. VIX đi ngược nhóm."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "Phân hóa: VIC +0,78% góp điểm lớn nhất cho chỉ số, VHM tăng nhẹ, trong khi NVL giảm hơn 5,7% và có lúc chạm sàn. Đến 30/12 khối ngoại bán VIC 2 phiên (-381 tỷ), mua VHM 2 phiên (41 tỷ)."
+        },
+        {
+          "name": "Thép",
+          "view": "Đến 30/12 khối ngoại mua HSG 4 phiên (62 tỷ) nhưng đảo sang bán HPG 25 tỷ, dù tổng 5 phiên của HPG vẫn +181 tỷ. Giá sáng nay chưa có số."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Đến 30/12 khối ngoại mua FRT 2 phiên (19 tỷ) nhưng tổng 10 phiên vẫn -67 tỷ; PNJ bị bán nhẹ 7 tỷ. Giá sáng nay chưa có số."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "GAS giảm 1,49%, thuộc nhóm gây áp lực phiên sáng; giá dầu Brent giảm 2,62% về 87,03 USD."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Dòng tiền ngoại bền nhất trong các mã theo dõi: đến 30/12 mua VNM 9 phiên liên tiếp (302 tỷ) và MSN 8 phiên (206 tỷ). Giá sáng nay chưa có số."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 5,0 (không đổi). Ngoại mua 9 phiên (302 tỷ), khối lượng 2,07 lần trung bình tháng, lợi nhuận quý 3 +17,3%; giá 30/12 là 55,0. Rủi ro: Tổng giám đốc xin từ nhiệm từ 21/01/2027. Theo dõi VN-Index giữ 1.557; dừng khi đóng dưới 54 và ngoại đảo bán."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 4,5 (không đổi). Ngoại mua 2 phiên (19 tỷ), giá 30/12 là 148,5. Rủi ro: dòng tiền mỏng, ngoại 10 phiên -67 tỷ. Theo dõi VN-Index giữ 1.557; dừng khi đóng dưới 145 và ngoại bán lại."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,0 (không đổi). Giá +2,75%, khoảng 18,7 (suy ra); ngoại mua 3 phiên (245 tỷ), sáng nay thêm 21,4 tỷ. Điều kiện VN-Index trên 1.576 đang đạt, chờ đóng cửa xác nhận; dừng khi đóng dưới 17,6 và ngoại đảo bán."
+        },
+        {
+          "ticker": "MSN",
+          "note": "Dự bị, điểm 3,0. Ngoại mua 8 phiên liên tiếp (206 tỷ) đến 30/12."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Dự bị, điểm 3,0. Ngoại mua 3 phiên (22 tỷ) đến 30/12; giá sáng nay chưa có số, theo dõi giá dầu."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 2,5. Chuỗi mua của khối ngoại đứt phiên 30/12 (-25 tỷ), tổng 5 phiên vẫn +181 tỷ."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 2,5. Ngoại mua 3 phiên (58 tỷ) đến 30/12, tổng 5 phiên -13 tỷ."
+        },
+        {
+          "ticker": "VCB",
+          "note": "Điểm 2,0. Giá +2,93%, ngoại mua 50,7 tỷ phiên sáng; hoàn tất chào bán riêng lẻ."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,0. Giá +1,78%, ngoại mua 34,8 tỷ phiên sáng sau chuỗi mua 3 phiên (136 tỷ); cần giữ đà đến cuối phiên."
+        },
+        {
+          "ticker": "CTG",
+          "note": "Điểm 2,0. Chuỗi mua của khối ngoại đứt phiên 30/12 (-8 tỷ), tổng 5 phiên +100 tỷ."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 1,5. Ngoại đảo sang bán 7 tỷ phiên 30/12, tổng 10 phiên +456 tỷ."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Ngoại bán 35,2 tỷ phiên sáng, lớn trở lại so với -3,8 tỷ phiên 30/12; đã bị bán 12 phiên (-356 tỷ)."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Giá +0,78%, góp điểm lớn nhất cho chỉ số; ngoại bán 2 phiên (-381 tỷ) đến 30/12."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Giá tăng nhẹ, chưa nổi bật; ngoại mua 2 phiên (41 tỷ) đến 30/12."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi phiên chiều: chỉ xem xét giải ngân thăm dò khi VN-Index đóng trên 1.586 và khớp lệnh cả ngày trên 9.000 tỷ; với mức sáng 3.437 tỷ, điều kiện thanh khoản khó đạt.",
+        "Giữ ngưỡng phòng thủ: đóng dưới 1.557 thì dừng mở vị thế mới; dưới 1.550 thì giảm ký quỹ ở mã yếu trước kỳ nghỉ Tết Dương lịch.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "VnEconomy",
+        "Tin nhanh chứng khoán",
+        "Vietstock",
+        "CafeF",
+        "TCBS Cơ hội đầu tư"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
+      "date": "2026-12-31",
       "session": "morning",
       "kind": "bulletin",
       "origin": "Bản tin chứng khoán sáng (email)",
