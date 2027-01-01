@@ -1,6 +1,175 @@
 {
   "items": [
     {
+      "date": "2027-01-01",
+      "session": "morning",
+      "kind": "bulletin",
+      "origin": "Bản tin chứng khoán sáng (email)",
+      "generated_at": "2027-01-01T08:05:36+07:00",
+      "title": "Bản tin sáng 01/01: VN-Index chốt năm 1.579,95, nghiêng về giằng co 1.561-1.586 sau kỳ nghỉ",
+      "summary": "Thị trường nghỉ Tết Dương lịch, kịch bản dành cho phiên kế tiếp (dự kiến thứ Hai 04/01/2027). VN-Index chốt năm 2026 tại 1.579,95 điểm (+0,35%); khối ngoại (+318 tỷ) và tự doanh (+378 tỷ) cùng mua ròng, nhưng khớp lệnh chỉ quanh mức trung bình và độ rộng cân bằng. Đêm qua chứng khoán Mỹ giảm khoảng 0,9-1% và giá dầu tăng mạnh do lo ngại Mỹ không kích Iran, nên nghiêng về kịch bản giằng co, thận trọng. Ba mã điểm cao nhất: VNM 4,5, MSN 4,0 và VCB 3,5.",
+      "key_findings": [
+        "Ngoại và tự doanh cùng mua ròng, khớp lệnh tăng 26,9% so với 30/12; nhưng độ rộng cân bằng (239 tăng, 233 giảm) và nhóm trong nước là bên bán ròng (suy luận).",
+        "Tự doanh mua VIB 121 tỷ, TCB 98 tỷ, EIB 74 tỷ, GMD và DNP trên 60 tỷ; bán KBC 18 tỷ, HPG/VIC/MSN/DCM mỗi mã 11-14 tỷ.",
+        "Quốc tế bất lợi: Dow -0,9%, S&P 500 -0,9%, Nasdaq -1,0%; dầu Brent khoảng 89,95 USD (+6,7%, số trong phiên, chưa xác nhận giá chốt).",
+        "VinaCapital dự báo VN-Index 2027 tăng khoảng 10-13%, P/E trượt khoảng 10,5 lần; lực cản là lãi suất huy động 8-9%.",
+        "VNDirect thận trọng hơn: xác suất cao hơn ở kịch bản kiểm định 1.490-1.530 và tạo đáy trong quý 1/2027; xác nhận đảo chiều khi đóng tuần trên 1.600."
+      ],
+      "sections": [
+        {
+          "title": "Kịch bản phiên 04/01 (dự kiến)",
+          "items": [
+            "Tích cực: đóng trên 1.591 (MA10), khớp lệnh trên 10.000 tỷ, khối ngoại tiếp tục mua; vùng 1.591-1.600.",
+            "Cơ sở (nghiêng về): giằng co, phân hóa sau kỳ nghỉ, trụ ngân hàng đỡ chỉ số; vùng 1.561-1.586.",
+            "Tiêu cực: đóng dưới 1.561, tâm lý từ Mỹ và giá dầu lan sang, trụ đảo chiều; vùng 1.550 và thấp hơn.",
+            "So với bản chiều 31/12: giữ vùng cơ sở, rủi ro kịch bản tiêu cực tăng lên. Hỗ trợ gần MA5 khoảng 1.571, kháng cự MA10 khoảng 1.591."
+          ]
+        },
+        {
+          "title": "Bức tranh dòng tiền",
+          "items": [
+            "Khối ngoại: mua ròng 317,8 tỷ (Index.vn), TCBS ghi 315,7 tỷ, Vietstock 282 tỷ; mua ròng 4 phiên liên tiếp, 5 phiên khoảng +790 tỷ. Tháng 12 bán ròng 6.080 tỷ, cả năm bán ròng 139.349 tỷ (TCBS).",
+            "Tự doanh: mua ròng 378 tỷ (Vietstock); 5 phiên khoảng +1.433 tỷ, tháng 12 khoảng +1.400 tỷ.",
+            "Trong nước (suy luận): khoảng -696 tỷ; 5 phiên khoảng -2.223 tỷ; chưa tách được cá nhân, tổ chức.",
+            "Thanh khoản: tổng 11.601 tỷ (+11,2% so với 30/12), khớp lệnh 8.998,8 tỷ (+26,9%), xấp xỉ trung bình 30 phiên.",
+            "Thỏa thuận: 2.601,9 tỷ (-22,2%), khoảng 22% tổng giá trị; chưa có top mã.",
+            "Ngành hút/rút tiền (theo giá): tăng ở du lịch +1,64%, truyền thông +0,92%, tài nguyên +0,83%; giảm ở công nghệ -2,76%, xây dựng -0,67%. Vốn ngoại tập trung ở ngân hàng.",
+            "Lưu ý: từ 28/12/2026 cổ phiếu HNX giao dịch trên HOSE và vào rổ VN-Index, nên tổng 5 phiên và so sánh với trung bình chỉ để tham khảo."
+          ]
+        },
+        {
+          "title": "Vĩ mô & quốc tế",
+          "items": [
+            "Chứng khoán Mỹ 31/12: Dow 49.520,78 (-0,9%), S&P 500 7.265,61 (-0,9%; cả tuần -2,2%, cả năm +6,1%), Nasdaq 24.493,17 (-1,0%).",
+            "Giá dầu tăng mạnh do Mỹ cân nhắc không kích Iran, chưa có quyết định. Suy luận: PVT, PVS, GAS hưởng lợi; VJC, HVN chịu áp lực chi phí.",
+            "Mỹ công bố thuế 15% với đồng tinh luyện nhập khẩu từ 01/01/2027; vàng khoảng 3.586 USD (+1,49%).",
+            "Biên bản Fed: gần như toàn bộ quan chức thấy tăng lãi suất tiếp là phù hợp; lãi suất hiện 4-4,25%.",
+            "Trong nước: VAT xăng dầu 10% áp dụng lại từ 01/01/2027, giá tối đa E10RON95-III 20.795 đồng/lít, diesel 23.664 đồng/lít. FDI thực hiện 2026 đạt 32,5 tỷ USD (+17,7%); tỷ giá trung tâm 25.706.",
+            "Lãi suất liên ngân hàng (29/12): qua đêm 0,49%, kỳ hạn 1 tuần 11,07%.",
+            "FTSE nâng hạng theo ba đợt (tháng 3-9/2027), vốn thụ động khoảng 2 tỷ USD."
+          ]
+        },
+        {
+          "title": "Tin doanh nghiệp",
+          "items": [
+            "HSG: xin ý kiến mua lại tối đa 100 triệu cổ phiếu (khoảng 12,4%), hạn 15/01/2027.",
+            "REE: hai dự án điện gió 449 MW, vốn đầu tư 21.277 tỷ. VJC: phát hành riêng lẻ tối đa 4.000 tỷ trái phiếu.",
+            "NVB: thu 33.000 tỷ từ chào bán riêng lẻ. PNJ: ĐHĐCĐ bất thường 27/01. HDX: chào sàn HOSE 31/12.",
+            "Sản lượng container tháng 11 tăng 17,1%. TCBS khuyến nghị VGT \"Chờ mua\"."
+          ]
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Ngân hàng",
+          "view": "Hút vốn ngoại mạnh nhất: VCB +81 tỷ (cao nhất thị trường), TCB mua 4 phiên (284 tỷ), ACB 6 phiên (163 tỷ), MBB 4 phiên (90 tỷ), VPB 4 phiên (89 tỷ); tự doanh gom VIB, TCB, EIB. Ngoại lệ là HDB bị ngoại bán 13 phiên liên tiếp (442 tỷ)."
+        },
+        {
+          "name": "Bất động sản",
+          "view": "VIC tăng 0,73%, góp điểm lớn nhất cho chỉ số (+2,67) nhưng bị tự doanh bán 11-14 tỷ. VHM đi ngang ở 48,6 nghìn đồng, ngoại mua khoảng 20 tỷ, chưa xác nhận xu hướng."
+        },
+        {
+          "name": "Chứng khoán",
+          "view": "SSI tăng 0,59%, ngoại mua 66,3 tỷ, chuỗi 4 phiên 203 tỷ, nhưng giá 1 tháng còn âm. VND và VIX đứt chuỗi mua của khối ngoại (số đến 30/12)."
+        },
+        {
+          "name": "Thép",
+          "view": "HPG được ngoại mua lại 31 tỷ nhưng tự doanh bán 11-14 tỷ, khối lượng chỉ 0,63 lần trung bình tháng. HSG được ngoại mua 4 phiên (62 tỷ, số đến 30/12) và xin ý kiến mua lại tối đa 100 triệu cổ phiếu."
+        },
+        {
+          "name": "Bán lẻ",
+          "view": "Dòng tiền ngoại yếu đi: FRT bị bán lại 9 tỷ, tổng 10 phiên -54 tỷ; PNJ đứt chuỗi mua, tổng 10 phiên -36 tỷ (số đến 30/12)."
+        },
+        {
+          "name": "Bất động sản khu công nghiệp",
+          "view": "Chỉ có dữ liệu ở KBC: bị tự doanh bán ròng 18 tỷ phiên 31/12."
+        },
+        {
+          "name": "Dầu khí",
+          "view": "Brent tăng khoảng 6,7% lên 89,95 USD (số trong phiên) là yếu tố hỗ trợ cho PVT, PVS, GAS (suy luận). Riêng PVT giảm 2,47% phiên 31/12 với khối lượng chỉ 0,39 lần trung bình."
+        },
+        {
+          "name": "Thực phẩm - Đồ uống",
+          "view": "Dòng tiền ngoại bền nhất: VNM được mua 10 phiên liên tiếp (309 tỷ), MSN 9 phiên (221 tỷ). Thanh khoản còn yếu, khối lượng lần lượt 0,65 và 0,69 lần trung bình tháng."
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "VNM",
+          "note": "Điểm 4,5. Ngoại mua 10 phiên (309 tỷ), lợi nhuận quý 3 +17,3%; giá 54,8 nghìn đồng (-0,36%). Rủi ro: ngoại mua giảm còn 7 tỷ, Tổng giám đốc xin từ nhiệm. Theo dõi khi VN-Index giữ 1.561; dừng nếu đóng dưới 54 và ngoại đảo bán."
+        },
+        {
+          "ticker": "MSN",
+          "note": "Điểm 4,0, vào top 3. Ngoại mua 9 phiên (221 tỷ), tự doanh bán 11-14 tỷ; giá 61,9 nghìn đồng, sát đáy 52 tuần 60,5, 1 tháng -10,94%; P/E 9,5, P/B 2,1. Theo dõi khi VN-Index giữ 1.561; dừng nếu đóng dưới 60,5 và ngoại đảo bán."
+        },
+        {
+          "ticker": "VCB",
+          "note": "Điểm 3,5. Ngoại mua 81 tỷ, khối lượng 1,44 lần trung bình tháng; giá 45,25 nghìn đồng (+2,03%), 1 tháng -10,0%. Theo dõi khi VN-Index giữ 1.568; dừng nếu đóng dưới 44,35 và ngoại bán lại."
+        },
+        {
+          "ticker": "TCB",
+          "note": "Điểm 3,5, dự bị. Ngoại mua 4 phiên (284 tỷ), tự doanh mua 98 tỷ, khối lượng 1,36 lần; nhưng 1 tháng -15%, sát đáy 52 tuần."
+        },
+        {
+          "ticker": "FRT",
+          "note": "Điểm 3,5 (giảm từ 4,5), dự bị. Ngoại bán lại 9 tỷ, 1 tháng -1,66%."
+        },
+        {
+          "ticker": "PVT",
+          "note": "Điểm 3,5. Giá 17,75 nghìn đồng (-2,47%), khối lượng 0,39 lần trung bình; giá dầu tăng là yếu tố theo dõi."
+        },
+        {
+          "ticker": "VPB",
+          "note": "Điểm 3,0. Ngoại mua 4 phiên (89 tỷ), khối lượng 0,64 lần trung bình tháng."
+        },
+        {
+          "ticker": "HPG",
+          "note": "Điểm 2,5. Ngoại mua lại 31 tỷ, tự doanh bán 11-14 tỷ; khối lượng 0,63 lần trung bình tháng."
+        },
+        {
+          "ticker": "SSI",
+          "note": "Điểm 2,0. Giá 16,95 nghìn đồng (+0,59%), ngoại mua 4 phiên (203 tỷ); thêm 1 phiên mua ròng là đạt chuỗi 5, giá 1 tháng còn âm."
+        },
+        {
+          "ticker": "CTG",
+          "note": "Điểm 1,5. Ngoại bán 2 phiên (18 tỷ), tổng 10 phiên vẫn +113 tỷ."
+        },
+        {
+          "ticker": "FPT",
+          "note": "Điểm 1,5. Đứt chuỗi mua của khối ngoại; tổng 10 phiên +456 tỷ (số đến 30/12)."
+        },
+        {
+          "ticker": "HDB",
+          "note": "Chưa chấm điểm. Giá 20,80 nghìn đồng (+1,46%), khối lượng khoảng 2 lần trung bình dù ngoại bán 13 phiên (442 tỷ), riêng 31/12 bán 86 tỷ."
+        },
+        {
+          "ticker": "VIC",
+          "note": "Chưa chấm điểm. Giá 246,8 nghìn đồng (+0,73%), góp điểm lớn nhất (+2,67); tự doanh bán 11-14 tỷ."
+        },
+        {
+          "ticker": "VHM",
+          "note": "Chưa chấm điểm. Giá 48,6 nghìn đồng (0%), ngoại mua khoảng 20 tỷ, chưa xác nhận xu hướng."
+        }
+      ],
+      "action_items": [
+        "Không mua đuổi đầu năm: chỉ giải ngân thăm dò khi VN-Index đóng trên 1.591 kèm khớp lệnh trên 10.000 tỷ.",
+        "Giữ ngưỡng phòng thủ: đóng dưới 1.561 thì dừng mở vị thế mới; dưới 1.550 thì giảm ký quỹ ở mã yếu.",
+        "Trước giờ mở cửa 04/01: cập nhật tin Iran, giá dầu cuối tuần và quan sát nhóm dầu khí, hàng không trước khi quyết định.",
+        "Thông tin chỉ để tham khảo, không phải khuyến nghị đầu tư."
+      ],
+      "sources": [
+        "Index.vn",
+        "Vietstock",
+        "CafeF",
+        "TCBS Cơ hội đầu tư",
+        "HDBS",
+        "ABC News",
+        "Yahoo Finance",
+        "Al Jazeera"
+      ],
+      "disclaimer": "Bài phân tích do Claude tổng hợp từ tin tức công khai, chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+    },
+    {
       "date": "2026-12-31",
       "session": "afternoon",
       "kind": "bulletin",
