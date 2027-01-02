@@ -2,6 +2,411 @@
   "items": [
     {
       "schema_version": 1,
+      "week_id": "2026-W53",
+      "partial": false,
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31",
+        "label": "28-31/12/2026"
+      },
+      "generated_at": "2027-01-02T11:11:56+07:00",
+      "disclaimer": "Đây là tổng hợp thông tin tham khảo từ tin tức, không phải khuyến nghị đầu tư.",
+      "summary": {
+        "headline": "VN-Index tuần 28-31/12 tăng 6,81 điểm (0,43%) lên 1.579,95; khối ngoại đảo chiều mua ròng khoảng 1.296 tỷ đồng.",
+        "vnindex_close": 1579.95,
+        "vnindex_week_change": 6.81,
+        "vnindex_week_pct": 0.43,
+        "prev_week_close": 1573.14,
+        "foreign_net_week_bn": {
+          "hose": 1285.73,
+          "all_markets": 1296.17
+        },
+        "support": "1.540-1.550 (ASEANSC)",
+        "resistance": "1.600-1.620 (ASEANSC); 1.630 (Thời báo Tài chính VN)"
+      },
+      "days": [
+        {
+          "date": "2026-12-28",
+          "weekday": "Thứ Hai",
+          "vnindex": {
+            "close": 1556.94,
+            "change": -16.2,
+            "pct": -1.03
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": null
+          },
+          "liquidity_hose_bn": 10400,
+          "foreign_hose_bn": 176.89,
+          "foreign_all_bn": null,
+          "top_foreign_buy": [
+            "VIC ~89",
+            "HPG ~49",
+            "TCB ~45"
+          ],
+          "top_foreign_sell": [],
+          "sectors_up": [
+            "Bất động sản"
+          ],
+          "sectors_down": [
+            "Công nghệ",
+            "Năng lượng",
+            "Nguyên vật liệu"
+          ],
+          "notable": [
+            "299 mã HNX giao dịch phiên đầu trên HOSE",
+            "FPT -4,88%, BSR -5,82%"
+          ],
+          "levels": null,
+          "tag": "Giảm"
+        },
+        {
+          "date": "2026-12-29",
+          "weekday": "Thứ Ba",
+          "vnindex": {
+            "close": 1571.66,
+            "change": 14.72,
+            "pct": 0.95
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": null
+          },
+          "liquidity_hose_bn": 14232,
+          "foreign_hose_bn": 556.59,
+          "foreign_all_bn": 554,
+          "top_foreign_buy": [
+            "TCB ~112",
+            "VCB ~104",
+            "SSI ~71"
+          ],
+          "top_foreign_sell": [
+            "VIC ~324",
+            "HDB ~50",
+            "STB ~28"
+          ],
+          "sectors_up": [
+            "Ngân hàng",
+            "Chứng khoán"
+          ],
+          "sectors_down": [],
+          "notable": [
+            "VCB +3,85%, TCB +3,12%"
+          ],
+          "levels": null,
+          "tag": "Hồi phục"
+        },
+        {
+          "date": "2026-12-30",
+          "weekday": "Thứ Tư",
+          "vnindex": {
+            "close": 1574.46,
+            "change": 2.8,
+            "pct": 0.18
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": 120.17
+          },
+          "liquidity_hose_bn": 10436,
+          "foreign_hose_bn": 236.78,
+          "foreign_all_bn": null,
+          "top_foreign_buy": [
+            "TCB ~107",
+            "HSG ~56",
+            "ACB ~52"
+          ],
+          "top_foreign_sell": [
+            "VIC ~57",
+            "SHB ~31",
+            "CEO ~22"
+          ],
+          "sectors_up": [
+            "Hóa chất"
+          ],
+          "sectors_down": [
+            "Công nghệ"
+          ],
+          "notable": [
+            "Tự doanh mua ròng ~867 tỷ, chủ yếu thỏa thuận ở PVD, VJC"
+          ],
+          "levels": null,
+          "tag": "Đảo chiều cuối phiên"
+        },
+        {
+          "date": "2026-12-31",
+          "weekday": "Thứ Năm",
+          "vnindex": {
+            "close": 1579.95,
+            "change": 5.49,
+            "pct": 0.35
+          },
+          "vn30": {
+            "close": null
+          },
+          "hnx": {
+            "close": null
+          },
+          "upcom": {
+            "close": null
+          },
+          "liquidity_hose_bn": 11601,
+          "foreign_hose_bn": 315.47,
+          "foreign_all_bn": 316,
+          "top_foreign_buy": [
+            "VCB ~81",
+            "ACB ~73",
+            "SSI ~66"
+          ],
+          "top_foreign_sell": [
+            "HDB ~86",
+            "VJC ~33",
+            "VIB ~16"
+          ],
+          "sectors_up": [
+            "Du lịch - giải trí",
+            "Công nghiệp",
+            "Ngân hàng"
+          ],
+          "sectors_down": [
+            "Công nghệ",
+            "Tài nguyên cơ bản",
+            "Dịch vụ tài chính"
+          ],
+          "notable": [
+            "GEX, VJC tăng mạnh; KLB, NVL, GEE giảm sàn",
+            "Thứ Sáu 01/01 nghỉ lễ"
+          ],
+          "levels": {
+            "support": "1.540-1.550 (ASEANSC, cho tuần 4-8/1)",
+            "resistance": "1.600-1.620 (ASEANSC, cho tuần 4-8/1)"
+          },
+          "tag": "Tăng nhẹ"
+        }
+      ],
+      "sector_flows": [
+        {
+          "sector": "Ngân hàng",
+          "status": "Dẫn dắt nhịp hồi, phân hóa",
+          "signal": 1,
+          "tickers": [
+            "TCB",
+            "VCB",
+            "ACB",
+            "MSB",
+            "HDB",
+            "SHB"
+          ],
+          "evidence": "Khối ngoại mua ròng tuần TCB ~302 tỷ, VCB ~223 tỷ; bán ròng HDB ~152 tỷ, SHB ~101 tỷ. ASEANSC: ngân hàng dẫn dắt nhịp hồi.",
+          "outlook": "ASEANSC ưu tiên ACB, TCB nếu dòng vốn ngoại tiếp tục quay lại."
+        },
+        {
+          "sector": "Chứng khoán",
+          "status": "SSI được gom, nhóm chưa đồng đều",
+          "signal": 0,
+          "tickers": [
+            "SSI",
+            "VND",
+            "CTS",
+            "SHS",
+            "VIX",
+            "MBS"
+          ],
+          "evidence": "Khối ngoại mua ròng SSI ~203 tỷ cả tuần. Phiên 29/12 SSI, VND tăng; phiên 31/12 CTS, SHS, VIX, MBS giảm.",
+          "outlook": "Chưa đủ tín hiệu lan tỏa toàn nhóm."
+        },
+        {
+          "sector": "Bất động sản",
+          "status": "Tăng theo ngành, VIC bị ngoại bán",
+          "signal": 0,
+          "tickers": [
+            "VIC",
+            "VHM",
+            "CRE",
+            "TCH",
+            "NVL",
+            "PDR"
+          ],
+          "evidence": "Ngành +1,81% cả tuần (VOV). Khối ngoại bán ròng VIC ~281 tỷ. CRE +21,76% cả tuần; phiên 31/12 NVL giảm sàn.",
+          "outlook": "Phân hóa mạnh, chỉ số còn phụ thuộc cổ phiếu trụ."
+        },
+        {
+          "sector": "Cảng biển - Vận tải",
+          "status": "Tăng mạnh nhất theo VOV",
+          "signal": 1,
+          "tickers": [
+            "GMD",
+            "VJC"
+          ],
+          "evidence": "Ngành cảng biển +3,75% cả tuần (VOV). VJC +13,02% (ASEANSC); tự doanh mua ~436 tỷ VJC phiên 30/12, khối ngoại bán ròng nhẹ.",
+          "outlook": "GMD, VJC nằm trong danh mục giao dịch tuần 4-8/1 của ASEANSC."
+        },
+        {
+          "sector": "Công nghệ",
+          "status": "Yếu nhất theo Vietstock",
+          "signal": -1,
+          "tickers": [
+            "FPT",
+            "CMG"
+          ],
+          "evidence": "Ngành -1,5% cả tuần (Vietstock). Phiên 28/12 giảm 4,99%, FPT -4,88%, CMG -6,84%.",
+          "outlook": "Chờ tín hiệu ổn định giá."
+        },
+        {
+          "sector": "Dầu khí",
+          "status": "Bị bán đầu tuần",
+          "signal": -1,
+          "tickers": [
+            "BSR",
+            "PVC",
+            "PLX",
+            "PVD"
+          ],
+          "evidence": "Năng lượng -4,43% phiên 28/12, BSR -5,82%; PVC -17,36% cả tuần. Tự doanh mua ~450 tỷ PVD phiên 30/12 (chủ yếu thỏa thuận theo ASEANSC).",
+          "outlook": "Chưa có số cả tuần của ngành."
+        },
+        {
+          "sector": "Thép",
+          "status": "Ngoại mua rải rác HPG, HSG",
+          "signal": 0,
+          "tickers": [
+            "HPG",
+            "HSG"
+          ],
+          "evidence": "Khối ngoại mua HPG các phiên 28, 29, 31/12, bán ~25 tỷ phiên 30/12; mua HSG ~56 tỷ phiên 30/12.",
+          "outlook": "Tín hiệu dòng tiền chưa đủ để kết luận xu hướng giá."
+        },
+        {
+          "sector": "Phân bón - Hóa chất",
+          "status": "Giảm cả tuần",
+          "signal": -1,
+          "tickers": [
+            "DCM"
+          ],
+          "evidence": "Phân bón -3,41% cả tuần (VOV); DCM -6,58% phiên 28/12; hóa chất hồi phiên 30/12.",
+          "outlook": "Cần thêm phiên xác nhận."
+        },
+        {
+          "sector": "Thiết bị điện",
+          "status": "Giảm sâu nhất",
+          "signal": -1,
+          "tickers": [
+            "GEE",
+            "GEX"
+          ],
+          "evidence": "Ngành -7,44% cả tuần (VOV); GEE giảm sàn phiên 30 và 31/12. Ngược dòng: GEX tăng mạnh phiên 31/12.",
+          "outlook": "Rủi ro ngắn hạn cao."
+        }
+      ],
+      "watchlist": [
+        {
+          "ticker": "TCB",
+          "sector": "Ngân hàng",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng ~302 tỷ đồng, nhiều nhất tuần. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": null
+        },
+        {
+          "ticker": "VCB",
+          "sector": "Ngân hàng",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng ~223 tỷ đồng. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": 2.96
+        },
+        {
+          "ticker": "SSI",
+          "sector": "Chứng khoán",
+          "signal": "THEO DÕI",
+          "reason": "Khối ngoại mua ròng ~203 tỷ đồng. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": null
+        },
+        {
+          "ticker": "VJC",
+          "sector": "Vận tải",
+          "signal": "THEO DÕI",
+          "reason": "Giá tăng mạnh, tự doanh mua thỏa thuận lớn; khối ngoại bán ròng nhẹ. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": 13.02
+        },
+        {
+          "ticker": "VIC",
+          "sector": "Bất động sản",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ròng ~281 tỷ đồng. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": null
+        },
+        {
+          "ticker": "HDB",
+          "sector": "Ngân hàng",
+          "signal": "RỦI RO",
+          "reason": "Khối ngoại bán ròng ~152 tỷ đồng. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": 2.97
+        },
+        {
+          "ticker": "PVC",
+          "sector": "Dầu khí",
+          "signal": "RỦI RO",
+          "reason": "Giảm mạnh nhất tuần, tuần giảm thứ 5 liên tiếp. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": -17.36
+        },
+        {
+          "ticker": "CRE",
+          "sector": "Bất động sản",
+          "signal": "RỦI RO",
+          "reason": "Tăng nóng 5 phiên liên tiếp, rủi ro chốt lời. Tín hiệu dòng tiền/giá, không phải khuyến nghị.",
+          "week_pct": 21.76
+        }
+      ],
+      "outlook": {
+        "base_case": "ASEANSC cho rằng VN-Index tiếp tục hồi phục kỹ thuật, kiểm định 1.600-1.620 trong tuần 4-8/1/2027; một số nguồn vẫn thận trọng vì thanh khoản chưa cải thiện và lãi suất còn cao.",
+        "risks": [
+          "Thanh khoản HOSE thấp hơn 13,3% so với trung bình 20 tuần (VOV; khác phạm vi do gộp sàn, chỉ tham khảo).",
+          "Khối ngoại còn bán ròng VIC, HDB, SHB.",
+          "Nhiều mã biến động biên độ lớn (PVC, CRE, KLB, GEE)."
+        ],
+        "actions": [
+          "Theo dõi vùng 1.540-1.550; mất vùng này thì đánh giá lại kịch bản hồi phục.",
+          "Chỉ tăng tỷ trọng khi VN-Index vượt 1.600 cùng thanh khoản và độ rộng cải thiện; giải ngân từng phần.",
+          "Theo dõi số liệu vĩ mô 2026 và kết quả kinh doanh quý IV; kiểm tra dòng vốn ngoại ở nhóm ngân hàng."
+        ]
+      },
+      "data_quality": [
+        "Từ 28/12/2026, 299 mã HNX giao dịch trên HOSE: số HOSE đã gồm các mã này, toàn thị trường = HOSE + UPCoM. So sánh với tuần trước khác phạm vi do gộp sàn, chỉ tham khảo.",
+        "Tuần chỉ có 4 phiên, 01/01/2027 nghỉ lễ.",
+        "Thanh khoản trung bình HOSE 12.846 tỷ/phiên (VOV), khác trung bình tính từ số từng phiên (~11.670 tỷ). Số phiên 28/12 là 'hơn 10.400 tỷ'.",
+        "Khối ngoại bán ròng VIC: VOV ghi 281 tỷ, Tinnhanhchungkhoan ghi 180 tỷ; dùng 281 tỷ.",
+        "Một số bài ghi mức tăng tuần 5,49 điểm (là mức tăng riêng phiên 31/12); số tuần đúng là 6,81 điểm.",
+        "Số ngành cả tuần của VOV và Vietstock dùng cách phân nhóm khác nhau, không gộp. Không có top 5 mã đầy đủ cho từng ngành.",
+        "Phần trăm tuần của VJC, VCB, HDB lấy từ bảng hiệu suất danh mục của ASEANSC. Tự doanh cả tuần (~1.190 tỷ, ASEANSC ghi 3 phiên đầu) chưa đối chiếu được.",
+        "Không có số toàn thị trường cho khối ngoại phiên 28/12 và 30/12."
+      ],
+      "sources": [
+        "Vietstock",
+        "Tinnhanhchungkhoan",
+        "VOV",
+        "Thời báo Tài chính Việt Nam",
+        "Dân Trí",
+        "MarketTimes",
+        "ASEANSC"
+      ]
+    },
+    {
+      "schema_version": 1,
       "week_id": "2026-W52",
       "partial": false,
       "period": {
